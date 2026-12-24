@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "description": "Deterministic safety, secret-protection, and clinical quality hooks for Jiuwen swine pipeline",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "command": "bash -c 'if echo \"$TOOL_INPUT\" | grep -qiE \"(cat|head|tail|less|more|sed|awk|printenv|env|echo)[^\\n]*(\\.env\\b|GEMINI_API_KEY)\"; then echo \"BLOCKED by hooks.json: do not print or read .env / GEMINI_API_KEY in tool output.\" >&2; exit 2; fi'"
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file|write_to_file|replace_file_content",
+        "command": "bash scripts/guard.sh"
+      }
+    ],
+    "Stop": [
+      {
+        "command": "bash scripts/guard.sh"
+      }
+    ]
+  }
+}
