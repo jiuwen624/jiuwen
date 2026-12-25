@@ -1,0 +1,606 @@
+{
+  "mode": "apply",
+  "initial_inbox_files": 376,
+  "total_removed": 98,
+  "remaining_in_inbox": 278,
+  "archive_files": 1,
+  "total_mb_freed": 344.16,
+  "by_reason": {
+    "exact_binary_sha256_duplicate": 1,
+    "exact_normalized_text_duplicate_keep_zh": 50,
+    "verified_13th_bilingual_pair_keep_zh": 29,
+    "verified_chinese_duplicate_of_archived_talk": 1,
+    "verified_other_edition_bilingual_pair_keep_zh": 16,
+    "verified_single_slide_fragment_duplicate": 1
+  },
+  "removed_items": [
+    {
+      "removed": "inbox/13th10.25-会前会3 – Inflammatory responses and mTORC1 metabolism, Mark Wilson, independent consultant.pdf",
+      "kept_counterpart": "archive/13th10.25-会前会3_–_Inflammatory_responses_and_mTORC1_metabolism,_Mark_Wilson,_independent_consultant.pdf",
+      "reason": "exact_binary_sha256_duplicate",
+      "size_mb": 1.949
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会1- Management Strategies and Lessons Learned from a Mycoplasma hyopneumoniae-Unstable Sow Farm A Case Study, Yuan Liu, Riverstone.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会1- 一例猪肺炎支原体不稳定农场的处置及经验总结, 刘源，瑞东农牧.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 1.896
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会1-A Case Study on  Implementing Partial  Depopulation  After Conversion to Positive in a PEDV-negative GP Farm，Shuowen Wu, Huanshan Group.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会1-某PED双阴GP场转阳后采用部分清群净化的案例研究，吴硕文，环山集团.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 2.406
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会1-Analysis of the Treatment of PRRS Mixed Infection in a Large Scale Pig Farm,Fengkui Zhao, Qilu Animal Health Group.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会1- 一例规模化猪场蓝耳混群感染处置案例分析，赵凤奎，齐鲁动物保健.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 1.243
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会1-Application of value chain analysis in risk assessment of ASF transmission related to swill feeding，Shubo Li，Liaoning center for animal disease control and prevention.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会1-价值链分析在与泔水喂猪相关的非洲猪瘟传播风险评估中的应用，李树博，辽宁省动物疫病预防控制中心.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 1.671
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会1-Case Sharing Precision Screening in PRRS Elimination，Hao Jin, Boehringer lngelheim Animal Health (China).pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会1-蓝耳净化精准筛选案例分享，金浩，勃林格动物保健（中国）.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 1.869
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会1-Comparison and Analysis of the Application Effects of Two PRRSV domestication methods，Chao Zhang, Yangxiang Group.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会1-2种PRRSV驯化方式的应用效果对比与分析，张超，广西扬翔集团.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 2.827
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会1-Novel porcine circovirus type 5（Porcine Circovirus type 5, PCV5）Discovery, identification and virus characterization research, Xianhui Liu, Institute of Microbiology, Chinese Academy of Scie.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会1-新型猪圆环病毒5型的发现、鉴定及病毒特性研究, 刘献辉，中国科学院微生物研究所.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 5.817
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会1-Solutions for discharge after farrowing in sows，Dongshuai Qu, DanAg International.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会1-母猪产后子宫炎的解决方案， 曲东帅， 丹俄农业.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 1.754
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会1-Susceptibility Determination and Application of Tiamulin for the Control of Mycoplasma hyopneumoniae ，Jinglei Ren , Elanco Animal Health (Shanghai).pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会1-泰妙菌素防控支原体肺炎的药物敏感性测定与应用实践，任静雷，礼蓝（上海）动物保健.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 1.475
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会10-Achieving PSY 30+ the overlooked role of dietary fibre in unlocking sow reproductive potential ，Renjie Yao , Sichuan Agricultural University.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会10-母猪PSY 30+：被忽略的营养素，纤维的重要角色，姚任杰，四川农业大学.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 8.794
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会10-Precision Feeding Through Digital Innovation and Models，Mohsen Abedin，Nutreco North America.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会10-智能化营养赋能精准饲喂，莫森·阿贝丁，泰高北美区.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 1.504
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会11-Experience of control and eradication of ASF and other major diseases in Portugal，Antonio Tavares, COPA-COGECA.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会11-葡萄牙非洲猪瘟和其他重大疾病的控制和根除经验，安东尼奥·塔瓦雷斯，COPA-COGECA.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 7.061
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会11-Subtraction of biosecurity in pig farms，Jianqiang Huang, Lihua Food Group.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会11-猪场生物安全的减法和重点，黄建强，立华食品集团.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 4.729
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会11-The Practice of Biosecurity Reshaping in Swine Farms after Air Filter Retrofitting，Yuetian Li，Huanshan Group.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会11-空滤改造后的猪场生物安全重塑实践，李月田，环山集团.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 8.653
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会2-Data management of the entire pig breeding and slaughtering chain，Jian’an Xie, dsm-firmenich.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会2-生猪养殖、屠宰全链条数据管理，谢建安，帝斯曼-芬美意.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 6.336
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会2-Nutrition Application R&D on Commercial Research Farm，John Zhu, ADM.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会2-商业生产中的营养应用研究，朱正鹏，ADM.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 4.754
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会3-Implement multiple measures to ensure the successful entry of gilts into the herd，Minghui Zhang, PIC.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会3-多措并施确保后备母猪成功入群，张明辉，PIC.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 3.08
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会3-Managing gilts during disease elimination programs, Xingqian Du, Riverstone.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会3-在疾病消除计划期间管理后备母猪, 杜兴乾，派斯通.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 1.996
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会3-Physiology of Gilt Reproduction  Fertility Management and Diagnosis，Rob Knox, University of Illinois.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会3-后备母猪繁殖生理学、生育管理和诊断，罗伯特·诺克斯，伊利诺伊大.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 4.466
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会3-Reproduction status and breakthrough ideas of large-scale pig farms，Jun Wu, Vétoquinol·Ascor.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会3-规模猪场繁殖现状与突破思路，吴俊，威隆·亚士可.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 5.722
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会3-The effect of back fat management on sow production performance and cost, Kun Zu, Anhui Nature Pig Breeding.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会3-低背膘管理对母猪生产性能及成本的影响, 祖坤，安徽大自然.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 5.365
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会4- How to reduce non-productive days，Huaping Yin，Fu Zhi Yuan Group.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会4- 如何降低非生产天数，殷华平，贵州富之源集团.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 1.166
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会4-Field study in practice - their pros and cons, Heiko Nathues, University of Bern.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会4-生产中的应用研究 – 它们的优缺点，海科·纳图斯, 伯尼尔大学.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 4.633
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会4-On-site management of environ、mental control in American-style pigsties，Lianmao Duan，PIPESTONE.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会4-美式猪舍环控的现场管理，段连茂，PIPESTONE.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 3.809
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会4-Prevention and control strategies for swine influenza and analysis of its immunization benefits，Wei Lu, Sinovet.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会4-猪流感的防控策略和免疫效益分析，路伟，华威特.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 6.284
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会5-Development of Pig Veterinary Specialties and Talent Training，Zhen Yang, Nanjing Agricultural University.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会5-猪兽医专科发展与人才培养，杨振，南京农业大学.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 6.671
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会5-Exploration and application of AI in animal husbandry and veterinary personnel training，Wei Zhang, Nanjing Agricultural University.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会5-AI在养猪业人才培养方面的探索和应用，张炜，南京农业大学.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 9.355
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会5-Humanity and culture create the soul，Jun Wang, Wuhan Jin Long Group.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会5-以人为本，文化造魂，王军，武汉金龙集团.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 16.58
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会5-Incentivization and retention，John Deen，University of Minnesota.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会5-激励与保留人才，约翰·迪恩，明尼苏达大学.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 0.572
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会5-Lessons Learned from Leman China for Talent Development in Pig Industry，Frank Liu，University of Minnesota.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会5-从李曼养猪大会看养猪业人才培养需求，刘爱民，明尼苏达大学.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 1.331
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会7-Monitoring and eradication of PRRS，Ming Li, Shen Nong Group.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会7-蓝耳病监测和净化，李明，神农集团.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 5.347
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会7-Research on the assembly mechanism and immune characteristics of foot-and-mouth disease virus-like particles，Ping Du, Huapai.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会7-口蹄疫病毒样颗粒疫苗组装机制及免疫特性研究，杜平，华派生物集团.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 6.201
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会9-Application of seasonal air filtration system in prevention and control of African swine fever,Xiaowen Li, Liaocheng University.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会9-季节性空气过滤系统对非洲猪瘟防控与净化的应用研究，李孝文，聊城大学.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 4.047
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会9-CostBenefit Analysis of Air Filtration,Mark Schwartz, University of Minnesota.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会9-空气过滤的成本收益分析，马克·施瓦茨，明尼苏达大学.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 2.142
+    },
+    {
+      "removed": "inbox/14th-Oct.18-会前会9-Selection, testing, and failure analysis of filter materials for air filters in pig farms,Bokai Zheng, Hollingsworth & Vose.pdf",
+      "kept_counterpart": "inbox/14届10.18-会前会9-猪场空气过滤器滤材的选择、测试及失效分析，郑博凯，贺氏.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 4.82
+    },
+    {
+      "removed": "inbox/14th-Oct.19-中牧股份-Research progress on porcine viral diarrhea vaccine，Jin Xiao,CAHIC.pdf",
+      "kept_counterpart": "inbox/14届10.19-中牧股份-猪病毒性腹泻疫苗研发及疫情变化下的防控实践，肖进，中牧股份.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 8.43
+    },
+    {
+      "removed": "inbox/14th-Oct.19-分会1- Commercial pig marketing management，Dr. Zheng Li, PIC®.pdf",
+      "kept_counterpart": "inbox/14届10.19-分会1- 育肥猪出栏管理，李铮，PIC®.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 3.234
+    },
+    {
+      "removed": "inbox/14th-Oct.19-分会2-How to 'attack jade' with 'stones from other mountains'，Haifeng Wang, Lihua Foods.pdf",
+      "kept_counterpart": "inbox/14届10.19-分会2-他山之石，如何“功玉” ,王海峰，立华食品集团.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 8.797
+    },
+    {
+      "removed": "inbox/14th-Oct.19-分会3-ASF control in Europe-Lessons learned (and not learned)，Heiko Nathues, University of Bern.pdf",
+      "kept_counterpart": "inbox/14届10.19-分会3-欧洲的非洲猪瘟控制 - 吸取和未吸取的经验教训，海科·纳图斯, 伯尼尔大学.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 9.348
+    },
+    {
+      "removed": "inbox/14th-Oct.19-分会3-Control Challenges of African Swine Fever Low-Virulence Strains Identification, Detection, and Eradication，Dr. Zhang Weichao，Guangxi Yangxiang Group.pdf",
+      "kept_counterpart": "inbox/14届10.19-分会3-非洲猪瘟弱毒株的防控挑战-识别、检测、清除,张伟超，扬翔集团.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 9.002
+    },
+    {
+      "removed": "inbox/14th-Oct.19-分会4-Expanding Sustainability Economics，John Deen, University of Minnesota.pdf",
+      "kept_counterpart": "inbox/14届10.19-分会4-扩展可持续发展经济学，约翰·迪恩，美国明尼苏达大学.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 1.197
+    },
+    {
+      "removed": "inbox/14th-Oct.19-大会主论坛-Strategies for the Conservation and Utilization of Local Pig Breeds in China，Aiguo Wang, China Agricultural University.pdf",
+      "kept_counterpart": "inbox/14届10.19-大会主论坛-中国地方猪保护与利用策略，王爱国，中国农业大学.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 3.389
+    },
+    {
+      "removed": "inbox/14th-Oct.19-宁波第二激素厂-Clinical application of carbetocin in pig farms，Chenfan Li, Dahaoheshan Pig Group.pdf",
+      "kept_counterpart": "inbox/14届10.19-宁波第二激素厂-卡贝缩宫素在猪场临床上的应用，李陈凡,大好河山.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 3.979
+    },
+    {
+      "removed": "inbox/14th-Oct.20-分会6-Tonsil-Oral-Scrubbing (TOSc) as a new tool to detect PRRSV in sows and application of TOSc for PRRSV elimination in breeding herds，Jack Li, Iowa State University.pdf",
+      "kept_counterpart": "inbox/14届10.20-分会6-扁桃体口腔刮取液检测母猪蓝耳的一个新工具及其在母猪群蓝耳净化中的应用，李鹏，爱荷华州立大学.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 3.583
+    },
+    {
+      "removed": "inbox/14th-Oct.20-分会6-Using PRRSV classification to improve our tracking abilities，Igor Paploski，University of Minnesota.pdf",
+      "kept_counterpart": "inbox/14届10.20-分会6-改进PRRSV分类以提高我们的追踪能力，伊戈尔·帕普洛斯基，明尼苏达大学.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 1.725
+    },
+    {
+      "removed": "inbox/14th-Oct.20-分会7-Pig cycle fluctuations and hog production capacity regulation，Zuli Wang, Chinese Academy of Agriculture Sciences.pdf",
+      "kept_counterpart": "inbox/14届10.20-分会7-猪周期波动与生猪产能调控,王祖力，中国农业科学院.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 10.045
+    },
+    {
+      "removed": "inbox/14th-Oct.20-分会7-Sources and effects of capital for pig production，John Deen, University of Minnesota.pdf",
+      "kept_counterpart": "inbox/14届10.20-分会7-生猪生产的资金来源，约翰·迪恩，美国明尼苏达大学.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 0.601
+    },
+    {
+      "removed": "inbox/14th-Oct.20-大会主论坛-European pork production, the consumer expectations for the future, the concerns with sustainability, animal and environmental welfare，Antonio Tavares, COPA-COGECA.pdf",
+      "kept_counterpart": "inbox/14届10.20-大会主论坛-欧洲猪肉生产、消费者对未来的期望、对可持续性、动物和环境福利的关注, 安东尼奥·塔瓦雷斯，COPA-COGECA.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 1.701
+    },
+    {
+      "removed": "inbox/14th-Oct.20-大会主论坛-Three critical points for quick ASFV elimination，Jason Yan, Beijing Precision Farm Technologies LLC.pdf",
+      "kept_counterpart": "inbox/14届10.20-大会主论坛-快速实现群体非瘟净化的三个关键问题，闫之春，北京正准农业科技有限公司.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 1.272
+    },
+    {
+      "removed": "inbox/14th-Oct.20-大会主论坛-Value of big data & artificial intelligence for the pig industry，Heiko Nathues, University of Bern.pdf",
+      "kept_counterpart": "inbox/14届10.20-大会主论坛-大数据和人工智能对养猪业的价值，海科·纳图斯, 伯尼尔大学.pdf",
+      "reason": "exact_normalized_text_duplicate_keep_zh",
+      "size_mb": 2.278
+    },
+    {
+      "removed": "inbox/13th10.25-会前会3 - Saving your bacon!Carbon capture throughsingle serving，John Carr, Melbourne University.pdf",
+      "kept_counterpart": "inbox/13届会前会3-通过单一育种技术增强养猪生产的可持续性，约翰·卡尔，墨尔本大学.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 1.196
+    },
+    {
+      "removed": "inbox/13th10.25-会前会3 –Biggest mistakes with gilts, Mark Wilson, Independent consultant.pdf",
+      "kept_counterpart": "inbox/13届会前会3–关于后备母猪的最大误区，马克·威尔逊，独立顾问.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 1.097
+    },
+    {
+      "removed": "inbox/13th10.25-会前会4 - Population samples and sampling for diagnostics, monitoring and surveillance, Marcelo Almeida, Iowa State University.pdf",
+      "kept_counterpart": "inbox/13届会前会4-诊断、监控及监测的群体样本和采样，马塞洛·阿尔梅达，爱荷华州立大学.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 2.478
+    },
+    {
+      "removed": "inbox/13th10.25-会前会4 -Swine ileitis the forbidden disease thatcaused of huge economic loss, Suphot Wattanapansak, Chulalongkorn University.pdf",
+      "kept_counterpart": "inbox/13届会前会4-猪回肠炎–一个巨大经济疾病的禁区，苏普特·瓦塔纳潘萨克，朱拉隆功大学.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 3.55
+    },
+    {
+      "removed": "inbox/13th10.25-会前会5 - Biosecurity, bugs & backdoors – European experiences & perspectives, Heiko Nathues, University of Bern.pdf",
+      "kept_counterpart": "inbox/13届会前会5-生物安全、漏洞和后门 - 欧洲的经验和观点, 海科·纳图斯，伯尔尼大学.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 3.583
+    },
+    {
+      "removed": "inbox/13th10.25-会前会5 - Training in Biosecurity, John Deen, University of Minnesota.pdf",
+      "kept_counterpart": "inbox/13届会前会5-生物安全培训，约翰·迪恩，明尼苏达大学.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 0.556
+    },
+    {
+      "removed": "inbox/13th10.25-会前会8 -  Impacts of low protein formulation on mucosal health and growth of pigs, Sung Woo Kim, North Carolina State University.pdf",
+      "kept_counterpart": "inbox/13届会前会8-低蛋白配方对猪黏膜健康和生长的影响，Sung Woo Kim，北卡罗来纳州立大学.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 4.554
+    },
+    {
+      "removed": "inbox/13th10.25-会前会8 - Functional amino acids：impact beyond growth in swine, Dan Columbus, Prairie Swine Center.pdf",
+      "kept_counterpart": "inbox/13届会前会8-功能性氨基酸：对猪生长的影响，丹·哥伦布，加拿大草原养猪中心.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 0.986
+    },
+    {
+      "removed": "inbox/13th10.25-会前会9 -  Biosecurity strategies to prevent indirect transmission of viruses, Montserrat Torremorell, University of Minnesota.pdf",
+      "kept_counterpart": "inbox/13届会前会9-防止病毒间接传播的生物安全策略，蒙特塞拉特·托雷莫雷尔，明尼苏达大学.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 0.74
+    },
+    {
+      "removed": "inbox/13th10.25-会前会9 - Developingveterinary talent tomeet pork industryneeds,Tom Wetzell, For His Kingdom.pdf",
+      "kept_counterpart": "inbox/13届会前会9-如何培养兽医人才？汤姆·韦策尔， For His Kindom.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 0.452
+    },
+    {
+      "removed": "inbox/13th10.26-主论坛 - Building a sustainable biosecurity culture, Matt Allerson, Holdens.pdf",
+      "kept_counterpart": "inbox/13届10.26-主论坛 - 建立可持续的生物安全文化，马特·艾尔森，霍顿斯农场.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 1.091
+    },
+    {
+      "removed": "inbox/13th10.26-主论坛 -Impacts of nutrition and inflammation on gilts and sows, Mark Wilson, Independent consultant.pdf",
+      "kept_counterpart": "inbox/13届10.26-主论坛 - 营养和炎症对后背和经产母猪的影响，马克·威尔逊，独立顾问.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 1.237
+    },
+    {
+      "removed": "inbox/13th10.26-主论坛 – Challenges in Influenza Control, Montserrat Torremorell, University of Minnesota.pdf",
+      "kept_counterpart": "inbox/13届10.26-主论坛 – 控制流感的挑战，蒙特塞拉特·托雷莫雷尔，明尼苏达大学.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 1.649
+    },
+    {
+      "removed": "inbox/13th10.26-分会2 - Swine production research How to implement and extract value, Matt Allerson, Holdens.pdf",
+      "kept_counterpart": "inbox/13届10.26-分会2 - 养猪生产研究：如何实施和提取价值，马特·艾尔森，霍顿斯农场.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 2.218
+    },
+    {
+      "removed": "inbox/13th10.26-分会3 -  Principles of PED control, Montserrat Torremorell, University of Minnesota.pdf",
+      "kept_counterpart": "inbox/13届10.26-分会3 - PED 控制原理，蒙特塞拉特·托雷莫雷尔，明尼苏达大学.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 0.822
+    },
+    {
+      "removed": "inbox/13th10.26-分会3 - How to control PED in the era of ASF, Suphot Wattanapansak, Chulalongkorn University.pdf",
+      "kept_counterpart": "inbox/13届10.26-分会3 - 非洲猪瘟时代如何控制PED，苏普特·瓦塔纳潘萨克，朱拉隆功大学.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 3.074
+    },
+    {
+      "removed": "inbox/13th10.26-分会4 -The six economies of swine production, John Deen, University of Minnesota.pdf",
+      "kept_counterpart": "inbox/13届10.26-分会4 - 财务成本与机会成本，约翰·迪恩，明尼苏达大学.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 0.47
+    },
+    {
+      "removed": "inbox/13th10.27-主论坛 - Eradication of infectious diseases in pigs-Lessons learned & challenges in the future,Heiko Nathues, University of Bern.pdf",
+      "kept_counterpart": "inbox/13届10.27-主论坛 - 如何设计和控制根除计划？海科·纳图斯，伯尔尼大学.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 2.857
+    },
+    {
+      "removed": "inbox/13th10.27-主论坛 - Evaluating new product on the farm - approaches to field trials, Tom Wetzell, For His Kingdom.pdf",
+      "kept_counterpart": "inbox/13届10.27-主论坛 - 评估农场的新产品 - 田间试验方法，汤姆·韦策尔, For His Kindom.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 0.711
+    },
+    {
+      "removed": "inbox/13th10.27-主论坛-1130am -ASF - East meets West, John Carr, Melbourne University.pdf",
+      "kept_counterpart": "inbox/13届10.27-主论坛 -非洲猪瘟-东西方相遇，约翰·卡尔,墨尔本大学.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 3.995
+    },
+    {
+      "removed": "inbox/13th10.27-分会5 -  Monitoring and surveillance systems for sow herds, Marcelo Almeida, Iowa State University.pdf",
+      "kept_counterpart": "inbox/13届10.27-分会5 - 母猪群的监控和监测体系，马塞洛·阿尔梅达，爱荷华州立大学.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 4.187
+    },
+    {
+      "removed": "inbox/13th10.27-分会5 - Tips, tricks, and  wishes from a diagnostician perspective, Marcelo Almeida, Iowa State University.pdf",
+      "kept_counterpart": "inbox/13届10.27-分会5 - 从诊断医师的角度看窍门、技巧和愿望，马塞洛·阿尔梅达，爱荷华州立大学.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 3.103
+    },
+    {
+      "removed": "inbox/13th10.27-分会6 - It is not the technology, it is the algorithms, John Deen, University of Minnesota.pdf",
+      "kept_counterpart": "inbox/13届10.27-分会6 - 这不是技术而是算法，约翰·迪恩，明尼苏达大学.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 1.537
+    },
+    {
+      "removed": "inbox/13th10.27-分会7 - Measuring sustainability, Gordon Spronk, Pipestone.pdf",
+      "kept_counterpart": "inbox/13届10.27-分会7 - 衡量可持续性，戈登·斯普朗克，派普斯通.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 1.4
+    },
+    {
+      "removed": "inbox/13th10.27-分会7 - Value chain in pig production - a global comparison perspective, Robert Hoste, Wageningen University.pdf",
+      "kept_counterpart": "inbox/13届10.27-分会7 - 生猪生产的价值链—全球比较视角，罗伯特·霍斯特，瓦赫宁根大学.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 1.076
+    },
+    {
+      "removed": "inbox/13th10.27-分会7 -Cost of PRRS & ROI of intervention-Use of an economic simulator, Heiko Nathues, University of Bern.pdf",
+      "kept_counterpart": "inbox/13届10.27-分会7 - PRRS 的成本和不同干预策略的经济效益，海科·纳图斯，伯尔尼大学.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 1.962
+    },
+    {
+      "removed": "inbox/13th10.27-分会7-200pm - Integrated sustainability in pig production, Robert Hoste, Wageningen University.pdf",
+      "kept_counterpart": "inbox/13届10.27-分会7 - 养猪生产的综合可持续性，罗伯特·霍斯特，瓦赫宁根大学.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 1.42
+    },
+    {
+      "removed": "inbox/13th10.27-分会8 - Understanding the risks for wild-type PRRS virus infections and introductions, Montserrat Torremorell, University of Minnesota.pdf",
+      "kept_counterpart": "inbox/13届10.27-分会 - 了解野生型 PRRS 病毒感染和引入风险，蒙特塞拉特·托雷莫雷尔，明尼苏达大学.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 1.253
+    },
+    {
+      "removed": "inbox/13th10.27-分会8 -Field experiences and new observations with PRRSv L1C.5 and other virulent PRRS viruses, Matt Allerson, Holdens.pdf",
+      "kept_counterpart": "inbox/13届10.27-分会 - 蓝耳病L1C.5 和其他剧毒蓝耳病病毒，马特·艾尔森，霍顿农场.pdf",
+      "reason": "verified_13th_bilingual_pair_keep_zh",
+      "size_mb": 0.796
+    },
+    {
+      "removed": "inbox/13届会前会3–炎症反应和 mTORC1 代谢，马克·威尔逊，独立顾问.pdf",
+      "kept_counterpart": "archive/13th10.25-会前会3_–_Inflammatory_responses_and_mTORC1_metabolism,_Mark_Wilson,_independent_consultant.pdf",
+      "reason": "verified_chinese_duplicate_of_archived_talk",
+      "size_mb": 2.001
+    },
+    {
+      "removed": "inbox/会前会3_提高饲料蛋白质利用效率的技术与应用-刘岭.pdf",
+      "kept_counterpart": "inbox/会前会3_930am  - 提高饲料蛋白质利用率的技术与应用， 刘岭，中国农业大学.pdf",
+      "reason": "verified_other_edition_bilingual_pair_keep_zh",
+      "size_mb": 0.993
+    },
+    {
+      "removed": "inbox/会前会4_精准营养技术在楼房养殖模式的应用实践-杨宽民.pdf",
+      "kept_counterpart": "inbox/会前会4-精准营养技术在楼房养殖模式的应用实践-杨宽民.pdf",
+      "reason": "verified_other_edition_bilingual_pair_keep_zh",
+      "size_mb": 9.109
+    },
+    {
+      "removed": "inbox/会前会6_Lee_Mortality.pdf",
+      "kept_counterpart": "inbox/会前会6_Lee_Mortality_1_35_translate.pdf",
+      "reason": "verified_other_edition_bilingual_pair_keep_zh",
+      "size_mb": 5.561
+    },
+    {
+      "removed": "inbox/会前会7_落地执行母猪饲喂程序助力农场增效降本-鲁宁 PIC.pdf",
+      "kept_counterpart": "inbox/会前会7_鲁宁 PIC  落地执行母猪饲喂程序助力农场增效降本.pdf",
+      "reason": "verified_other_edition_bilingual_pair_keep_zh",
+      "size_mb": 3.5
+    },
+    {
+      "removed": "inbox/会前会8-张丙周-李曼猪病会报告.pdf",
+      "kept_counterpart": "inbox/会前会8_张丙周-李曼猪病会报告.pdf",
+      "reason": "verified_other_edition_bilingual_pair_keep_zh",
+      "size_mb": 7.545
+    },
+    {
+      "removed": "inbox/会前会8_Throughput and the Importance of Health at.pdf",
+      "kept_counterpart": "inbox/会前会8_会前会4_Throughput and the Importance of Health at.pdf",
+      "reason": "verified_other_edition_bilingual_pair_keep_zh",
+      "size_mb": 2.544
+    },
+    {
+      "removed": "inbox/关于PCV-3相关疾病的诊断标准的共识。我们是否已经达到了？,法比奥·万努奇，明尼苏达大学.pdf",
+      "kept_counterpart": "inbox/关于PCV-3相关疾病的诊断标准的共识。我们是否已经达到了？,法比奥·万努奇，明尼苏达大学- Chinese.pdf",
+      "reason": "verified_other_edition_bilingual_pair_keep_zh",
+      "size_mb": 1.441
+    },
+    {
+      "removed": "inbox/分会1_Mark_Implementing internal and external biosecurity.pdf",
+      "kept_counterpart": "inbox/分会1_Mark_Implementing internal and external.pdf",
+      "reason": "verified_other_edition_bilingual_pair_keep_zh",
+      "size_mb": 4.109
+    },
+    {
+      "removed": "inbox/分会1_规模化猪场外部生物安全风险评估-王孝彬.pdf",
+      "kept_counterpart": "inbox/分会1_200pm - 规模化猪场外部生物安全风险评估 - 王孝彬，托佩克 (中国).pdf",
+      "reason": "verified_other_edition_bilingual_pair_keep_zh",
+      "size_mb": 2.831
+    },
+    {
+      "removed": "inbox/分会3-低成本竞争下的猪场管理（肖非）.pdf",
+      "kept_counterpart": "inbox/分会3_低成本竞争下的猪场管理（肖非）.pdf",
+      "reason": "verified_other_edition_bilingual_pair_keep_zh",
+      "size_mb": 1.678
+    },
+    {
+      "removed": "inbox/分会4_四周批模式 PED紧急处置方案与效果评估-陈来运.pdf",
+      "kept_counterpart": "inbox/分会4_四周批模式 PED紧急处置方案与效果评估.pdf",
+      "reason": "verified_other_edition_bilingual_pair_keep_zh",
+      "size_mb": 2.761
+    },
+    {
+      "removed": "inbox/分会6_仇华吉-低致病力非洲猪瘟病毒的检测与防控.pdf",
+      "kept_counterpart": "inbox/分会6_仇华吉-低致病力非洲猪瘟病毒的检测与防控20231013.pdf",
+      "reason": "verified_other_edition_bilingual_pair_keep_zh",
+      "size_mb": 2.017
+    },
+    {
+      "removed": "inbox/分会7_低豆粕母猪日粮技术的应用- 许啸.pdf",
+      "kept_counterpart": "inbox/分会7_低豆粕母猪日粮技术的应用.pdf",
+      "reason": "verified_other_edition_bilingual_pair_keep_zh",
+      "size_mb": 1.677
+    },
+    {
+      "removed": "inbox/分会9_轻资产项目中的经济决策模型-陈芳洲.pdf",
+      "kept_counterpart": "inbox/分会9_陈芳洲-轻资产项目中的经济决策模型-V1.pdf",
+      "reason": "verified_other_edition_bilingual_pair_keep_zh",
+      "size_mb": 8.62
+    },
+    {
+      "removed": "inbox/大会主论坛_猪蓝耳病检测与净化的技术之道-田克恭.pdf",
+      "kept_counterpart": "inbox/大会主论坛_田克恭--猪蓝耳病检测与净化的技术之道.pdf",
+      "reason": "verified_other_edition_bilingual_pair_keep_zh",
+      "size_mb": 3.513
+    },
+    {
+      "removed": "inbox/降低断奶后死亡率，约翰·迪恩，明尼苏达大学.pdf",
+      "kept_counterpart": "inbox/降低断奶后死亡率，约翰·迪恩，明尼苏达大学 (chinese).pdf",
+      "reason": "verified_other_edition_bilingual_pair_keep_zh",
+      "size_mb": 3.207
+    },
+    {
+      "removed": "inbox/tmp/pdfs/mcrebel10.png",
+      "kept_counterpart": "inbox/McREBEL在蓝耳净化中的作用， 张有权， 长荣农业科技.pdf",
+      "reason": "verified_single_slide_fragment_duplicate",
+      "size_mb": 0.099
+    }
+  ]
+}
