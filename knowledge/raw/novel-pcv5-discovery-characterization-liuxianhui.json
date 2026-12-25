@@ -1,0 +1,121 @@
+{
+  "slug": "novel-pcv5-discovery-characterization-liuxianhui",
+  "source_file": "14届10.18-会前会1-新型猪圆环病毒5型的发现、鉴定及病毒特性研究, 刘献辉，中国科学院微生物研究所.pdf",
+  "title": "新型猪圆环病毒5型（PCV5）的发现、鉴定及病毒特性研究",
+  "author": "刘献辉（中国科学院微生物研究所）",
+  "domain": "disease_clinical",
+  "card_template": "mechanism_science",
+  "priority": "P0",
+  "total_pdf_pages": 21,
+  "disease_names": [
+    "新型猪圆环病毒5型感染（PCV5）",
+    "猪圆环病毒相关疾病（PCVAD）"
+  ],
+  "pathogen": [
+    {
+      "fact": "背景回顾：既往已报道4种猪圆环病毒基因型（PCV1、PCV2、PCV3、PCV4，属圆环病毒科圆环病毒属）以及PCLV，其基因组与蛋白大小分别为：PCLV（3921–3950 nt，Cap 187–189 aa，Rep 310 aa）、PCV1（1758–1760 nt，Cap 230–233 aa，Rep 312 aa）、PCV2（1766–1768 nt，Cap 233–236 aa，Rep 314 aa）、PCV3（2000 nt，Cap 214 aa，Rep 296–297 aa）、PCV4（1700 nt，Cap 229 aa，Rep 292 aa）。",
+      "citation": "P3"
+    },
+    {
+      "fact": "CRESS DNA病毒（Eukaryotic Circular Rep-Encoding Single-Stranded DNA，真核生物复制酶蛋白编码的单股环状DNA病毒）广泛分布于植物、动物和人、真菌及硅藻中。",
+      "citation": "P4"
+    },
+    {
+      "fact": "圆环病毒复制与组装机制：Rep蛋白为多功能酶，负责切割和连接ssDNA并解旋dsDNA，在细胞核内与脱壳后的病毒ssDNA互作进行滚环复制；Cap为圆环病毒唯一结构蛋白，形成包裹基因组的衣壳并在表面携带抗原决定簇，同时参与吸附、入胞、基因组释放及核转运。",
+      "citation": "P5"
+    },
+    {
+      "fact": "PCV5基因组结构：单股环状DNA基因组，全长2904 nt，编码Cap（1182 nt）、Rep（1056 nt），并含有一个茎环结构（stem: 9 nt，loop: 17 nt）。",
+      "citation": "P9"
+    },
+    {
+      "fact": "遗传进化特征：12株PCV5的Rep与Cap氨基酸序列与PCV1–PCV4的一致性均较低（P11具体百分比在图中/文本截断未提取）；基于Rep的系统发育树表明PCV5遗传上独立于PCV1、PCV2、PCV3、PCV4、PCLV及多种人源CRESS DNA病毒，提示PCV5不属于已知病毒科。",
+      "citation": "P11, P13"
+    },
+    {
+      "fact": "Cap蛋白结构与VLP组装：AlphaFold结构预测及蛋白表达表明，PCV5 Cap结构与已发表的CRESS DNA病毒高度相似，呈经典果冻卷（jelly roll）结构域（由两个β-折叠片构成，每个含4条由loop连接的β-链）；缺失N端63个残基的PCV5 Cap变体在大肠杆菌中表达纯化后可自组装为与纯化PCV5相似的病毒样颗粒（VLPs）。",
+      "citation": "P8, P17"
+    },
+    {
+      "fact": "细胞分离与动物模型：从仔猪肠道组织在马立克氏病淋巴瘤细胞系（MDCC-MSB1）中经连续盲传获得PCV5分离株，细胞无致细胞病变效应（CPE）（P16）；尝试用PCV5攻毒小鼠建立动物疾病模型，结果表明PCV5不适合在小鼠中建立疾病模型（P19）。",
+      "citation": "P16, P19"
+    }
+  ],
+  "susceptible_groups": [
+    {
+      "group": "国内多省规模化猪场猪群、临床发病仔猪及繁殖障碍场死胎仔猪",
+      "detail": "广西、广东、湖南、云南、海南5省共17个猪场检出PCV5阳性；在临床12头猪、4头病理剖检仔猪及暴发繁殖障碍猪场的死胎仔猪中均检出PCV5 DNA。",
+      "citation": "P10, P14, P15"
+    }
+  ],
+  "clinical_signs": [
+    {
+      "stage_or_group": "临床检测猪群与繁殖障碍场死胎",
+      "signs": "12头猪的PCV5病毒Ct值与其临床症状密切相关；此外在其他暴发繁殖障碍的猪场死胎仔猪中也检出PCV5 DNA（具体临床症状分期及死胎数据未在文本展示）。",
+      "citation": "P14"
+    },
+    {
+      "stage_or_group": "背景对比：PCV2所致PCVAD",
+      "signs": "PCV2引起的猪圆环病毒相关疾病（PCVAD）主要包括断奶仔猪多系统衰竭综合征、猪皮炎与肾病综合征及繁殖系统疾病；PCV3自2016年报道以来在全球广泛流行并与一系列PCVAD相关；作者将PCV5定位为一种新型PCVAD相关CRESS DNA病毒。",
+      "citation": "P3, P21"
+    }
+  ],
+  "necropsy_lesions": [
+    {
+      "lesion": "组织嗜性与回肠组织病理损伤",
+      "detail": "当病毒DNA水平较低时，PCV5 DNA在肠道组织、肠系膜淋巴结（intestinal lymph nodes）和粪便中浓度较高；值得注意的是PCV5可穿过血脑屏障，在脑组织样本中检测到高水平病毒DNA（P14）。对4头仔猪的病理学检查显示，器官病变与PCV5 DNA拷贝数密切相关，4头仔猪的回肠病理损伤均较严重，提示PCV5拷贝数与传染病严重程度密切相关（P15）。",
+      "citation": "P14, P15"
+    }
+  ],
+  "differential_points": [
+    {
+      "comparison": "PCV5 与 PCV1–PCV4、PCLV 的基因组与分类学差异",
+      "detail": "PCV5基因组长达2904 nt（Cap 1182 nt、Rep 1056 nt，茎9 nt/环17 nt），显著大于PCV1–PCV4（1700–2000 nt）而小于PCLV（3921–3950 nt）；基于Rep的系统发育分析提示PCV5遗传上独立于PCV1–PCV4、PCLV及多种人源CRESS DNA病毒，不属于已知病毒科。",
+      "citation": "P3, P9, P13"
+    }
+  ],
+  "lab_diagnosis": [
+    {
+      "method": "全基因测序、保守引物设计与qPCR定量检测",
+      "detail": "建立qPCR用于流行病学调查与组织病毒载量测定（Ct值/拷贝数）；在全国监测中，540份受检样品PCV5阳性率为54.4%（294/540），70个猪场中24.3%（17/70）为阳性（覆盖广西、广东、湖南、云南、海南5省）。",
+      "citation": "P8, P10, P14, P15"
+    },
+    {
+      "method": "基于PCV5病毒样颗粒（VLPs）的ELISA血清学检测方法",
+      "detail": "利用大肠杆菌表达纯化的缺失N端63个残基的PCV5 Cap蛋白自组装形成VLPs，并基于此建立了PCV5 VLPs-ELISA血清学检测方法（P18仅含标题，具体灵敏度/特异性指标位于图片内未提取）。",
+      "citation": "P8, P17, P18"
+    }
+  ],
+  "biosecurity_and_control": [
+    {
+      "category": "新发病毒监测与未来研究启示",
+      "detail": "对新发病毒的监测和研究有助于更科学应对新发传染病流行，解决部分规模化猪场难以准确识别病因与缺乏针对性防控措施的问题（P6–P7）。作者提出未来仍需深入研究PCV5的致病性、致病机制、与其他疫病的协同致病机制，以及其流行规律与作为临床疾病标志物（“猪信号”）指导生猪生产的潜力（P21）。原文未提出具体疫苗免疫或药物治疗方案。",
+      "citation": "P6, P7, P21"
+    }
+  ],
+  "notifiable_disease": false,
+  "research_workflow_and_findings": [
+    {
+      "step": "五步研究技术路线",
+      "detail": "1）样品采集（临床背景排查）→ 2）全基因测序与保守引物设计 → 3）病毒分离、纯化与形态学鉴定 → 4）建立ELISA血清学检测与qPCR → 5）结构预测（AlphaFold）、蛋白表达与VLP组装。",
+      "citation": "P8"
+    },
+    {
+      "step": "流行病学分布",
+      "detail": "检出阳性率：样品54.4%（294/540），猪场24.3%（17/70），阳性场分布于广西、广东、湖南、云南、海南5省。",
+      "citation": "P10"
+    }
+  ],
+  "image_only_or_minimal_text_pages": [
+    "P2（目录页，35字）",
+    "P11（含成对氨基酸一致性矩阵图，纯文本在'with'处截断，未提取具体百分比数值）",
+    "P12（仅标题'Biochemical characteristics of PCV5 Rep'，43字，生化特性图表在图片内未提取）",
+    "P13（含Rep系统发育树图，仅提取分类学结论）",
+    "P15（含4头仔猪组织病理照片与Fig A拷贝数关联图，仅提取文字结论）",
+    "P16（含电镜形态鉴定图）",
+    "P18（仅标题'A PCV5 Virus-like particles (VLPs)-based ELISA which was developed'，66字，ELISA数据图在图片内未提取）",
+    "P19（含小鼠攻毒模型试验图，仅提取不适合建模结论）",
+    "P20（仅标题'Diagram of infected animals with PCV5'，40字，示意图在图片内未提取）"
+  ],
+  "extraction_note": "经pdfinfo确认共21页，pdftotext完整提取21页文本。P11氨基酸一致性数值、P12 Rep生化特性、P18 VLP-ELISA性能数据及P20感染示意图位于图片内，未做主观推测。按安全边界原则，不展开具体细胞培养传代操作配方或引物序列细节。"
+}

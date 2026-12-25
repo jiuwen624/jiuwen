@@ -1,0 +1,109 @@
+{
+  "slug": "tiamulin-mycoplasma-susceptibility-practice-renjinglei",
+  "source_file": "14届10.18-会前会1-泰妙菌素防控支原体肺炎的药物敏感性测定与应用实践，任静雷，礼蓝（上海）动物保健.pdf",
+  "title": "泰妙菌素防控支原体肺炎的药物敏感性测定与应用实践",
+  "author": "任静雷（礼蓝动保技术服务经理 / 委托方：礼蓝（上海）动物保健有限公司，授托方：江苏农科院动物卫生研究所）",
+  "domain": "disease_clinical",
+  "card_template": "clinical_disease",
+  "priority": "P0",
+  "total_pdf_pages": 18,
+  "disease_names": [
+    "猪支原体肺炎（Mycoplasma hyopneumoniae, Mhp）",
+    "猪呼吸道疾病综合征（PRDC）",
+    "猪鼻支原体感染（Mycoplasma hyorhinis）"
+  ],
+  "pathogen": [
+    {
+      "fact": "猪呼吸道疾病综合征（PRDC）是多种因素导致的综合征：原发病原包括猪繁殖与呼吸综合征病毒（PRRSV）、圆环病毒2型（PCV-2）、猪流感病毒（Influenza）、伪狂犬病毒（Aujeszky）和猪肺炎支原体（Mycoplasma hyopneumoniae）；继发病原包括胸膜肺炎放线杆菌（APP）、副猪嗜血杆菌（Haemophilus parasuis）、猪链球菌（Streptococcus suis）和猪鼻支原体（Mycoplasma hyorhinis）。",
+      "citation": "P2"
+    }
+  ],
+  "susceptible_groups": [
+    {
+      "group": "生长育肥猪（Grow-finish farm，原文重点提及25 kg、50 kg、75 kg、100 kg不同体重阶段采食换算）",
+      "detail": "生长育肥猪面临PRDC（原发PCV-2、PRRSV、Mhp等 + 继发APP等）及肠道慢性消耗性疾病（回肠炎、猪痢疾）双重健康挑战。",
+      "citation": "P12, P14"
+    }
+  ],
+  "clinical_signs": [
+    {
+      "stage_or_group": "猪支原体肺炎（常呈亚临床感染及慢性消耗表现）",
+      "signs": "常呈现亚临床感染；临床症状表现为干咳（non-productive cough）、料肉比（FCR）升高、平均日增重（ADG）降低、猪群均匀度变差、淘汰率和死亡率增加。",
+      "citation": "P3"
+    }
+  ],
+  "necropsy_lesions": [
+    {
+      "lesion": "肺脏颅腹侧红色至紫色实变区（提示性病变）",
+      "detail": "根据病程发展导致不同程度病理损伤，典型在肺尖叶、心叶、副叶和膈叶的颅腹侧出现红色至紫色实变区（Red to purple-coloured areas of consolidation）。",
+      "citation": "P3"
+    }
+  ],
+  "differential_points": [
+    {
+      "comparison": "PRDC原发病原与继发病原归类",
+      "detail": "原文将M. hyopneumoniae与PRRSV、PCV-2、SIV、伪狂犬病毒共同列为PRDC原发病原，将APP、副猪嗜血杆菌、猪链球菌与猪鼻支原体（M. hyorhinis）列为继发病原；生长育肥猪慢性消耗性疾病亦需区分呼吸道综合征（PRDC）与肠道疾病（回肠炎、猪痢疾）。",
+      "citation": "P2, P14"
+    },
+    {
+      "comparison": "猪肺炎支原体（M. hyopneumoniae）与猪鼻支原体（M. hyorhinis）对泰妙菌素MIC范围对比",
+      "detail": "历年文献与国内测定显示，M. hyopneumoniae对泰妙菌素MIC范围为0.002–0.25 μg/mL（中国2020年0.03–0.25 μg/mL，中国2025年0.004–0.063 μg/mL）；M. hyorhinis对泰妙菌素MIC范围为0.024–1.0 μg/mL（含0.024–0.39、0.06–1.0、0.048–0.097、0.256–1.0 μg/mL等文献报道）。",
+      "citation": "P12"
+    }
+  ],
+  "lab_diagnosis": [
+    {
+      "method": "PCR检测",
+      "detail": "最常见的诊断方法，可用于检测肺组织、鼻拭子、气管支气管刷检或灌洗液样本。",
+      "citation": "P4"
+    },
+    {
+      "method": "ELISA血清抗体检测",
+      "detail": "可检测血清中的M. hyopneumoniae抗体，但需注意抗体可能来自母源抗体、自然感染或疫苗接种。",
+      "citation": "P4"
+    },
+    {
+      "method": "体外药物敏感性测定（肉汤微量稀释法 MIC）",
+      "detail": "委托江苏农科院动物卫生研究所动物支原体创新团队使用KM2液体培养基（批号20250616）与纯度98.9%泰妙菌素（批号ERS10050，初始浓度1280 μg/mL，水溶），测定21株M. hyopneumoniae CCU滴度并参考Hannan (Vet Res. 2000) 采用肉汤微量稀释法测定MIC。",
+      "citation": "P6, P7, P8, P18"
+    }
+  ],
+  "biosecurity_and_control": [
+    {
+      "category": "综合防控四维策略",
+      "detail": "涵盖诊断（PCR/ELISA）、抗菌药物治疗与控制（有效类别包括四环素类、大环内酯类、截短侧耳素类和氟喹诺酮类）、疫苗免疫（广泛使用，可减轻临床症状和肺部病变、提高生产性能、降低呼吸道细菌载量和场内感染率）以及净化（Eradication）。",
+      "citation": "P4"
+    },
+    {
+      "category": "基于PK/PD与药敏数据的泰妙菌素精准用药原则（原文文献与建议参数，严禁脱离执业兽医自行照搬）",
+      "detail": "1）文献PK数据（Proc. AASV Chicago p.115-118）：饲料添加延胡索酸泰妙菌素（THF）38.5 ppm（1.98 mg/kg bw）肺组织浓度低于检测限LOQ（0.94 μg/g）；110 ppm（6.6 mg/kg bw）肺组织浓度达1.46 μg/g（结肠内容物2.84 μg/g、估算回肠内容物0.8 μg/g）；220 ppm（13.2 mg/kg bw）肺组织浓度1.99 μg/g（结肠黏液1.57 μg/g、结肠内容物8.05 μg/g、估算回肠内容物2.4 μg/g）（P11）。2）原文建议参数：饲料添加泰妙菌素6.6 mg/kg体重，疗程连续7–14天，血浆与肺组织药物浓度超过Mhp MIC90（0.032 μg/mL）；按不同体重猪群采食量换算参考添加浓度为25 kg 137.5 ppm、50 kg 143.5 ppm、75 kg 165.0 ppm、100 kg 206.3 ppm（P12, P13）。3）联合用药原则：控制呼吸道问题建议与四环素类药物联合使用；慢性消耗性疾病改善方案提及呼吸道用“泰妙菌素+金霉素+（氟苯尼考）”、肠道用“泰妙菌素+金霉素”（P13, P14, P16）。4）原文安全合规声明：必须遵循药物标签和说明书，在执业兽医指导下结合猪场实际情况选择疗程，按猪只实际公斤体重换算剂量，并严格遵守每种药物的休药期（原文未给出具体休药期天数，严禁编造）。",
+      "citation": "P11, P12, P13, P14, P16"
+    }
+  ],
+  "notifiable_disease": false,
+  "mic_and_field_trial_data": [
+    {
+      "metric": "2025年21株中国分离M. hyopneumoniae对泰妙菌素MIC测定结果",
+      "value": "MIC Range: 0.004–0.063 μg/mL；MIC50: 0.016 μg/mL；MIC90: 0.032 μg/mL",
+      "citation": "P7, P9"
+    },
+    {
+      "metric": "2025年 vs 2020年中国分离株MIC纵向对比",
+      "value": "2025年 MIC Range 0.004–0.063、MIC50 0.016、MIC90 0.032 μg/mL；2020年 MIC Range 0.03–0.25、MIC50 0.06、MIC90 0.12 μg/mL。结论：中国分离M. hyopneumoniae对泰妙菌素表现出高度一致的敏感性，未发现耐药性。",
+      "citation": "P10, P13, P16"
+    },
+    {
+      "metric": "221个农场田间应用效果与经济效益",
+      "value": "饲料添加泰妙菌素有效控制育肥猪呼吸道和肠道慢性消耗性疾病：料肉比（FCR）降低0.2、改善平均日增重（ADG）和猪群均匀度、降低死亡和淘汰、投入产出比（ROI）达1:7.315。",
+      "citation": "P15, P16"
+    }
+  ],
+  "image_only_or_minimal_text_pages": [
+    "P3（含猪支原体肺炎肺脏实变病变照片）",
+    "P7/P8（含培养基/微量稀释法试验示意图）",
+    "P9（含21株分离株MIC分布柱状图，仅提取MIC范围、MIC50、MIC90汇总值，未提取单株频次）",
+    "P15（含221个农场田间效益图示，仅提取FCR降0.2、改善ADG与均匀度、降死淘、ROI 1:7.315文字结论）",
+    "P18（致谢页，190字）"
+  ],
+  "extraction_note": "经pdfinfo确认共18页，pdftotext完整提取18页文本。所有MIC、肺组织PK浓度及6.6 mg/kg bw（7–14天）与体重换算ppm数值均严格源自原文P9–P14；原文P14虽强调严格遵守休药期但未给出具体休药期天数，故未作任何编造。注：P7原文中文写'CUU滴度'，对应英文正确为'CCU titers'。"
+}

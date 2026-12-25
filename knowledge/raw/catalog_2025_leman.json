@@ -1,14 +1,14 @@
 {
   "model": "gemini-decision-1",
   "policy": "full_inclusion_dedup_only",
-  "total_files": 243,
+  "total_files": 234,
   "counts": {
-    "INCLUDE": 243
+    "INCLUDE": 234
   },
   "by_domain": {
     "biosecurity_air_filtration": 31,
     "diagnostics_surveillance": 16,
-    "disease_clinical": 64,
+    "disease_clinical": 55,
     "economics_industry_ai": 31,
     "nutrition_metabolism": 40,
     "production_environment": 13,
@@ -16,20 +16,20 @@
     "talent_training_breeding": 22
   },
   "by_template": {
-    "field_sop_case": 174,
-    "mechanism_science": 54,
-    "clinical_disease": 15
+    "field_sop_case": 169,
+    "mechanism_science": 53,
+    "clinical_disease": 12
   },
   "by_priority": {
-    "P0": 65,
+    "P0": 56,
     "P1": 20,
     "P2": 158
   },
   "by_input_mode": {
-    "text": 222,
+    "text": 213,
     "pdf_5page": 21
   },
-  "total_input_tokens": 671812,
+  "total_input_tokens": 648718,
   "total_output_tokens": 0,
   "items": [
     {
@@ -849,22 +849,6 @@
       "output_tokens": 0
     },
     {
-      "file": "inbox/14届10.18-会前会1-2种PRRSV驯化方式的应用效果对比与分析，张超，广西扬翔集团.pdf",
-      "size_mb": 2.83,
-      "pages": 26,
-      "raw_text_chars": 12716,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.8939,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.9095,
-      "is_core_swine_disease": 0.9801,
-      "priority": "P0",
-      "input_tokens": 2270,
-      "output_tokens": 0
-    },
-    {
       "file": "inbox/非洲猪瘟疫苗的研制;现状和未来反方向，道格拉斯·格莱德, 美国农业部.pdf",
       "size_mb": 2.58,
       "pages": 35,
@@ -878,22 +862,6 @@
       "is_core_swine_disease": 0.9769,
       "priority": "P0",
       "input_tokens": 3841,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/13届会前会4-猪回肠炎–一个巨大经济疾病的禁区，苏普特·瓦塔纳潘萨克，朱拉隆功大学.pdf",
-      "size_mb": 3.78,
-      "pages": 26,
-      "raw_text_chars": 7640,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.9077,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.5634,
-      "is_core_swine_disease": 0.9754,
-      "priority": "P0",
-      "input_tokens": 3850,
       "output_tokens": 0
     },
     {
@@ -1041,22 +1009,6 @@
       "output_tokens": 0
     },
     {
-      "file": "inbox/14届10.18-会前会1- 一例规模化猪场蓝耳混群感染处置案例分析，赵凤奎，齐鲁动物保健.pdf",
-      "size_mb": 1.24,
-      "pages": 24,
-      "raw_text_chars": 10035,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.9357,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.9837,
-      "is_core_swine_disease": 0.9699,
-      "priority": "P0",
-      "input_tokens": 2336,
-      "output_tokens": 0
-    },
-    {
       "file": "inbox/猪呼吸系统疾病的防控，玛丽亚·皮特斯，明尼苏达大学.pdf",
       "size_mb": 2.07,
       "pages": 27,
@@ -1070,22 +1022,6 @@
       "is_core_swine_disease": 0.9694,
       "priority": "P0",
       "input_tokens": 1779,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/14届10.18-会前会1-新型猪圆环病毒5型的发现、鉴定及病毒特性研究, 刘献辉，中国科学院微生物研究所.pdf",
-      "size_mb": 5.82,
-      "pages": 21,
-      "raw_text_chars": 7010,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.8938,
-      "card_template": "mechanism_science",
-      "template_confidence": 0.8859,
-      "is_core_swine_disease": 0.9691,
-      "priority": "P0",
-      "input_tokens": 2066,
       "output_tokens": 0
     },
     {
@@ -1137,22 +1073,6 @@
       "output_tokens": 0
     },
     {
-      "file": "inbox/14届10.18-会前会1-泰妙菌素防控支原体肺炎的药物敏感性测定与应用实践，任静雷，礼蓝（上海）动物保健.pdf",
-      "size_mb": 1.48,
-      "pages": 18,
-      "raw_text_chars": 11984,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.9607,
-      "card_template": "clinical_disease",
-      "template_confidence": 0.5345,
-      "is_core_swine_disease": 0.966,
-      "priority": "P0",
-      "input_tokens": 2459,
-      "output_tokens": 0
-    },
-    {
       "file": "inbox/分会8_自繁自养场后备母猪的蓝耳防控--王伟松.pdf",
       "size_mb": 4.3,
       "pages": 29,
@@ -1166,22 +1086,6 @@
       "is_core_swine_disease": 0.9651,
       "priority": "P0",
       "input_tokens": 2541,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/14届10.18-会前会1- 一例猪肺炎支原体不稳定农场的处置及经验总结, 刘源，瑞东农牧.pdf",
-      "size_mb": 1.9,
-      "pages": 29,
-      "raw_text_chars": 18207,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.8159,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.9308,
-      "is_core_swine_disease": 0.9645,
-      "priority": "P0",
-      "input_tokens": 2679,
       "output_tokens": 0
     },
     {
@@ -1569,38 +1473,6 @@
       "output_tokens": 0
     },
     {
-      "file": "inbox/13届会前会4-猪圆环病毒病流行及防治措施，左玉柱，河北农业大学.pdf",
-      "size_mb": 1.33,
-      "pages": 27,
-      "raw_text_chars": 16385,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.686,
-      "card_template": "clinical_disease",
-      "template_confidence": 0.6557,
-      "is_core_swine_disease": 0.9357,
-      "priority": "P0",
-      "input_tokens": 2143,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/13届会前会7-规模化猪场猪流感防控措施及免疫评估，路伟，华威特.pdf",
-      "size_mb": 2.88,
-      "pages": 40,
-      "raw_text_chars": 29591,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.8785,
-      "card_template": "clinical_disease",
-      "template_confidence": 0.4225,
-      "is_core_swine_disease": 0.9348,
-      "priority": "P0",
-      "input_tokens": 2751,
-      "output_tokens": 0
-    },
-    {
       "file": "inbox/Oct.22_规模猪场非洲猪瘟常态化防范原理和控制策略_伍少钦，新航道.pdf",
       "size_mb": 17.93,
       "pages": 51,
@@ -1630,22 +1502,6 @@
       "is_core_swine_disease": 0.9306,
       "priority": "P0",
       "input_tokens": 2626,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/14届10.18-会前会1-某PED双阴GP场转阳后采用部分清群净化的案例研究，吴硕文，环山集团.pdf",
-      "size_mb": 2.41,
-      "pages": 18,
-      "raw_text_chars": 12926,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.6823,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.9978,
-      "is_core_swine_disease": 0.9297,
-      "priority": "P0",
-      "input_tokens": 2540,
       "output_tokens": 0
     },
     {
