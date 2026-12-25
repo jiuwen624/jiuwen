@@ -1,0 +1,132 @@
+{
+  "slug": "wildtype-prrsv-introduction-risk-torremorell",
+  "source_file": "13届10.27-分会 - 了解野生型 PRRS 病毒感染和引入风险，蒙特塞拉特·托雷莫雷尔，明尼苏达大学.pdf",
+  "title": "了解野生型 PRRS 病毒感染和引入风险",
+  "author": "蒙特塞拉特·托雷莫雷尔（Montserrat Torremorell, DVM, PhD）& Jose Angulo, DVM, MS（明尼苏达大学）",
+  "domain": "disease_clinical",
+  "card_template": "field_sop_case",
+  "priority": "P0",
+  "total_pdf_pages": 19,
+  "disease_names": [
+    "猪繁殖与呼吸综合征（PRRS）",
+    "野生型PRRS病毒感染（WT-PRRSV）"
+  ],
+  "pathogen": [
+    {
+      "fact": "猪繁殖与呼吸综合征病毒（PRRSV）是影响北美养猪业最重要的病毒，于20世纪80年代末首次被描述，90年代初在欧洲和北美被发现。",
+      "citation": "P2"
+    },
+    {
+      "fact": "生长猪是遗传多样性PRRSV的重要宿主：在60个断奶到育成（W-F）位点中检出19种不同的野生型PRRSV（WT-PRRSV），且不同生产公司间存在基因相似的WT-PRRSV毒株（如A/C/E/J、A/E、E/D）。",
+      "citation": "P12, P18"
+    },
+    {
+      "fact": "间接传播路线在生长育肥猪群引入WT-PRRSV中发挥关键作用，特别是运输、外包卡车移除死猪以及维护和修理人员进入等事件。",
+      "citation": "P16, P17, P18"
+    }
+  ],
+  "susceptible_groups": [
+    {
+      "group": "繁殖母猪群与生长育肥猪群（W-F）",
+      "detail": "全群超过90%的存栏猪为生长猪，生长育成猪群占PRRS行业年损失的54%（3.62亿美元/年），繁殖群占46%；即使来源于PRRSV阴性或稳定育种群的断奶猪，进入W-F场后仍频繁发生WT-PRRSV感染。",
+      "citation": "P3, P5, P7, P11, P18"
+    }
+  ],
+  "clinical_signs": [
+    {
+      "stage_or_group": "母猪与生长猪",
+      "signs": "导致母猪繁殖失败和猪的呼吸系统问题；研究日常日志将“影响10%以上猪的咳嗽”作为临床症状监测事件之一。",
+      "citation": "P2, P15"
+    }
+  ],
+  "necropsy_lesions": [],
+  "differential_points": [],
+  "lab_diagnosis": [
+    {
+      "method": "固定空间口腔液采样 + PRRSV RT-PCR 与 ELISA",
+      "detail": "每4周收集一次口腔液，采用固定空间取样（8根绳/现场/次），在放置后第3、8、12、16、20和25周共约6次采样，进行个体PRRSV RT-PCR和ELISA检测。",
+      "citation": "P8, P15"
+    },
+    {
+      "method": "ORF5 测序区分疫苗样毒株与野生型（WT-PRRSV）",
+      "detail": "选取每次阳性采样事件中Ct值最低的样本进行ORF5测序；若与疫苗样病毒的核苷酸差异大于2.0%，则分类为野生型PRRSV（WT-PRRSV）。",
+      "citation": "P8"
+    }
+  ],
+  "biosecurity_and_control": [
+    {
+      "category": "AASV繁殖猪群分类背景",
+      "detail": "I-A类（阳性不稳定高患病率）、I-B类（阳性不稳定低患病率）、II类（阳性稳定）、II-vx类（疫苗接种阳性稳定）、III类（假定阴性）、IV类（阴性）；尽管大量投资集中在繁殖群，2023–2024年SHIC报告母猪场PRRS发病率仍约20%。",
+      "citation": "P3, P4"
+    },
+    {
+      "category": "生长育肥期日常风险事件日志监控",
+      "detail": "通过每日日志清单追踪8类高风险事件：接种疫苗、需额外人员的大规模治疗、临床症状（>10%猪咳嗽）、亚群转移至其他地点、现场淘汰、访客和维修人员进入、装载上市猪、粪便清除。",
+      "citation": "P15"
+    },
+    {
+      "category": "生长育肥猪生物控制与生物隔离改进重点",
+      "detail": "外包卡车处置死猪与WT-PRRSV循环相关，维护和修复人员进入与WT-PRRSV感染相关；迫切需要针对运输、死猪移除、维修人员等间接引入路线升级生长肥育猪的生物控制和生物隔离措施。",
+      "citation": "P16, P17, P18"
+    }
+  ],
+  "key_data_points": [
+    {
+      "metric": "北美PRRS行业经济成本",
+      "value": "年成本6.64亿美元（每天180万美元）；每头母猪255美元，每头猪6–15美元；其中生长育成猪群每年3.62亿美元（占54%），繁殖群占46%（Holtkamp et al., 2013）。",
+      "citation": "P2, P5"
+    },
+    {
+      "metric": "SHIC母猪场PRRS发病率（2023–2024）",
+      "value": "约20%。",
+      "citation": "P4"
+    },
+    {
+      "metric": "队列规模与场地特征（n=63个W-F位点，10家公司）",
+      "value": "位于明尼苏达州和爱荷华州；每场地猪空间中位数4,560（1,200–9,600），每场地猪舍中位数2栋（1–6），每舍空间中位数2,400（700–5,000）；57个（90%）接种PRRS疫苗，6个（10%）未接种；58个站点提供死亡率收尾数据。",
+      "citation": "P7, P8, P9"
+    },
+    {
+      "metric": "WT-PRRSV检出率与序列占比（剔除首采阳性3群后n=60）",
+      "value": "26%（36/139）的测序序列归类为WT-PRRSV；42%（25/60）的W-F位点检出WT-PRRSV（Chi-square p=0.087）。",
+      "citation": "P11, P13"
+    },
+    {
+      "metric": "WT-PRRSV毒株多样性与公司分布",
+      "value": "共检出19种不同WT-PRRSV；70%（7/10）的生产公司至少有1个WT-PRRSV阳性位点；平均每公司3个（0–6个）不同WT-PRRSV集群/变体。",
+      "citation": "P12"
+    },
+    {
+      "metric": "WT-PRRSV感染时机与死亡率关系",
+      "value": "感染与未感染WT-PRRSV猪群总体死亡率无统计学差异（排列检验p=0.07）；但早期（放置后8周）确诊WT-PRRSV的死亡率显著高于后期（放置后20周）确诊组（P<0.05）。",
+      "citation": "P14"
+    }
+  ],
+  "sop_steps_and_protocols": [
+    {
+      "step": "1. 建立生长育肥场固定频次口腔液监测",
+      "detail": "从PRRSV阴性/稳定母猪场转入的W-F猪群，在放置后第3、8、12、16、20、25周每4周固定空间采集8根绳口腔液，做RT-PCR与ELISA。",
+      "citation": "P7, P8, P15"
+    },
+    {
+      "step": "2. 最低Ct值样本ORF5测序甄别野毒引入",
+      "detail": "对每次阳性采样中Ct值最低样本进行ORF5测序，以与疫苗株核苷酸差异>2.0%为界区分WT-PRRSV与疫苗样毒株。",
+      "citation": "P8"
+    },
+    {
+      "step": "3. 推行8项高风险事件每日活动日志",
+      "detail": "同步记录疫苗接种、大规模治疗、>10%咳嗽、亚群转移、现场淘汰、访客/维修人员进入、上市装猪与粪便清除，结合测序时间点定位引入风险源。",
+      "citation": "P15, P16, P17"
+    },
+    {
+      "step": "4. 封堵间接引入高风险通道",
+      "detail": "重点强化外包死猪清运卡车、市场运输车辆及维修/维护人员入场的生物隔离与生物控制措施，防范早期（如8周内）野毒侵入导致死亡率跃升。",
+      "citation": "P14, P16, P17, P18"
+    }
+  ],
+  "notifiable_disease": true,
+  "image_only_or_minimal_text_pages": [
+    "P6（0字符，纯图片/空白页）"
+  ],
+  "extraction_note": "全篇19页均经pdftotext提取；P6为0字符纯图片页；P4、P10、P13、P14、P16、P17包含嵌入折线图、箱线图、树状图或柱状图，纯文本未提取具体图形纵轴数值，已如实说明且未臆测。"
+}

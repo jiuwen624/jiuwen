@@ -1,14 +1,14 @@
 {
   "model": "gemini-decision-1",
   "policy": "full_inclusion_dedup_only",
-  "total_files": 252,
+  "total_files": 243,
   "counts": {
-    "INCLUDE": 252
+    "INCLUDE": 243
   },
   "by_domain": {
     "biosecurity_air_filtration": 31,
     "diagnostics_surveillance": 16,
-    "disease_clinical": 73,
+    "disease_clinical": 64,
     "economics_industry_ai": 31,
     "nutrition_metabolism": 40,
     "production_environment": 13,
@@ -16,20 +16,20 @@
     "talent_training_breeding": 22
   },
   "by_template": {
-    "field_sop_case": 182,
+    "field_sop_case": 174,
     "mechanism_science": 54,
-    "clinical_disease": 16
+    "clinical_disease": 15
   },
   "by_priority": {
-    "P0": 74,
+    "P0": 65,
     "P1": 20,
     "P2": 158
   },
   "by_input_mode": {
-    "text": 231,
+    "text": 222,
     "pdf_5page": 21
   },
-  "total_input_tokens": 695848,
+  "total_input_tokens": 671812,
   "total_output_tokens": 0,
   "items": [
     {
@@ -897,22 +897,6 @@
       "output_tokens": 0
     },
     {
-      "file": "inbox/13届10.27-分会 - 了解野生型 PRRS 病毒感染和引入风险，蒙特塞拉特·托雷莫雷尔，明尼苏达大学.pdf",
-      "size_mb": 1.38,
-      "pages": 19,
-      "raw_text_chars": 2796,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.7253,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.7119,
-      "is_core_swine_disease": 0.975,
-      "priority": "P0",
-      "input_tokens": 2476,
-      "output_tokens": 0
-    },
-    {
       "file": "inbox/非洲猪瘟弱毒株的田间多样性，闫之春，新希望六和.pdf",
       "size_mb": 7.9,
       "pages": 53,
@@ -945,22 +929,6 @@
       "output_tokens": 0
     },
     {
-      "file": "inbox/13届10.26-主论坛 – 控制流感的挑战，蒙特塞拉特·托雷莫雷尔，明尼苏达大学.pdf",
-      "size_mb": 1.88,
-      "pages": 34,
-      "raw_text_chars": 4079,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.9585,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.7849,
-      "is_core_swine_disease": 0.9736,
-      "priority": "P0",
-      "input_tokens": 3218,
-      "output_tokens": 0
-    },
-    {
       "file": "inbox/14届10.19-分会3-欧洲的非洲猪瘟控制 - 吸取和未吸取的经验教训，海科·纳图斯, 伯尼尔大学.pdf",
       "size_mb": 9.35,
       "pages": 40,
@@ -977,22 +945,6 @@
       "output_tokens": 0
     },
     {
-      "file": "inbox/13届会前会1-规模化猪场利用血清净化蓝耳病的实践和应用，杜兴乾，派斯通畜牧技术咨询（上海）有限公司.pdf",
-      "size_mb": 1.28,
-      "pages": 26,
-      "raw_text_chars": 21561,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.9038,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.9673,
-      "is_core_swine_disease": 0.9727,
-      "priority": "P0",
-      "input_tokens": 2446,
-      "output_tokens": 0
-    },
-    {
       "file": "inbox/分会4_四周批模式 PED紧急处置方案与效果评估.pdf",
       "size_mb": 2.59,
       "pages": 34,
@@ -1006,22 +958,6 @@
       "is_core_swine_disease": 0.9727,
       "priority": "P0",
       "input_tokens": 4182,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/13届10.27-分会 - 蓝耳病L1C.5 和其他剧毒蓝耳病病毒，马特·艾尔森，霍顿农场.pdf",
-      "size_mb": 0.94,
-      "pages": 26,
-      "raw_text_chars": 2272,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.9453,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.5193,
-      "is_core_swine_disease": 0.9725,
-      "priority": "P0",
-      "input_tokens": 2320,
       "output_tokens": 0
     },
     {
@@ -1281,22 +1217,6 @@
       "output_tokens": 0
     },
     {
-      "file": "inbox/13届10.26-分会3 - PED 控制原理，蒙特塞拉特·托雷莫雷尔，明尼苏达大学.pdf",
-      "size_mb": 1.02,
-      "pages": 23,
-      "raw_text_chars": 1651,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.9565,
-      "card_template": "clinical_disease",
-      "template_confidence": 0.4829,
-      "is_core_swine_disease": 0.9632,
-      "priority": "P0",
-      "input_tokens": 1888,
-      "output_tokens": 0
-    },
-    {
       "file": "inbox/分会5_我国猪圆环病毒的流行现状与诊断 - 李向东.pdf",
       "size_mb": 1.77,
       "pages": 35,
@@ -1326,22 +1246,6 @@
       "is_core_swine_disease": 0.9628,
       "priority": "P0",
       "input_tokens": 4016,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/13届会前会1-蓝耳是可以管理好的条件性疾病，黄建平，PSY应用研究院.pdf",
-      "size_mb": 2.15,
-      "pages": 34,
-      "raw_text_chars": 14662,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.7498,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.8639,
-      "is_core_swine_disease": 0.9627,
-      "priority": "P0",
-      "input_tokens": 2193,
       "output_tokens": 0
     },
     {
@@ -1422,22 +1326,6 @@
       "is_core_swine_disease": 0.9576,
       "priority": "P0",
       "input_tokens": 3971,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/13届会前会4-中药防治蓝耳病的研究及创新应用，曾忠良，恒通动保.pdf",
-      "size_mb": 11.99,
-      "pages": 69,
-      "raw_text_chars": 4107,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.9521,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.3662,
-      "is_core_swine_disease": 0.9568,
-      "priority": "P0",
-      "input_tokens": 3984,
       "output_tokens": 0
     },
     {
@@ -1681,22 +1569,6 @@
       "output_tokens": 0
     },
     {
-      "file": "inbox/13届10.27-分会 - 精准剔除技术在猪蓝耳病净化中的应用 （续）， 伍少钦，广东京基智农.pdf",
-      "size_mb": 1.6,
-      "pages": 28,
-      "raw_text_chars": 13350,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.864,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.9433,
-      "is_core_swine_disease": 0.9428,
-      "priority": "P0",
-      "input_tokens": 2431,
-      "output_tokens": 0
-    },
-    {
       "file": "inbox/13届会前会4-猪圆环病毒病流行及防治措施，左玉柱，河北农业大学.pdf",
       "size_mb": 1.33,
       "pages": 27,
@@ -1806,22 +1678,6 @@
       "is_core_swine_disease": 0.9167,
       "priority": "P0",
       "input_tokens": 3552,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/13届10.27-主论坛 - 如何设计和控制根除计划？海科·纳图斯，伯尔尼大学.pdf",
-      "size_mb": 3.05,
-      "pages": 37,
-      "raw_text_chars": 6257,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.7766,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.9016,
-      "is_core_swine_disease": 0.9138,
-      "priority": "P0",
-      "input_tokens": 3080,
       "output_tokens": 0
     },
     {
