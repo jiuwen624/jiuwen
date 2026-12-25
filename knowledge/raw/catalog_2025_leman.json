@@ -1,35 +1,35 @@
 {
   "model": "gemini-decision-1",
   "policy": "full_inclusion_dedup_only",
-  "total_files": 260,
+  "total_files": 252,
   "counts": {
-    "INCLUDE": 260
+    "INCLUDE": 252
   },
   "by_domain": {
-    "biosecurity_air_filtration": 34,
-    "diagnostics_surveillance": 19,
+    "biosecurity_air_filtration": 31,
+    "diagnostics_surveillance": 16,
     "disease_clinical": 73,
-    "economics_industry_ai": 33,
+    "economics_industry_ai": 31,
     "nutrition_metabolism": 40,
     "production_environment": 13,
     "reproduction_gilt_sow": 26,
     "talent_training_breeding": 22
   },
   "by_template": {
-    "field_sop_case": 189,
+    "field_sop_case": 182,
     "mechanism_science": 54,
-    "clinical_disease": 17
+    "clinical_disease": 16
   },
   "by_priority": {
-    "P0": 82,
+    "P0": 74,
     "P1": 20,
     "P2": 158
   },
   "by_input_mode": {
-    "text": 239,
+    "text": 231,
     "pdf_5page": 21
   },
-  "total_input_tokens": 720008,
+  "total_input_tokens": 695848,
   "total_output_tokens": 0,
   "items": [
     {
@@ -49,38 +49,6 @@
       "output_tokens": 0
     },
     {
-      "file": "inbox/分会5_家庭农场PCV2感染减量化实践路径与效果评估-殷华平（贵州富之源集团）.pdf",
-      "size_mb": 3.38,
-      "pages": 29,
-      "raw_text_chars": 8605,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "biosecurity_air_filtration",
-      "domain_confidence": 0.5098,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.8462,
-      "is_core_swine_disease": 0.9616,
-      "priority": "P0",
-      "input_tokens": 2106,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/分会1_Mark_Implementing internal and external.pdf",
-      "size_mb": 4.45,
-      "pages": 36,
-      "raw_text_chars": 2817,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "biosecurity_air_filtration",
-      "domain_confidence": 0.4332,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.9554,
-      "is_core_swine_disease": 0.9612,
-      "priority": "P0",
-      "input_tokens": 2514,
-      "output_tokens": 0
-    },
-    {
       "file": "inbox/Oct.22_公司+规模家庭农场的生物安全体系建立_王帅彪，丹俄国际.pdf",
       "size_mb": 3.85,
       "pages": 33,
@@ -94,22 +62,6 @@
       "is_core_swine_disease": 0.8218,
       "priority": "P0",
       "input_tokens": 3552,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/合理化SOP和如何落地亟待解决的问题, 李孝文， 新希望六和.pdf",
-      "size_mb": 2.23,
-      "pages": 24,
-      "raw_text_chars": 4668,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "biosecurity_air_filtration",
-      "domain_confidence": 0.7778,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.9997,
-      "is_core_swine_disease": 0.8202,
-      "priority": "P0",
-      "input_tokens": 3982,
       "output_tokens": 0
     },
     {
@@ -577,38 +529,6 @@
       "output_tokens": 0
     },
     {
-      "file": "inbox/在规模养殖企业检测PCV2PCV3的方法研究，李莲瑞， 塔里木大学.pdf",
-      "size_mb": 6.44,
-      "pages": 46,
-      "raw_text_chars": 8516,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "diagnostics_surveillance",
-      "domain_confidence": 0.6626,
-      "card_template": "clinical_disease",
-      "template_confidence": 0.684,
-      "is_core_swine_disease": 0.9831,
-      "priority": "P0",
-      "input_tokens": 3932,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/14届10.20-分会6-扁桃体口腔刮取液检测母猪蓝耳的一个新工具及其在母猪群蓝耳净化中的应用，李鹏，爱荷华州立大学.pdf",
-      "size_mb": 3.58,
-      "pages": 46,
-      "raw_text_chars": 14762,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "diagnostics_surveillance",
-      "domain_confidence": 0.7798,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.4345,
-      "is_core_swine_disease": 0.9784,
-      "priority": "P0",
-      "input_tokens": 2333,
-      "output_tokens": 0
-    },
-    {
       "file": "inbox/非洲猪瘟以及猪冠状病毒现场快速检测技术研究，刘斐，南京农业大学.pdf",
       "size_mb": 13.06,
       "pages": 53,
@@ -686,22 +606,6 @@
       "is_core_swine_disease": 0.8316,
       "priority": "P0",
       "input_tokens": 2198,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/13届10.27-分会5 - 母猪群的监控和监测体系，马塞洛·阿尔梅达，爱荷华州立大学.pdf",
-      "size_mb": 6.87,
-      "pages": 47,
-      "raw_text_chars": 8685,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "diagnostics_surveillance",
-      "domain_confidence": 0.9944,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.7737,
-      "is_core_swine_disease": 0.8247,
-      "priority": "P0",
-      "input_tokens": 3157,
       "output_tokens": 0
     },
     {
@@ -2046,38 +1950,6 @@
       "is_core_swine_disease": 0.1274,
       "priority": "P2",
       "input_tokens": 2194,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/新建猪场蓝耳病防控策略及经济考量, 张桂红，华南农业大学.pdf",
-      "size_mb": 4.06,
-      "pages": 34,
-      "raw_text_chars": 10768,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "economics_industry_ai",
-      "domain_confidence": 0.4841,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.9913,
-      "is_core_swine_disease": 0.9537,
-      "priority": "P0",
-      "input_tokens": 3923,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/13届会前会4-评估 PRRS 对封闭和非封闭集团生产系统影响的模型，王帅彪，丹俄国际.pdf",
-      "size_mb": 1.04,
-      "pages": 26,
-      "raw_text_chars": 10058,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "economics_industry_ai",
-      "domain_confidence": 0.6952,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.9668,
-      "is_core_swine_disease": 0.9536,
-      "priority": "P0",
-      "input_tokens": 2213,
       "output_tokens": 0
     },
     {

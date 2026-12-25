@@ -3,31 +3,31 @@
 > **策略**：权威资料 **100% 全收录（零 `SKIP`）**，仅移除经核验的重复文件；`P0/P1/P2` 仅用于排定精加工顺序。
 
 ## 一、总体概览
-- **待精加工唯一资料（`inbox/`）**：`260` 份（`ERROR`: `0`）
-- **已归档并建卡（`archive/`）**：`19` 份（已生成 `19` 张知识卡，详见 `knowledge/cards/` 与 `knowledge/quizzes/`）
+- **待精加工唯一资料（`inbox/`）**：`252` 份（`ERROR`: `0`）
+- **已归档并建卡（`archive/`）**：`27` 份（已生成 `27` 张知识卡，详见 `knowledge/cards/` 与 `knowledge/quizzes/`）
 - **已移除重复文件**：`98` 份（释放 `344.16 MB`，详见 [`dedup_report_2025_leman.json`](raw/dedup_report_2025_leman.json)）
-- **分类模型与消耗**：`gemini-decision-1` ｜ Input `720,008` tokens ｜ **Output `0` tokens**
+- **分类模型与消耗**：`gemini-decision-1` ｜ Input `695,848` tokens ｜ **Output `0` tokens**
 
 ## 二、8 大领域 × 优先级 × 扫描件分布
 
 | 领域目录 (`<domain>`) | 中文名称 | 总数 | P0（核心疫病） | P1 | P2 | 扫描件 (`pdf_5page`) |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
 | `disease_clinical` | 临床疫病与防控 | 73 | 66 | 4 | 3 | 7 |
-| `diagnostics_surveillance` | 诊断检测与监测 | 19 | 8 | 5 | 6 | 1 |
-| `biosecurity_air_filtration` | 生物安全与空气过滤 | 34 | 5 | 8 | 21 | 2 |
+| `diagnostics_surveillance` | 诊断检测与监测 | 16 | 5 | 5 | 6 | 1 |
+| `biosecurity_air_filtration` | 生物安全与空气过滤 | 31 | 2 | 8 | 21 | 2 |
 | `nutrition_metabolism` | 营养饲料与炎症代谢 | 40 | 0 | 0 | 40 | 5 |
 | `reproduction_gilt_sow` | 繁殖管理与后备母猪 | 26 | 0 | 0 | 26 | 0 |
 | `production_environment` | 生产批次与环控 | 13 | 0 | 0 | 13 | 0 |
-| `economics_industry_ai` | 疾病经济、产业与AI | 33 | 3 | 2 | 28 | 1 |
+| `economics_industry_ai` | 疾病经济、产业与AI | 31 | 1 | 2 | 28 | 1 |
 | `talent_training_breeding` | 育种遗传与人才培养 | 22 | 0 | 1 | 21 | 5 |
 
 ## 三、3 类知识卡模板分布
 
 | 模板 (`card_template`) | 中文名称 | 数量 |
 | :--- | :--- | ---: |
-| `clinical_disease` | 临床疾病卡 | 17 |
+| `clinical_disease` | 临床疾病卡 | 16 |
 | `mechanism_science` | 机制科研卡 | 54 |
-| `field_sop_case` | 实战 SOP/管理卡 | 189 |
+| `field_sop_case` | 实战 SOP/管理卡 | 182 |
 
 ## 四、全量分类明细（按领域与优先级排序）
 
@@ -109,18 +109,15 @@
 | P2 | `mechanism_science` | 27 | `text` | 0.53 | `13届10.27-主论坛 - 评估农场的新产品 - 田间试验方法，汤姆·韦策尔, For His Kindom.pdf` |
 | P2 | `field_sop_case` | 35 | `text` | 0.44 | `14届10.18-会前会4-生产中的应用研究 – 它们的优缺点，海科·纳图斯, 伯尼尔大学.pdf` |
 
-### `diagnostics_surveillance` — 诊断检测与监测（19 份）
+### `diagnostics_surveillance` — 诊断检测与监测（16 份）
 
 | 优先级 | 模板 | 页数 | 输入模式 | 置信度 | 文件 |
 | :---: | :--- | ---: | :--- | ---: | :--- |
-| P0 | `clinical_disease` | 46 | `text` | 0.66 | `在规模养殖企业检测PCV2PCV3的方法研究，李莲瑞， 塔里木大学.pdf` |
-| P0 | `field_sop_case` | 46 | `text` | 0.78 | `14届10.20-分会6-扁桃体口腔刮取液检测母猪蓝耳的一个新工具及其在母猪群蓝耳净化中的应用，李鹏，爱荷华州立大学.pdf` |
 | P0 | `mechanism_science` | 53 | `text` | 0.96 | `非洲猪瘟以及猪冠状病毒现场快速检测技术研究，刘斐，南京农业大学.pdf` |
 | P0 | `mechanism_science` | 32 | `text` | 0.84 | `非洲猪瘟抗体检测试剂盒的设计思路与实践-中牧股份 张蕾.pdf` |
 | P0 | `clinical_disease` | 17 | `text` | 0.67 | `非洲猪瘟诊断的历史教训， 樊福好，农业农村部种猪质量监督检验测试中心（广州）.pdf` |
 | P0 | `field_sop_case` | 16 | `text` | 0.91 | `杜绝非洲猪瘟检测中的假阴性，周茜，扬州大学.pdf` |
 | P0 | `clinical_disease` | 52 | `text` | 0.65 | `分会2_疾病诊断在现代养猪的新视界-邱明堂.pdf` |
-| P0 | `field_sop_case` | 47 | `text` | 0.99 | `13届10.27-分会5 - 母猪群的监控和监测体系，马塞洛·阿尔梅达，爱荷华州立大学.pdf` |
 | P1 | `field_sop_case` | 42 | `text` | 0.99 | `13届会前会4-诊断、监控及监测的群体样本和采样，马塞洛·阿尔梅达，爱荷华州立大学.pdf` |
 | P1 | `field_sop_case` | 33 | `text` | 0.93 | `13届10.27-分会5 - 从诊断医师的角度看窍门、技巧和愿望，马塞洛·阿尔梅达，爱荷华州立大学.pdf` |
 | P1 | `mechanism_science` | 26 | `text` | 0.95 | `非洲猪瘟病毒荧光PCR检测的试验误差及临界值样品的重复性，张鹤晓，中国海关科学技术研究中心.pdf` |
@@ -133,15 +130,12 @@
 | P2 | `field_sop_case` | 29 | `text` | 0.86 | `13届10.27-分会5 - 痕迹监测在猪病控制中的应用，樊福好，农业农村部种猪质量检验测试中心（广州）.pdf` |
 | P2 | `field_sop_case` | 29 | `text` | 0.99 | `分会2_猪群感染性疾病分子诊断的细节管理.pdf` |
 
-### `biosecurity_air_filtration` — 生物安全与空气过滤（34 份）
+### `biosecurity_air_filtration` — 生物安全与空气过滤（31 份）
 
 | 优先级 | 模板 | 页数 | 输入模式 | 置信度 | 文件 |
 | :---: | :--- | ---: | :--- | ---: | :--- |
 | P0 | `field_sop_case` | 29 | `text` | 0.75 | `14届10.18-会前会9-季节性空气过滤系统对非洲猪瘟防控与净化的应用研究，李孝文，聊城大学.pdf` |
-| P0 | `field_sop_case` | 29 | `text` | 0.51 | `分会5_家庭农场PCV2感染减量化实践路径与效果评估-殷华平（贵州富之源集团）.pdf` |
-| P0 | `field_sop_case` | 36 | `text` | 0.43 | `分会1_Mark_Implementing internal and external.pdf` |
 | P0 | `field_sop_case` | 33 | `pdf_5page` | 0.59 | `Oct.22_公司+规模家庭农场的生物安全体系建立_王帅彪，丹俄国际.pdf` |
-| P0 | `field_sop_case` | 24 | `text` | 0.78 | `合理化SOP和如何落地亟待解决的问题, 李孝文， 新希望六和.pdf` |
 | P1 | `field_sop_case` | 24 | `text` | 0.77 | `13届会前会9-防止病毒间接传播的生物安全策略，蒙特塞拉特·托雷莫雷尔，明尼苏达大学.pdf` |
 | P1 | `field_sop_case` | 34 | `text` | 0.61 | `13届会前会5-非洲猪瘟疫情下中国商品猪场生物安全策略的适应与演化探索，杨振，南京农业大学.pdf` |
 | P1 | `field_sop_case` | 30 | `text` | 0.95 | `空气过滤系统在母猪场疫病防控的效益，蔡世一，派普斯通兽医服务.pdf` |
@@ -266,12 +260,10 @@
 | P2 | `field_sop_case` | 28 | `text` | 0.66 | `13届会前会7-通过生产数据分析 “6s管理” 在猪场生产管理中的应用， 殷华平，富之源集团.pdf` |
 | P2 | `field_sop_case` | 32 | `text` | 0.79 | `14届10.19-分会1- 育肥猪出栏管理，李铮，PIC®.pdf` |
 
-### `economics_industry_ai` — 疾病经济、产业与AI（33 份）
+### `economics_industry_ai` — 疾病经济、产业与AI（31 份）
 
 | 优先级 | 模板 | 页数 | 输入模式 | 置信度 | 文件 |
 | :---: | :--- | ---: | :--- | ---: | :--- |
-| P0 | `field_sop_case` | 34 | `text` | 0.48 | `新建猪场蓝耳病防控策略及经济考量, 张桂红，华南农业大学.pdf` |
-| P0 | `field_sop_case` | 26 | `text` | 0.70 | `13届会前会4-评估 PRRS 对封闭和非封闭集团生产系统影响的模型，王帅彪，丹俄国际.pdf` |
 | P0 | `field_sop_case` | 29 | `text` | 0.44 | `14届10.18-会前会1-价值链分析在与泔水喂猪相关的非洲猪瘟传播风险评估中的应用，李树博，辽宁省动物疫病预防控制中心.pdf` |
 | P1 | `field_sop_case` | 18 | `pdf_5page` | 0.61 | `Oct.22_非洲猪瘟带给我们的反思_仇华吉，哈尔滨兽医研究所.pdf` |
 | P1 | `field_sop_case` | 29 | `text` | 0.50 | `分会3_Work methods of the veterinarian to control.pdf` |

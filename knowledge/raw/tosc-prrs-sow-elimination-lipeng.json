@@ -1,0 +1,130 @@
+{
+  "source_file": "14届10.20-分会6-扁桃体口腔刮取液检测母猪蓝耳的一个新工具及其在母猪群蓝耳净化中的应用，李鹏，爱荷华州立大学.pdf",
+  "domain": "diagnostics_surveillance",
+  "card_template": "field_sop_case",
+  "priority": "P0",
+  "author_and_affiliation": "李鹏 (Peng Li), 爱荷华州立大学 (Iowa State University, lipeng@iastate.edu)",
+  "disease_names": [
+    "猪繁殖与呼吸综合征 (PRRS)",
+    "蓝耳病 (PRRSV)"
+  ],
+  "pathogen": [
+    {
+      "fact": "PRRSV 可经母猪垂直传播给仔猪（Vertical transmission），且可在猪体内长期持续感染（PRRSV persistence）。",
+      "citation": "P8 (引用 Wills et al., 2003; Lunney, 2016)"
+    },
+    {
+      "fact": "PRRSV RNA 在不同样本中的检出时间窗口差异大：血清中检出时间约 ~30 天，扁桃体中最晚可检出至 251 天。",
+      "citation": "P10 (引用 Alexandra Henao-Diaz et al., 2020)"
+    },
+    {
+      "fact": "繁殖群在追求 PRRS 稳定过程中面临两大科学问题：净化时长（TTS）越来越长，以及“同一毒株”再次爆发（PRRSV Rebreaks）。",
+      "citation": "P7 (引用 NPB final research report #20-109)"
+    }
+  ],
+  "susceptible_groups": [
+    {
+      "fact": "经全群活毒血清接种（LVI）暴露后，低胎龄母猪（P0 后备母猪、P1-P2 胎次）的 TOSc PRRSV 阳性率整体最高；P5-P9 高胎次母猪转阴最快（4 月 6 日起持续为 0%）。",
+      "citation": "P38, P39, P42"
+    },
+    {
+      "fact": "在低流行率阶段，分娩至断奶批次（farrow-to-wean）和返情母猪（recycled sows）阳性率最高：6 月 28 日 23 头阳性母猪中有 17 头处于分娩-断奶阶段，其中 13 头为返情母猪，提示分娩应激与返情与蓝耳阳性率升高相关。",
+      "citation": "P40, P42, P45"
+    }
+  ],
+  "clinical_signs": [],
+  "necropsy_lesions": [],
+  "differential_points": [],
+  "lab_diagnosis": [
+    {
+      "fact": "当前产房监测样本主要针对哺乳仔猪（睾丸液/处理液 PF、家族口腔液 FOF、舌尖液 TT/TTF），可能遗漏母猪 PRRSV 活动；传统母猪样本中血清与扁桃体刮取液需保定/绑定、劳动力密集、动物应激大且存在交叉污染风险，个体口腔液（OF）采集成功率不稳定。",
+      "citation": "P9, P11"
+    },
+    {
+      "fact": "扁桃体口腔刮取液（TOSc, Tonsil-Oral-Scrubbing）设计原理：无需绑定母猪（without snaring/restraining），利用带凸点的粗糙橡胶指套（abrasive rubber finger/thimble）增加摩擦力，并借助母猪吞咽反射增强舌、扁桃体和口咽区域的接触，刮取扁桃体组织及液体。",
+      "citation": "P12, P13, P24"
+    },
+    {
+      "fact": "TOSc 样本性质验证：1）液体与细胞沉淀物（cell deposit）更多；2）病理切片可见大量上皮细胞和少量成簇免疫细胞（淋巴细胞、嗜酸性粒细胞、中性粒细胞）；3）随时间推移其 PRRSV 检测模式与扁桃体刮取液相似，与血清和口腔液差异明显；4）蛇形摄像头可视化证实采集器可到达软腭扁桃体区域。",
+      "citation": "P18, P19, P20, P21, P22, P23, P24"
+    },
+    {
+      "fact": "母猪样本类型 qPCR 对比（Tukey 检验 p<0.05）：血清阳性率 6.3% a (95%CI: 2.1%-16.3%)、平均 Ct 35.2 (33.6-36.4)、需绑定；传统扁桃体刮取液阳性率 73.5% b (95%CI: 59.3%-85.0%)、平均 Ct 30.7 (25.1-35.4)、需绑定；TOSc 阳性率 99.2% b (95%CI: 87.2%-99.2%)、平均 Ct 29.7 (24.1-36.3)、无需绑定。",
+      "citation": "P15"
+    },
+    {
+      "fact": "分娩界面（LVI 与封群 3 个月后）母猪与仔猪样本 PRRSV 检出率（POD）及阳性 Ct 值范围：配怀 TOSc 34.3% (20.6-51.1%) c、Ct 34.7 (26-39.6)；产房 TOSc 21.0% (11.2-35.9%) bc、Ct 34.2 (26.6-39.9)；血拭子混样 8.0% (3.5-17.5%) a、Ct 31.2 (19.5-39.3)；舌尖液 TTF 10.9% (5.0-22.0%) ab、Ct 28.9 (15.6-39.3)；死猪血清 4.7% (1.8-11.8%) a、Ct 20.3 (11.1-33.8)。",
+      "citation": "P28, P31"
+    },
+    {
+      "fact": "Ct 值统计比较（非参数 Dunn's 检验）：死猪血清 Ct 值显著低于其他所有样本类型；舌尖液（TTF）Ct 值显著低于母猪 TOSc。（注：P28 英文正文为 Lower Ct values in litter samples than sow TOSc samples，中文批注误写为“死亡仔猪病毒载量低”，按 Ct 值与病毒载量负相关规律，低 Ct 代表更高病毒载量。）",
+      "citation": "P28, P29, P31"
+    },
+    {
+      "fact": "母猪 TOSc 与死猪 TTF 对新生活仔 PRRSV 状态的阴性/阳性预测值（NPV/PPV，在 2 个猪场可重复）：配怀 TOSc NPV 87.2% (80.2-94.3%)、PPV 22.8% (11.9-33.7%)；产房 TOSc NPV 89.0% (82.9-95.1%)、PPV 30.2% (16.5-44.0%)；并行/多次 TOSc（原文英文 Parallel testing，中文标“串联TOSc检测”）NPV 91.7% (85.5-98.1%)、PPV 25.7% (15.5-36.0%)；死猪 TTF（含死猪窝）NPV 95.4% (88.8-100%)、PPV 58.3% (38.6-78.1%)。各母猪组 PPV 基本一致（约 25%），NPV 排序为 TTF > Parallel TOSc > 产房 TOSc > 配怀 TOSc。",
+      "citation": "P30, P32"
+    }
+  ],
+  "biosecurity_and_control": [
+    {
+      "fact": "封群暴露净化（Load-Close-Homogenize, LCH）的成功标志是持续生产 PRRSV 阴性断奶仔猪。",
+      "citation": "P6"
+    },
+    {
+      "fact": "死猪血清与舌尖液 Ct 值显著低于母猪 TOSc，提示需重视产房 McREBEL 管理与死猪处理模式调整，减少产房内高载量病毒扩散。",
+      "citation": "P31"
+    },
+    {
+      "fact": "全群 LVI 暴露后母猪群 TOSc 阳性率呈线性下降：LVI 前（1 月 22 日）80.00% (n=343) → 2 月 14 日 64.95% (n=309) → 3 月 11 日 29.24%/29.25% (n=318) → 4 月 6 日 13.86%/14.19% (n=303) → 5 月 4 日（约 4 个月）4.43% (n=293) → 6 月 3 日 3.83%/3.87% (n=287) → 6 月 28 日反弹至 8.00% (n=275)。",
+      "citation": "P38, P40, P42"
+    },
+    {
+      "fact": "基于 TOSc 的母猪检测剔除/隔离（Test-remove / segregate）实操路径：1）LVI 后 3 个月（通常睾丸液/处理液 PF Ct 值开始升高）开始对待分娩及正在分娩母猪进行 TOSc 筛查；2）LVI 后约 4 个月（母猪阳性率降至 ~10% 以下）启动检测剔除；3）因存在间歇性检出，采用并行/多次采样（Parallel testing）提高检出率；4）必检高危群（Non-negotiables）为低胎龄母猪（P0-P2）、分娩母猪和返情母猪；5）3000 头母猪场参考工作量为 120-130 头母猪/周、25-26 个检测/周；6）持续至连续 9-13 周 PF/TOSc 阴性。",
+      "citation": "P42, P44, P45"
+    }
+  ],
+  "tosc_collection_sop": [
+    {
+      "step": 1,
+      "detail": "采集器沿与母猪口腔中线（垂直轴）平行的方向伸入。",
+      "citation": "P17"
+    },
+    {
+      "step": 2,
+      "detail": "控制伸入深度：输精管手柄留在口腔外约 5 英寸（8-10 公分）。",
+      "citation": "P17"
+    },
+    {
+      "step": 3,
+      "detail": "保持采集器头部向上倾斜角度（Upwards angle）。",
+      "citation": "P17"
+    },
+    {
+      "step": 4,
+      "detail": "穿过硬腭到达软腭扁桃体区域刮取；操作时应感受不到非常硬的阻力（若遇硬阻力提示顶到硬腭或被母猪咬住）。",
+      "citation": "P17"
+    },
+    {
+      "step": 5,
+      "detail": "无需绑定/保定母猪；针对后备母猪（gilts）等个体，轻推母猪向前有助于顺利采集。",
+      "citation": "P12, P17, P24"
+    }
+  ],
+  "notifiable_disease": false,
+  "extraction_notes": "原文为 46 页中英双语学术报告 PPT（爱荷华州立大学李鹏报告）。原文未涉及临床症状、剖检病变、鉴别诊断及具体药物剂量/停药期，对应字段留空。第 4 页目录提及的第 3、4 节（TOSc 最佳采集实践细节、混样与冻融对 qPCR 检出概率影响）在本份精简版幻灯片中未展开具体试验数据，仅保留了采样关键点、预测值与 LVI 后 21 周群体动态三部分核心内容。此外，P1 幻灯片日期写作 'Oct 19th, 2029' 系原件笔误；P28 中文批注 '死亡仔猪病毒载量低' 与英文 'Lower Ct values' 及实测 Ct 20.3 存在正反表述偏差；P30 英文 'Parallel testing' 在中文标注为 '串联TOSc检测'。",
+  "image_only_or_minimal_text_pages": [
+    "P3 (章节过渡页：Outline 纲要)",
+    "P5 (章节过渡页：Introduction 引言)",
+    "P14 (无提取文本，疑似图片/视频演示页)",
+    "P16 (章节过渡页：TOSc 样品解析)",
+    "P20 (仅标题与趋势图，具体曲线数值在图中)",
+    "P22 (蛇形摄像头与 TOSc 组装照片，仅标注 A/B)",
+    "P23 (内窥镜及切片图，仅解剖/细胞标签)",
+    "P25 (章节过渡页：评估预测值)",
+    "P27 (实验设计流程图，无正文文本)",
+    "P29 (Ct 值箱线图与 Dunn's 检验显著性标注)",
+    "P34 (章节过渡页：繁殖群暴露后动态)",
+    "P43 (章节过渡页：结论与讨论)",
+    "P46 (致谢与联系邮箱页)"
+  ]
+}
