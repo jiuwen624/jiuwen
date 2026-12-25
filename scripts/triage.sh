@@ -151,7 +151,15 @@ if isinstance(answers, dict) and all(k in answers for k in weights):
             "confidence": round(float(ans.get("confidence", max(prob, 1 - prob))), 4),
         }
         weighted += float(prob) * w
-    verdict = "PROCESS" if weighted >= 0.80 else ("MERGE" if weighted >= 0.50 else "SKIP")
+    tech_prob = criteria["technical_signal"]["p_true"]
+    if weighted >= 0.80:
+        verdict = "PROCESS"
+    elif tech_prob >= 0.80:
+        verdict = "PROCESS_MECHANISM"
+    elif weighted >= 0.50:
+        verdict = "MERGE"
+    else:
+        verdict = "SKIP"
     summary = {
         "file": input_file,
         "model": data.get("model", "gemini-decision-1"),

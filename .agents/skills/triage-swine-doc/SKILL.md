@@ -20,7 +20,8 @@ description: 使用 scripts/triage.sh（gemini-decision-1 零输出成本打分�
    - `diagnosis_or_biosecurity`（含实验室检测或生物安全/防控规范，权重 `0.15`）
    - `technical_signal`（确属临床/技术干货而非营销水文，权重 `0.15`）
 3. **分级决策**：
-   - 综合分 `>= 0.80` 且尚未建卡 → 标为 **`PROCESS`**（进入 `ingest-swine-doc` → `build-study-pack`）。
-   - 综合分 `>= 0.50` 但 `knowledge/cards/` 已有同名病种 → 标为 **`MERGE`**（只抽取增量事实补进原卡）。
-   - 综合分 `< 0.50` → 标为 **`SKIP`**（不进入主模型精加工，只记录跳过原因）。
-4. **批处理纪律**：本轮 `PROCESS + MERGE` 数量 `< 5` 份时单会话顺序处理；仅当 `>= 5` 份独立资料时才提示使用 `/swarm` 并行。
+   - 综合分 `>= 0.80` 且尚未建卡 → 标为 **`PROCESS`**（临床疾病卡，进入 `ingest-swine-doc` → `build-study-pack`）。
+   - 综合分 `< 0.80` 但 `technical_signal >= 0.80` → 标为 **`PROCESS_MECHANISM`**（专业兽医/生理机制专题卡，同样进入 `ingest-swine-doc` → `build-study-pack` 收录，避免误杀高质量机制课件/文献）。
+   - 综合分 `>= 0.50` 但 `knowledge/cards/` 已有同名主题/病种 → 标为 **`MERGE`**（只抽取增量事实补进原卡）。
+   - 综合分 `< 0.50` 且 `technical_signal < 0.80` → 标为 **`SKIP`**（不进入主模型精加工，只记录跳过原因）。
+4. **批处理纪律**：本轮 `PROCESS + PROCESS_MECHANISM + MERGE` 数量 `< 5` 份时单会话顺序处理；仅当 `>= 5` 份独立资料时才提示使用 `/swarm` 并行。

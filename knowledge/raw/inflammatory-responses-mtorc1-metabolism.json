@@ -1,0 +1,107 @@
+{
+  "source_file": "13th10.25-会前会3_–_Inflammatory_responses_and_mTORC1_metabolism,_Mark_Wilson,_independent_consultant.pdf",
+  "doc_type": "mechanism_topic",
+  "triage": {
+    "model": "gemini-decision-1",
+    "weighted_score": 0.2296,
+    "technical_signal": 0.9436,
+    "verdict": "PROCESS_MECHANISM",
+    "total_output_tokens": 0
+  },
+  "title": "Inflammatory responses and mTORC1 metabolism",
+  "author": "Mark E. Wilson, PhD Reproductive Physiology",
+  "total_pdf_pages": 26,
+  "extracted_text_pages": 25,
+  "image_only_or_minimal_text_pages": [10, 16, 19, 23, 26],
+  "disease_names": [],
+  "core_concepts": [
+    {
+      "topic": "应激与交感神经系统（Fight or Flight）",
+      "points": [
+        "被感知为应激的事件会影响机体对感染的易感性（引用 Freestone & Lyte, 2010）。",
+        "交感神经系统（SNS）是自主神经系统的三个组成部分之一（另两部分为肠神经与副交感神经系统），在应激下动员机体资源并维持基础稳态（引用 Brodal, 2004）。",
+        "应激源分类：心理挑战（Psychological challenges）、躯体应激（Physical stressors）、环境应激（Environmental stressors）。"
+      ],
+      "citation": "P2"
+    },
+    {
+      "topic": "上皮屏障与肠道解剖结构",
+      "points": [
+        "肠道基本结构标注包括绒毛（Villi）、肠上皮细胞（Enterocyte）、微绒毛（Micro Villi）、毛细血管床（Capillary Bed）、紧密连接（Tight Junction）和杯状细胞（Goblet Cells，负责分泌黏液）。",
+        "具备屏障功能の上皮组织覆盖肠道、皮肤、肺、生殖道、眼和蹄甲（Claws）。",
+        "紧密连接复合体（Tight Junction Complex）包含 Claudin、Occludin、JAM1 以及连接肌动蛋白细胞骨架（Actin cytoskeleton）的 ZO1/ZO2/ZO3。"
+      ],
+      "citation": "P3, P4, P8"
+    },
+    {
+      "topic": "先天免疫、损伤炎症时间线与免疫发育",
+      "points": [
+        "先天免疫第一道防线：完整皮肤、黏膜及其分泌物、正常菌群。",
+        "先天免疫第二道防线：吞噬细胞（中性粒细胞、嗜酸性粒细胞、树突状细胞、巨噬细胞）、炎症、发热、抗菌物质。",
+        "损伤与炎症反应：凝血机制激活、血流增加、毛细血管通透性升高、吞噬细胞大量涌入；中性粒细胞 30–60 分钟到达，巨噬细胞和淋巴细胞 5–6 小时到达。",
+        "共同祖细胞分化示意：淋巴祖细胞（NK细胞、NKT细胞等）与髓系祖细胞（巨噬细胞或单核细胞等）。"
+      ],
+      "citation": "P5, P6, P7"
+    },
+    {
+      "topic": "代谢应激、肠道渗漏（Gut Leakage）与炎症启动",
+      "points": [
+        "正常肠道菌群超过 500 种不同物种。",
+        "代谢应激源：毒素、菌群失调、感染、心理应激、饥饿、脱水、炎症、手术。",
+        "代谢应激后果：肠道渗漏（Gut Leakage）、活性氧（ROS）生成、细胞损伤、细胞因子释放，经旁细胞通路（Paracellular Pathway）破坏紧密连接。",
+        "紧密连接屏障破坏会进一步导致免疫激活与炎症（引用 Al-Sadi et al., 2009）。"
+      ],
+      "citation": "P9, P12"
+    },
+    {
+      "topic": "TNF-α 剂量分层效应",
+      "points": [
+        "低量 TNF-α：引起局部炎症，作用于内皮细胞、诱发 IL-1、趋化因子（Chemokines）、黏附分子及白细胞激活。",
+        "中等量 TNF-α：产生全身效应，涉及脑（发热）、肝脏（急性期蛋白）、骨髓（白细胞释放）。",
+        "高量 TNF-α：造成低心输出量、血管低阻力、血栓（Thrombus）及肝脏低血糖（Hypoglycemia）（修改自 Cellular and Molecular Immunology, 2007）。"
+      ],
+      "citation": "P11"
+    },
+    {
+      "topic": "炎症能量消耗与热应激机制",
+      "points": [
+        "炎症通过采食量下降与/或营养利用率下降“偷走”营养：免疫系统能量分配增加 23%。",
+        "热应激对美国养猪业造成的年损失超过 9 亿美元（生长育肥猪 4.5 亿美元，母猪 > 4.5 亿美元，Pollmann, 2013）。",
+        "热应激级联机制（Baumgard et al., 2011）：体温升高与采食量下降 → 胃肠道（GIT）血流减少、缺氧、氧化应激与 ATP 耗竭 → 肠上皮形态改变与紧密连接破坏 → 内毒素与渗透性升高 → 免疫激活与炎症 → 生产性能下降；并涉及热休克蛋白（Heat Shock Proteins）与肠内分泌细胞去极化。"
+      ],
+      "citation": "P13, P14, P15"
+    },
+    {
+      "topic": "炎症信号传导四步框架",
+      "points": [
+        "A. 诱导物（Inducers）：病原体/毒力因子（PAMPs）、组织损伤（DAMPs）、污染/外来颗粒、毒素与异物。",
+        "B. 识别（Recognition）：TLR 等。",
+        "C. 信号转导（Signal transduction）：NF-κB、Caspase 1。",
+        "D. 促炎细胞因子释放：IL-6、IL-8、IL-10、IL-12、IL-15、TNF-α，以及 Caspase 1 介导的 IL-1β、IL-18。"
+      ],
+      "citation": "P18"
+    },
+    {
+      "topic": "缓解热应激的营养素与炎症对蹄甲/后备母猪生产指标的影响",
+      "points": [
+        "可能有助于缓解热应激的饲料/营养素（Rosario & Boyd, 2015）：甜菜碱（Betaine）、Calmin（酸性缓冲剂）、锌（Zn）、铬（Chromium）、合成氨基酸、脂肪与脂肪酸（原文未给出具体添加剂量）。",
+        "体外研究显示 TNF-α 可抑制角质形成细胞增殖（6 天周期，Mülling et al., 2002），课件借此讨论炎症介质对蹄甲角质生成的影响。",
+        "后备母猪关键指标：避免日增重（ADG）低于 600 g/d 或高于 800 g/d；配种体重 >136 kg 至 165 kg；配种前经历第 2 次发情并早期检出；终身产仔 >60 头；总产仔 >16 头；分娩后失重 <10 kg（后备母猪失重 5–7 kg）。",
+        "美国大型一体化企业经济敏感度（Noel Williams, 2013 Leman）：更新率每变化 1% = 315,000 美元；后备母猪转至 2 胎比例每变化 1% = 409,000 美元。"
+      ],
+      "citation": "P17, P21, P22, P24, P25"
+    }
+  ],
+  "missing_in_extracted_text": [
+    "尽管标题含 mTORC1 metabolism，但可提取文本页未直接出现 mTORC1 分子通路（如 PI3K/Akt/mTOR/S6K1）的文字说明，可能位于纯图片页或口头讲解中。",
+    "P10（生殖道炎症）、P16（公猪阴囊隔热）、P19、P23、P26 为无文字或仅图片页，未做推测补充。"
+  ],
+  "clinical_signs": [],
+  "necropsy_lesions": [],
+  "differential_points": [],
+  "lab_diagnosis": [],
+  "biosecurity_and_control": [
+    "缓解热应激可参考的营养素清单：甜菜碱、Calmin、Zn、铬、合成氨基酸、脂肪与脂肪酸（P17，原文无具体剂量）。"
+  ],
+  "notifiable_disease": false
+}
