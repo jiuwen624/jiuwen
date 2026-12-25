@@ -22,14 +22,14 @@ if [[ ! -f "$INPUT_FILE" ]]; then
 fi
 
 # Load local .env safely without printing secrets
-if [[ -z "${GEMINI_DECISION_API_KEY:-}" && -z "${GEMINI_API_KEY:-}" && -f "${REPO_ROOT}/.env" ]]; then
+if [[ -z "${GEMINI_TRIAGE_API_KEY:-}" && -z "${GEMINI_DECISION_API_KEY:-}" && -z "${GEMINI_API_KEY:-}" && -f "${REPO_ROOT}/.env" ]]; then
   set -a
   # shellcheck disable=SC1091
   source "${REPO_ROOT}/.env"
   set +a
 fi
 
-API_KEY="${GEMINI_DECISION_API_KEY:-${GEMINI_API_KEY:-}}"
+API_KEY="${GEMINI_TRIAGE_API_KEY:-${GEMINI_DECISION_API_KEY:-${GEMINI_API_KEY:-}}}"
 
 if ! command -v jq >/dev/null 2>&1; then
   echo "ERROR: jq is required. Install with: sudo apt-get install -y jq" >&2
