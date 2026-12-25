@@ -1,14 +1,14 @@
 {
   "model": "gemini-decision-1",
   "policy": "full_inclusion_dedup_only",
-  "total_files": 234,
+  "total_files": 225,
   "counts": {
-    "INCLUDE": 234
+    "INCLUDE": 225
   },
   "by_domain": {
     "biosecurity_air_filtration": 31,
     "diagnostics_surveillance": 16,
-    "disease_clinical": 55,
+    "disease_clinical": 46,
     "economics_industry_ai": 31,
     "nutrition_metabolism": 40,
     "production_environment": 13,
@@ -16,20 +16,20 @@
     "talent_training_breeding": 22
   },
   "by_template": {
-    "field_sop_case": 169,
-    "mechanism_science": 53,
-    "clinical_disease": 12
+    "field_sop_case": 163,
+    "mechanism_science": 51,
+    "clinical_disease": 11
   },
   "by_priority": {
-    "P0": 56,
+    "P0": 47,
     "P1": 20,
     "P2": 158
   },
   "by_input_mode": {
-    "text": 213,
+    "text": 204,
     "pdf_5page": 21
   },
-  "total_input_tokens": 648718,
+  "total_input_tokens": 622838,
   "total_output_tokens": 0,
   "items": [
     {
@@ -801,22 +801,6 @@
       "output_tokens": 0
     },
     {
-      "file": "inbox/会前会2_新建场猪繁殖与呼吸综合征病毒净化案例分享-李超斯.pdf",
-      "size_mb": 6.24,
-      "pages": 78,
-      "raw_text_chars": 51069,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.9255,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.9556,
-      "is_core_swine_disease": 0.986,
-      "priority": "P0",
-      "input_tokens": 2131,
-      "output_tokens": 0
-    },
-    {
       "file": "inbox/猪回肠炎诊断及免疫防控，范红结， 南京农业大学.pdf",
       "size_mb": 4.75,
       "pages": 70,
@@ -1137,22 +1121,6 @@
       "output_tokens": 0
     },
     {
-      "file": "inbox/会前会8_张丙周-李曼猪病会报告.pdf",
-      "size_mb": 7.32,
-      "pages": 29,
-      "raw_text_chars": 7045,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.4793,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.9798,
-      "is_core_swine_disease": 0.9628,
-      "priority": "P0",
-      "input_tokens": 4016,
-      "output_tokens": 0
-    },
-    {
       "file": "inbox/13届10.26-分会1 - 群体状态下，精准净化非洲猪瘟的技术改进，张 伟，东瑞股份有限公司.pdf",
       "size_mb": 1.98,
       "pages": 23,
@@ -1166,54 +1134,6 @@
       "is_core_swine_disease": 0.9626,
       "priority": "P0",
       "input_tokens": 2333,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/14届10.18-会前会7-蓝耳病监测和净化，李明，神农集团.pdf",
-      "size_mb": 5.35,
-      "pages": 20,
-      "raw_text_chars": 15613,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.6217,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.8439,
-      "is_core_swine_disease": 0.9621,
-      "priority": "P0",
-      "input_tokens": 2135,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/PRRS防控与实践的思考，徐志文，四川农业大学.pdf",
-      "size_mb": 5.3,
-      "pages": 38,
-      "raw_text_chars": 5737,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.9631,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.4532,
-      "is_core_swine_disease": 0.9618,
-      "priority": "P0",
-      "input_tokens": 4064,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/14届10.18-会前会1-蓝耳净化精准筛选案例分享，金浩，勃林格动物保健（中国）.pdf",
-      "size_mb": 1.87,
-      "pages": 16,
-      "raw_text_chars": 6678,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.7249,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.9952,
-      "is_core_swine_disease": 0.9594,
-      "priority": "P0",
-      "input_tokens": 2675,
       "output_tokens": 0
     },
     {
@@ -1281,22 +1201,6 @@
       "output_tokens": 0
     },
     {
-      "file": "inbox/14届10.19-中牧股份-猪病毒性腹泻疫苗研发及疫情变化下的防控实践，肖进，中牧股份.pdf",
-      "size_mb": 8.43,
-      "pages": 46,
-      "raw_text_chars": 25614,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.9586,
-      "card_template": "mechanism_science",
-      "template_confidence": 0.7636,
-      "is_core_swine_disease": 0.9553,
-      "priority": "P0",
-      "input_tokens": 2657,
-      "output_tokens": 0
-    },
-    {
       "file": "inbox/LEMAN_practical experiences with ASF management in BE.pdf",
       "size_mb": 6.52,
       "pages": 27,
@@ -1326,38 +1230,6 @@
       "is_core_swine_disease": 0.9546,
       "priority": "P0",
       "input_tokens": 1318,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/14届10.18-会前会4-猪流感的防控策略和免疫效益分析，路伟，华威特.pdf",
-      "size_mb": 6.28,
-      "pages": 40,
-      "raw_text_chars": 28858,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.8386,
-      "card_template": "clinical_disease",
-      "template_confidence": 0.4822,
-      "is_core_swine_disease": 0.9537,
-      "priority": "P0",
-      "input_tokens": 3009,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/全国猪繁殖与呼吸综合征流行情况、其影响因素及对生产成绩的影响，李超斯, 勃林格殷格翰.pdf",
-      "size_mb": 2.96,
-      "pages": 28,
-      "raw_text_chars": 19648,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.6212,
-      "card_template": "field_sop_case",
-      "template_confidence": 0.7754,
-      "is_core_swine_disease": 0.9509,
-      "priority": "P0",
-      "input_tokens": 2567,
       "output_tokens": 0
     },
     {
@@ -1486,22 +1358,6 @@
       "is_core_swine_disease": 0.9339,
       "priority": "P0",
       "input_tokens": 3557,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/14届10.20-分会6-改进PRRSV分类以提高我们的追踪能力，伊戈尔·帕普洛斯基，明尼苏达大学.pdf",
-      "size_mb": 1.73,
-      "pages": 22,
-      "raw_text_chars": 11863,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.5372,
-      "card_template": "mechanism_science",
-      "template_confidence": 0.8888,
-      "is_core_swine_disease": 0.9306,
-      "priority": "P0",
-      "input_tokens": 2626,
       "output_tokens": 0
     },
     {

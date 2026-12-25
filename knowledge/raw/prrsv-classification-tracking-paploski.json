@@ -1,0 +1,117 @@
+{
+  "slug": "prrsv-classification-tracking-paploski",
+  "source_file": "14届10.20-分会6-改进PRRSV分类以提高我们的追踪能力，伊戈尔·帕普洛斯基，明尼苏达大学.pdf",
+  "title": "改进PRRSV分类以提高我们的追踪能力（Using PRRSV classification to improve our tracking abilities）",
+  "author": "Igor Paploski（伊戈尔·帕普洛斯基，明尼苏达大学，DVM, MSc, PhD）",
+  "domain": "disease_clinical",
+  "card_template": "mechanism_science",
+  "priority": "P0",
+  "total_pdf_pages": 22,
+  "disease_names": [
+    "猪繁殖与呼吸综合征（PRRS / PRRSV-2，Betaarterivirus suid 2）"
+  ],
+  "pathogen": [
+    {
+      "fact": "PRRSV-2难以控制的核心因素包括：高猪群密度、动物移动（垂直整合）、区域间互联互通及高度的遗传与抗原多样性（P3）；进化由突变、免疫选择与多毒株重组共同驱动，GenBank上PRRSV-2（Betaarterivirus suid 2）序列量已超过73,000条（P7）。",
+      "citation": "P3, P7"
+    },
+    {
+      "fact": "多毒株动力学（Multi-strain dynamics）：随着病毒持续进化，针对过去“毒株”产生的免疫反应可能变得不那么有效，不同抗原变体通过宿主内产生的交叉免疫相互作用形成复杂系统（Makau et al. 2022）。",
+      "citation": "P6"
+    },
+    {
+      "fact": "美国Lineage 1主导地位与子谱系顺序更替规律：2001–2018年UMN VDL所有序列中60%归为Lineage 1，2013年起占比>80%（P9）；Lineage 1内不同子谱系（1A/1B/1C/1F/1G/1H）呈顺序优势更替——峰间间隔中位数约3年（范围1–3年），从出现到占据主导中位数约4.5年（范围2–6年），子谱系涌现间隔1–5年（最近出现于2014/2020年）（P10）。",
+      "citation": "P9, P10"
+    }
+  ],
+  "susceptible_groups": [
+    {
+      "group": "美国繁殖母猪群与区域化生猪生产系统",
+      "detail": "超过50%的美国母猪群曾接触过PRRSV，猪群状态分为阴性、阳性稳定（疫苗免疫）、阳性稳定（LVI）与阳性不稳定（爆发）四类。",
+      "citation": "P2"
+    }
+  ],
+  "clinical_signs": [],
+  "necropsy_lesions": [],
+  "differential_points": [
+    {
+      "comparison": "PRRSV-2 ORF5 四代分类体系对比（基因距离 vs RFLP vs 谱系/子谱系 vs 变体Variant）",
+      "detail": "1）基因距离：数千条序列时计算和解释困难（P12）；2）RFLP（基于MluI/HincII/SacII酶切位点，P8）：无法反映遗传关系，不同病毒可同RFLP、相似病毒可异RFLP，且经少数动物传代即不稳定（P12），如3,138条RFLP 1-8-4序列实际横跨1D.2（24.03%）、1H.11（18.32%）、1H.9（17.08%）等15个以上变体（P19）；3）谱系/子谱系：较RFLP进步但群体仍过于庞大，难单凭其判断新引入还是持续存在（P12, P21）；4）变体（Variant）：子谱系内更精细的系统发育簇，同变体平均遗传距离约2.5%（最高约5%），与最接近变体差异约5%，在L1H树中界限清晰（P13, P14）。",
+      "citation": "P8, P12, P13, P14, P19, P21"
+    }
+  ],
+  "lab_diagnosis": [
+    {
+      "method": "基于ORF5序列的PRRSV-2变体（Variant）分类与PRRSLoom在线分类器",
+      "detail": "变体按遗传距离（同变体平均~2.5%、最高~5%；变体间~5%）及系统发育树分组稳定性动态定义（P13）。比RFLP更可靠地判定两株病毒是否相同或相关，基于ORF5区分猪场新引入野毒与既往持续野毒，显著赋能溯源、场间传播追踪及诊断/科研/监测/现场协同（P15, P20）。在线模型分类器PRRSLoom目前仅用美国序列训练，若要准确分类中国序列需引入中国PRRSV-2多样性数据重新训练模型（P16, P17, P21）。",
+      "citation": "P13, P15, P16, P17, P20, P21"
+    },
+    {
+      "method": "变体分类的明确能力边界（不能预测毒力与交叉保护）",
+      "detail": "任何分类系统均不能可靠提供毒力或临床表现信息（表观毒力常受共感染与其他外部因素影响）；分类结果也不能直接等同于免疫交叉保护力（即使同属同一变体、遗传更同源，免疫交叉保护仍可能存在差异）。",
+      "citation": "P15, P21"
+    }
+  ],
+  "biosecurity_and_control": [
+    {
+      "category": "流行病学追踪与猪群管理决策赋能",
+      "detail": "采用变体分类后，对地理分布、受感染公司系统、受感染农场、是否新引入、动物移动、传播途径及动物流动管理决策的判读均发生显著改进（P20）。原文P2仅在流行病学现状背景中提及MLV与LVI概念，未涉及任何具体免疫或接种操作细则；现场免疫与防控方案必须以最新官方规范与执业兽医意见为准。",
+      "citation": "P2, P20"
+    }
+  ],
+  "notifiable_disease": false,
+  "rflp_184_variant_breakdown": [
+    {
+      "variant": "1D.2",
+      "freq": 754,
+      "percent": 24.03,
+      "citation": "P19"
+    },
+    {
+      "variant": "1H.11",
+      "freq": 575,
+      "percent": 18.32,
+      "citation": "P19"
+    },
+    {
+      "variant": "1H.9",
+      "freq": 536,
+      "percent": 17.08,
+      "citation": "P19"
+    },
+    {
+      "variant": "others",
+      "freq": 351,
+      "percent": 11.19,
+      "citation": "P19"
+    },
+    {
+      "variant": "1H-unclassified",
+      "freq": 268,
+      "percent": 8.54,
+      "citation": "P19"
+    },
+    {
+      "variant": "1H.5",
+      "freq": 190,
+      "percent": 6.05,
+      "citation": "P19"
+    },
+    {
+      "variant": "Total RFLP 1-8-4 sequences analyzed",
+      "freq": 3138,
+      "percent": 100.0,
+      "citation": "P19"
+    }
+  ],
+  "image_only_or_minimal_text_pages": [
+    "P2（美国母猪群PRRS状态时间序列堆叠图，仅提取文字结论）",
+    "P3（美国养猪密度与病毒跨区域移动地图）",
+    "P4、P5（RNA病毒进化速率对比柱状/散点图，未提取具体速率数值）",
+    "P11（Nextstrain Lineage 1共循环与跨区域传播可视化图）",
+    "P13、P14（PRRSV-2进化树与RFLP/变体着色对比树图）",
+    "P16、P17（PRRSLoom在线工具二维码/界面截图）",
+    "P18、P19（加噪地理坐标散点图，原文注明坐标已加噪不代表真实场址）"
+  ],
+  "extraction_note": "本PDF共22页，为中英双语学术报告。完整提取PRRSV-2多毒株进化动力学、Lineage 1子谱系更替周期、四代ORF5分类体系（基因距离/RFLP/谱系/变体）原理对比、3,138条RFLP 1-8-4拆分实证及PRRSLoom工具边界；原文未涉及临床症状与剖检病变，按规范留空[]。"
+}
