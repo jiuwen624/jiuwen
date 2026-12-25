@@ -22,12 +22,14 @@ if [[ ! -f "$INPUT_FILE" ]]; then
 fi
 
 # Load local .env safely without printing secrets
-if [[ -z "${GEMINI_API_KEY:-}" && -f "${REPO_ROOT}/.env" ]]; then
+if [[ -z "${GEMINI_DECISION_API_KEY:-}" && -z "${GEMINI_API_KEY:-}" && -f "${REPO_ROOT}/.env" ]]; then
   set -a
   # shellcheck disable=SC1091
   source "${REPO_ROOT}/.env"
   set +a
 fi
+
+API_KEY="${GEMINI_DECISION_API_KEY:-${GEMINI_API_KEY:-}}"
 
 if ! command -v jq >/dev/null 2>&1; then
   echo "ERROR: jq is required. Install with: sudo apt-get install -y jq" >&2
@@ -59,7 +61,7 @@ PY
 }
 
 CONTENT_JSON="$(extract_text "$INPUT_FILE" | jq -Rs .)"
-MODEL_NAME="${GEMINI_DECISION_MODEL:-models/gemini-decision-1}"
+MODEL_NAME="${GEMINI_DECISION_MODEL:-gemini-decision-1}"
 
 PAYLOAD="$(jq -n \
   --arg model "$MODEL_NAME" \
@@ -67,13 +69,28 @@ PAYLOAD="$(jq -n \
   '{
     model: $model,
     input: $input,
-    questions: [
-      "Does this document contain specific swine clinical symptoms or susceptible age-group patterns?",
-      "Does this document contain gross necropsy or pathological lesion findings?",
-      "Does this document provide differential diagnosis criteria against similar swine diseases?",
-      "Does this document include laboratory diagnosis methods or biosecurity and control protocols?",
-      "Is this technical clinical or veterinary material rather than generic marketing fluff?"
-    ]
+    questions: {
+      clinical_signs: {
+        type: "noul",
+        instructions: "Does this document contain specific swine clinical symptoms or susceptible age-group patterns?"
+      },
+      necropsy_lesions: {
+        type: "noul",
+        instructions: "Does this document contain gross necropsy or pathological lesion findings?"
+      },
+      differential_criteria: {
+        type: "noul",
+        instructions: "Does this document provide differential diagnosis criteria against similar swine diseases?"
+      },
+      diagnosis_or_biosecurity: {
+        type: "noul",
+        instructions: "Does this document include laboratory diagnosis methods or biosecurity and control protocols?"
+      },
+      technical_signal: {
+        type: "noul",
+        instructions: "Is this technical clinical, physiological, or veterinary material rather than generic marketing fluff?"
+      }
+    }
   }')"
 
 if [[ "$DRY_RUN" -eq 1 ]]; then
@@ -83,8 +100,8 @@ if [[ "$DRY_RUN" -eq 1 ]]; then
   exit 0
 fi
 
-if [[ -z "${GEMINI_API_KEY:-}" ]]; then
-  echo "ERROR: GEMINI_API_KEY is not set. Copy .env.example to .env and fill in your Google AI Studio key." >&2
+if [[ -z "${API_KEY:-}" ]]; then
+  echo "ERROR: GEMINI_API_KEY / GEMINI_DECISION_API_KEY is not set. Copy .env.example to .env and fill in your Google AI Studio key." >&2
   exit 1
 fi
 
@@ -94,7 +111,7 @@ trap 'rm -f "$HTTP_BODY_FILE"' EXIT
 HTTP_CODE="$(curl -sS -o "$HTTP_BODY_FILE" -w "%{http_code}" \
   -X POST "https://generativelanguage.googleapis.com/v1beta/decisions" \
   -H "Content-Type: application/json" \
-  -H "x-goog-api-key: ${GEMINI_API_KEY}" \
+  -H "x-goog-api-key: ${API_KEY}" \
   -d "$PAYLOAD")"
 
 if [[ "$HTTP_CODE" -lt 200 || "$HTTP_CODE" -ge 300 ]]; then
@@ -103,7 +120,7 @@ if [[ "$HTTP_CODE" -lt 200 || "$HTTP_CODE" -ge 300 ]]; then
   exit 1
 fi
 
-# Compute weighted triage score if standard probability array is present; always show raw response
+# Compute weighted triage score from NoulAnswer map; fall back to printing raw JSON
 python3 - "$INPUT_FILE" "$HTTP_BODY_FILE" <<'PY'
 import json, sys
 
@@ -111,41 +128,37 @@ input_file, body_file = sys.argv[1], sys.argv[2]
 with open(body_file, "r", encoding="utf-8") as f:
     data = json.load(f)
 
-weights = [0.25, 0.25, 0.20, 0.15, 0.15]
-labels = [
-    "clinical_signs",
-    "necropsy_lesions",
-    "differential_criteria",
-    "diagnosis_or_biosecurity",
-    "technical_signal",
-]
+weights = {
+    "clinical_signs": 0.25,
+    "necropsy_lesions": 0.25,
+    "differential_criteria": 0.20,
+    "diagnosis_or_biosecurity": 0.15,
+    "technical_signal": 0.15,
+}
 
-def extract_probs(obj):
-    for key in ("decisions", "results", "answers", "scores"):
-        arr = obj.get(key)
-        if isinstance(arr, list) and len(arr) == len(weights):
-            probs = []
-            for item in arr:
-                if isinstance(item, (int, float)):
-                    probs.append(float(item))
-                elif isinstance(item, dict):
-                    for pkey in ("probability", "yesProbability", "yes_probability", "score", "confidence"):
-                        if isinstance(item.get(pkey), (int, float)):
-                            probs.append(float(item[pkey]))
-                            break
-            if len(probs) == len(weights):
-                return probs
-    return None
-
-probs = extract_probs(data)
-if probs is not None:
-    weighted = sum(p * w for p, w in zip(probs, weights))
+answers = data.get("answers")
+if isinstance(answers, dict) and all(k in answers for k in weights):
+    criteria = {}
+    weighted = 0.0
+    for k, w in weights.items():
+        ans = answers[k]
+        prob = ans.get("noul") if isinstance(ans, dict) else None
+        if not isinstance(prob, (int, float)):
+            print(json.dumps(data, ensure_ascii=False, indent=2))
+            sys.exit(0)
+        criteria[k] = {
+            "p_true": round(float(prob), 4),
+            "confidence": round(float(ans.get("confidence", max(prob, 1 - prob))), 4),
+        }
+        weighted += float(prob) * w
     verdict = "PROCESS" if weighted >= 0.80 else ("MERGE" if weighted >= 0.50 else "SKIP")
     summary = {
         "file": input_file,
+        "model": data.get("model", "gemini-decision-1"),
         "weighted_score": round(weighted, 4),
         "verdict": verdict,
-        "criteria": {k: round(v, 4) for k, v in zip(labels, probs)},
+        "usage": data.get("usage"),
+        "criteria": criteria,
     }
     print(json.dumps(summary, ensure_ascii=False, indent=2))
 else:
