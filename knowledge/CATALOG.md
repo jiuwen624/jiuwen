@@ -3,16 +3,16 @@
 > **策略**：权威资料 **100% 全收录（零 `SKIP`）**，仅移除经核验的重复文件；`P0/P1/P2` 仅用于排定精加工顺序。
 
 ## 一、总体概览
-- **待精加工唯一资料（`inbox/`）**：`278` 份（`ERROR`: `0`）
-- **已归档并建卡（`archive/`）**：`1` 份（`nutrition_metabolism/inflammatory-responses-mtorc1-metabolism.md`）
+- **待精加工唯一资料（`inbox/`）**：`268` 份（`ERROR`: `0`）
+- **已归档并建卡（`archive/`）**：`11` 份（已生成 `11` 张知识卡，详见 `knowledge/cards/` 与 `knowledge/quizzes/`）
 - **已移除重复文件**：`98` 份（释放 `344.16 MB`，详见 [`dedup_report_2025_leman.json`](raw/dedup_report_2025_leman.json)）
-- **分类模型与消耗**：`gemini-decision-1` ｜ Input `769,185` tokens ｜ **Output `0` tokens**
+- **分类模型与消耗**：`gemini-decision-1` ｜ Input `741,901` tokens ｜ **Output `0` tokens**
 
 ## 二、8 大领域 × 优先级 × 扫描件分布
 
 | 领域目录 (`<domain>`) | 中文名称 | 总数 | P0（核心疫病） | P1 | P2 | 扫描件 (`pdf_5page`) |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
-| `disease_clinical` | 临床疫病与防控 | 86 | 79 | 4 | 3 | 7 |
+| `disease_clinical` | 临床疫病与防控 | 76 | 69 | 4 | 3 | 7 |
 | `diagnostics_surveillance` | 诊断检测与监测 | 20 | 9 | 5 | 6 | 1 |
 | `biosecurity_air_filtration` | 生物安全与空气过滤 | 36 | 7 | 8 | 21 | 2 |
 | `nutrition_metabolism` | 营养饲料与炎症代谢 | 40 | 0 | 0 | 40 | 5 |
@@ -25,40 +25,31 @@
 
 | 模板 (`card_template`) | 中文名称 | 数量 |
 | :--- | :--- | ---: |
-| `clinical_disease` | 临床疾病卡 | 28 |
+| `clinical_disease` | 临床疾病卡 | 18 |
 | `mechanism_science` | 机制科研卡 | 54 |
 | `field_sop_case` | 实战 SOP/管理卡 | 196 |
 
 ## 四、全量分类明细（按领域与优先级排序）
 
-### `disease_clinical` — 临床疫病与防控（86 份）
+### `disease_clinical` — 临床疫病与防控（76 份）
 
 | 优先级 | 模板 | 页数 | 输入模式 | 置信度 | 文件 |
 | :---: | :--- | ---: | :--- | ---: | :--- |
 | P0 | `field_sop_case` | 70 | `text` | 0.73 | `防控猪蓝耳病的新策略, 吉欧万尼·特勒维萨，爱荷华州立大学.pdf` |
-| P0 | `clinical_disease` | 70 | `text` | 0.98 | `13届10.26-分会3 – 生猪产业不可忽视的腹泻病原-轮状病毒的现在与未来， 冯力， 哈尔滨兽医研究所.pdf` |
-| P0 | `clinical_disease` | 49 | `text` | 0.97 | `猪伪狂犬病的综合防治与净化， 吴斌，华中农业大学.pdf` |
 | P0 | `field_sop_case` | 78 | `text` | 0.93 | `会前会2_新建场猪繁殖与呼吸综合征病毒净化案例分享-李超斯.pdf` |
-| P0 | `clinical_disease` | 29 | `text` | 0.98 | `默沙东20231021 豬傳染性胸膜肺炎-從分子到臨床.pdf` |
 | P0 | `mechanism_science` | 70 | `text` | 0.94 | `猪回肠炎诊断及免疫防控，范红结， 南京农业大学.pdf` |
 | P0 | `mechanism_science` | 27 | `text` | 0.96 | `猪轮状病毒感染 – 生猪产业中不容忽视的重要问题及解决方案，冯力，哈尔滨兽医研究所.pdf` |
 | P0 | `field_sop_case` | 26 | `text` | 0.89 | `14届10.18-会前会1-2种PRRSV驯化方式的应用效果对比与分析，张超，广西扬翔集团.pdf` |
-| P0 | `clinical_disease` | 29 | `text` | 0.97 | `13届10.26-分会3 - 非洲猪瘟时代如何控制PED，苏普特·瓦塔纳潘萨克，朱拉隆功大学.pdf` |
-| P0 | `clinical_disease` | 21 | `text` | 0.73 | `13届会前会1-中国主要养猪地区回肠炎感染情况调查，梅小伟，礼蓝（上海）动物保健有限公司.pdf` |
 | P0 | `mechanism_science` | 35 | `text` | 0.99 | `非洲猪瘟疫苗的研制;现状和未来反方向，道格拉斯·格莱德, 美国农业部.pdf` |
-| P0 | `clinical_disease` | 57 | `text` | 0.99 | `会前会6_New and Emerging Diseases of Swine-朱稳森.pdf` |
-| P0 | `clinical_disease` | 29 | `text` | 0.85 | `伪狂犬案例分析及检测评估， 耿健， 东北农业大学.pdf` |
 | P0 | `field_sop_case` | 26 | `text` | 0.91 | `13届会前会4-猪回肠炎–一个巨大经济疾病的禁区，苏普特·瓦塔纳潘萨克，朱拉隆功大学.pdf` |
 | P0 | `field_sop_case` | 19 | `text` | 0.73 | `13届10.27-分会 - 了解野生型 PRRS 病毒感染和引入风险，蒙特塞拉特·托雷莫雷尔，明尼苏达大学.pdf` |
 | P0 | `field_sop_case` | 53 | `text` | 0.85 | `非洲猪瘟弱毒株的田间多样性，闫之春，新希望六和.pdf` |
-| P0 | `clinical_disease` | 39 | `text` | 0.77 | `14届10.19-分会3-非洲猪瘟弱毒株的防控挑战-识别、检测、清除,张伟超，扬翔集团.pdf` |
 | P0 | `field_sop_case` | 28 | `text` | 0.58 | `13届10.26-分会1 -非洲猪瘟空气传播及群体内“流调-清除”净化研究与应用， 李孝文， 聊城大学夏津新希望六和.pdf` |
 | P0 | `field_sop_case` | 34 | `text` | 0.96 | `13届10.26-主论坛 – 控制流感的挑战，蒙特塞拉特·托雷莫雷尔，明尼苏达大学.pdf` |
 | P0 | `field_sop_case` | 40 | `text` | 0.93 | `14届10.19-分会3-欧洲的非洲猪瘟控制 - 吸取和未吸取的经验教训，海科·纳图斯, 伯尼尔大学.pdf` |
 | P0 | `field_sop_case` | 26 | `text` | 0.90 | `13届会前会1-规模化猪场利用血清净化蓝耳病的实践和应用，杜兴乾，派斯通畜牧技术咨询（上海）有限公司.pdf` |
 | P0 | `field_sop_case` | 34 | `text` | 0.90 | `分会4_四周批模式 PED紧急处置方案与效果评估.pdf` |
 | P0 | `field_sop_case` | 26 | `text` | 0.95 | `13届10.27-分会 - 蓝耳病L1C.5 和其他剧毒蓝耳病病毒，马特·艾尔森，霍顿农场.pdf` |
-| P0 | `clinical_disease` | 56 | `text` | 0.90 | `分会6_Overview of ASF Vaccine Development in Vietnam.pdf` |
 | P0 | `field_sop_case` | 52 | `text` | 0.93 | `猪流行性腹泻流行现状与防控对策，钱平， 华中农业大学.pdf` |
 | P0 | `mechanism_science` | 30 | `text` | 0.96 | `猪瘟根除策略， 王琴，WOAH猪瘟参考实验室.pdf` |
 | P0 | `field_sop_case` | 20 | `text` | 0.91 | `建立高水平猪流行性腹泻病毒母源保护的方法探索, 刘源, 派斯通畜牧管理.pdf` |
@@ -68,7 +59,6 @@
 | P0 | `field_sop_case` | 18 | `text` | 0.77 | `McREBEL在蓝耳净化中的作用， 张有权， 长荣农业科技.pdf` |
 | P0 | `field_sop_case` | 27 | `text` | 0.94 | `猪呼吸系统疾病的防控，玛丽亚·皮特斯，明尼苏达大学.pdf` |
 | P0 | `mechanism_science` | 21 | `text` | 0.89 | `14届10.18-会前会1-新型猪圆环病毒5型的发现、鉴定及病毒特性研究, 刘献辉，中国科学院微生物研究所.pdf` |
-| P0 | `clinical_disease` | 27 | `text` | 0.97 | `猪传染性胸膜肺炎的防控， 李玉峰，南京农业大学.pdf` |
 | P0 | `clinical_disease` | 54 | `pdf_5page` | 0.96 | `Oct.21_当前猪群蓝耳病的流行趋势及防控案例_张桂红，华南农业大学.pdf` |
 | P0 | `field_sop_case` | 12 | `text` | 0.97 | `分会5_Vaccination Strategies to Control PCV2 and PCV3.pdf` |
 | P0 | `mechanism_science` | 46 | `text` | 0.97 | `高致病性猪繁殖与呼吸综合征防控技术研究进展，武华，华威特.pdf` |

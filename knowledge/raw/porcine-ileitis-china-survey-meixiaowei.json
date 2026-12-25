@@ -1,0 +1,324 @@
+{
+  "source_file": "13届会前会1-中国主要养猪地区回肠炎感染情况调查，梅小伟，礼蓝（上海）动物保健有限公司.pdf",
+  "domain": "disease_clinical",
+  "card_template": "clinical_disease",
+  "priority": "P0",
+  "title": "中国主要养猪地区猪回肠炎感染情况调查 (2022-2024)",
+  "title_en": "Survey of Ileitis Occurrence in Major Swine Farming Regions of China (2022-2024)",
+  "author": "梅小伟",
+  "affiliation": "礼蓝动保猪业务技术服务经理（礼蓝（上海）动物保健有限公司）",
+  "document_code": "PM-CN-24-0852",
+  "total_pdf_pages": 21,
+  "extracted_text_pages": 20,
+  "image_only_or_minimal_text_pages": [3, 9, 11, 21],
+  "pages_with_embedded_chart_images": [4, 5, 6, 7, 8, 10, 13, 14, 15, 16, 17, 18, 19, 21],
+  "extraction_notes": [
+    "基于 pdftotext 按 \\f 分页提取 P1–P21 文本，并逐页目视核对内嵌图表图片中的数值（P10、P15、P17、P18、P19）。",
+    "P3、P9、P11 为章节过渡页（纯文本 < 100 字符）；P21 为纯图片致谢/合影页（pdftotext 仅提取页码 '21'，视觉可见文字 '感谢礼蓝动保销售、技术等团队的帮助与支持！' 及 '2024 ELANCO KICK OFF MEETING' 合影）。",
+    "P15、P17、P19 柱状图/饼图/折线图中的精确百分比与计数系从内嵌图表图片核读；P18 与 P19 右侧散点图仅标注组别与显著性符号（****、*、ns），未打印具体均值/标准差数值，故不做数值臆测。",
+    "P10 中国地图各省样本数部分被水印遮挡，仅可靠记录右侧汇总总数（28个省/市/自治区、4368份样本、391个猪场）。"
+  ],
+  "source_discrepancies": [
+    {
+      "citation": "P12",
+      "description": "中文正文与绿色柱状图均为 353/391 = 90.28% 猪场阳性率，但同页英文译文误写为 96.4%（疑似误沿用 P4 全球约 96% 感染率）。"
+    },
+    {
+      "citation": "P13",
+      "description": "分季节表格检测数合计为 1653+1641+800+124 = 4218 份（阳性合计 3108 份），较全年总检测数 4368 份（阳性 3222 份）少 150 份（阳性少 114 份），原文未说明差额原因；此外 2022 年仅 36 份样本、冬季仅 124 份样本，存在小样本偏倚风险。"
+    },
+    {
+      "citation": "P16",
+      "description": "单独猪密螺旋体阳性数 6/168 计算值为 3.57%，原表标注为 3.60%。"
+    },
+    {
+      "citation": "P17",
+      "description": "中文结论表述为“母猪场出现血便的数量高于其他猪场”，英文表述为“Gilts… higher in gilts than in other farms”；右侧饼图（Total=44）显示后备母猪场 23 个、经产母猪场 9 个、其他猪场 12 个。"
+    },
+    {
+      "citation": "P20",
+      "description": "总结第 2 条称“不同区域的猪场胞内劳森菌检出率都达到70%以上”，但 P14 展示的是不同区域“粪便样本阳性率”（65.38%–81.44%，其中东北 69.41%、华北 65.38% 低于 70%），原文未单独列示各区域猪场阳性率表格。"
+    }
+  ],
+  "disease_names": [
+    "猪回肠炎（回肠炎 / Porcine Ileitis / Ileitis）",
+    "猪增生性肠炎（见参考文献引用名，P14、P20）",
+    "急性回肠炎（Acute Ileitis）",
+    "慢性回肠炎（Chronic Ileitis）",
+    "亚临床感染回肠炎（Subclinical）"
+  ],
+  "pathogen": [
+    {
+      "field": "名称与分类",
+      "value": "胞内劳森菌（Lawsonia intracellularis，缩写 L. intracellularis / L. i），专性细胞内寄生、微需氧、革兰氏阴性菌。",
+      "citation": "P4, P6"
+    },
+    {
+      "field": "形态特征",
+      "value": "扫描电镜下呈棒状形态，具单极鞭毛；免疫细胞化学图注示意其位于猪上皮细胞内（原页无培养配方或分离操作步骤）。",
+      "citation": "P4"
+    },
+    {
+      "field": "抵抗力、传染源与传播途径",
+      "value": null,
+      "citation": null
+    }
+  ],
+  "susceptible_groups": [
+    {
+      "group": "后备母猪 / 母猪群更新期猪只",
+      "detail": "急性回肠炎 12%–50% 死亡率在母猪群更新时更典型；后备母猪粪便样本阳性率（78.63%）高于妊娠母猪（72.04%）和哺乳母猪（65.57%），44 个血便猪场中后备母猪场占 23 个。",
+      "citation": "P6, P17"
+    },
+    {
+      "group": "妊娠母猪与哺乳母猪",
+      "detail": "妊娠母猪粪便样本阳性率 72.04%，哺乳母猪 65.57%；经产母猪场在 44 个血便猪场中占 9 个。",
+      "citation": "P17"
+    },
+    {
+      "group": "保育及育肥猪群",
+      "detail": "按日龄分段阳性率：断奶–48日龄 35.39%、49–70日龄 71.54%、71–91日龄 74.04%、92–120日龄 77.32%、121日龄之后 74.76%。",
+      "citation": "P19"
+    }
+  ],
+  "clinical_signs": [
+    {
+      "course": "急性（Acute Ileitis）",
+      "signs": ["发病猪只突然死亡（acute death）", "皮肤苍白（pallor）", "常见酱油样血便（bloody diarrhea）"],
+      "economic_impact": "死亡率介于 12%–50% 不等，在母猪群更新时更典型（引用文献 2）。",
+      "citation": "P5, P6"
+    },
+    {
+      "course": "慢性（Chronic Ileitis）",
+      "signs": ["排出松软—水样粪便（semi-solid to liquid feces）", "腹泻粪便常见灰绿色（gray-green feces）", "生长速度下降（poor growth rate）"],
+      "economic_impact": "导致平均日增重（ADG）降低 6%–20%，料肉比（FCR）升高 6%–25%（引用《猪病学》第 11 版）。",
+      "citation": "P5, P6"
+    },
+    {
+      "course": "亚临床（Subclinical）",
+      "signs": ["无明显症状（absence of other clinical signs）", "日增重降低（reduced growth rates）", "猪群均匀度变差（Pig herds uniformity become worse）"],
+      "economic_impact": "原文 P6 指出回肠炎经济损失总体涵盖出栏重、饲料转化率、日增重、饲养方式和死亡率。",
+      "citation": "P5, P6"
+    }
+  ],
+  "necropsy_lesions": [
+    {
+      "lesion": "肠隐窝上皮细胞增生而引起肠黏膜增厚（疾病定义性病理特征，提示性病变）",
+      "citation": "P4"
+    },
+    {
+      "lesion": "回肠黏膜增生或肠壁脱落（Hyperplasia of the ileal mucosa or exfoliation of the intestinal wall；提示性病变，配回肠剖检图）",
+      "citation": "P7"
+    }
+  ],
+  "differential_points": [
+    {
+      "pathogen_or_disease": "猪密螺旋体（原文写作 Treponema suis）",
+      "finding": "168 份血便样本检测中：单独胞内劳森菌阳性 158 份（94.05%），单独猪密螺旋体阳性 6 份（3.60%，按 6/168 计算为 3.57%），胞内劳森菌+猪密螺旋体混合感染 2 份（1.19%）。结论：所送检血便中猪密螺旋体感染低，以单独胞内劳森菌感染为主。",
+      "citation": "P16"
+    }
+  ],
+  "lab_diagnosis": [
+    {
+      "method": "临床症状与剖检病变初步评估",
+      "detail": "结合急性/慢性/亚临床表现及回肠黏膜增生或肠壁脱落进行诊断判断。",
+      "citation": "P7"
+    },
+    {
+      "method": "抗体或抗原检测（ELISA 与 PCR）",
+      "detail": "原文列举 ELISA 与 PCR 作为抗体或抗原检测方法（未给出具体试剂盒品牌、引物序列或湿实验操作流程）。",
+      "citation": "P7"
+    },
+    {
+      "method": "荧光定量 PCR（qPCR）方法升级对比",
+      "detail": "对比目前所用方法（PCR-Current）、先前方法（PCR-Previous）与某试剂盒（Comercial Kits）对 6 个样本的 3 次重复检测结果：PCR-Current 在 1–5 号低载量样本均检出（CT 约 38.5–43.01），而先前方法与某试剂盒大量未检出；6 号样本 PCR-Current CT 为 28.32/28.45/28.68，较先前方法（33.12–34.55）与某试剂盒（32.78–35.6）低约 5–6 个 CT 值。作者总结该方法灵敏度高、特异性强、重复性好。",
+      "citation": "P8"
+    },
+    {
+      "method": "不同类型粪便样本 qPCR 监测",
+      "detail": "血便、水泥样、水样与正常粪便均可检出胞内劳森菌核酸，提示 CT 值分布与粪便性状相关；作者提出下一步继续探索临床症状与粪便 CT 值的关系。",
+      "citation": "P15, P20"
+    }
+  ],
+  "biosecurity_and_control": [
+    {
+      "principle": "敏感药物防控与保证疗程",
+      "detail": "针对临床出现的回肠炎问题，使用敏感药物防控效果明显，但必须保证用药时长（原文未提及具体药物名称、给药剂量 mg/kg、给药途径、停药期或免疫疫苗方案）。",
+      "citation": "P18, P19, P20"
+    },
+    {
+      "principle": "急性回肠炎用药后排菌变化趋势",
+      "detail": "散点图比较“用药前 → 用药14天后 → 停药14天后”：血便与环境样 CT 值均随时间升高（向外排菌量逐渐降低），图中标注差异显著性为血便 ****（用药前 vs 用药14天后；用药前 vs 停药14天后）和环境样 *（用药前 vs 用药14天后）、****（用药前 vs 停药14天后）；无具体均值数值标注。",
+      "citation": "P18"
+    },
+    {
+      "principle": "慢性回肠炎用药时长对比",
+      "detail": "基于将近 200 个样本（12 个育肥场/10 万头肥猪）的临床统计分析：“用药前”对比“用药14天后”CT 值差异标注为 ns（无统计学显著性），而对比“间隔14天再用药14天后”标注为 ****（显著升高），说明治疗时间越长 CT 值升高越明显；无具体均值数值标注。",
+      "citation": "P19"
+    }
+  ],
+  "notifiable_disease": false,
+  "key_data_points": [
+    {
+      "category": "全球背景",
+      "metric": "全球猪场回肠炎感染比例",
+      "value": "约 96%",
+      "source_type": "text",
+      "citation": "P4"
+    },
+    {
+      "category": "经济危害",
+      "metric": "急性回肠炎死亡率",
+      "value": "12%–50%（母猪群更新时更典型）",
+      "source_type": "text",
+      "citation": "P6"
+    },
+    {
+      "category": "经济危害",
+      "metric": "慢性回肠炎生产性能损失",
+      "value": "ADG 降低 6%–20%；FCR 升高 6%–25%",
+      "source_type": "text",
+      "citation": "P6"
+    },
+    {
+      "category": "PCR方法比较",
+      "metric": "6个样本 qPCR 三法对比（3次重复）",
+      "value": "样本1: Current 40.94/39.62/39.36 vs Previous 全未检出 vs Kit 全未检出；样本2: Current 38.98/39.5/41.36 vs Previous 37.64/35.8/40.26 vs Kit 全未检出；样本3: Current 38.5/38.68/38.99 vs Previous 全未检出 vs Kit 未检出/41.8/未检出；样本4: Current 39.63/39.86/43.01 vs Previous 未检出/42.01/未检出 vs Kit 全未检出；样本5: Current 39.66/39.72/40.15 vs Previous 38.63/未检出/未检出 vs Kit 全未检出；样本6: Current 28.32/28.45/28.68 vs Previous 33.12/34.55/34.15 vs Kit 32.78/33.98/35.6（相差 5–6 个 CT 值）",
+      "source_type": "text",
+      "citation": "P8"
+    },
+    {
+      "category": "全国总体调查（2022–2024）",
+      "metric": "采样覆盖范围",
+      "value": "28 个省（市、自治区），391 个猪场，4368 份粪便样本",
+      "source_type": "text",
+      "citation": "P10, P12, P20"
+    },
+    {
+      "category": "全国总体调查（2022–2024）",
+      "metric": "猪场阳性率",
+      "value": "353/391 = 90.28%（注：英文译文误写 96.4%）",
+      "source_type": "text",
+      "citation": "P12, P20"
+    },
+    {
+      "category": "全国总体调查（2022–2024）",
+      "metric": "粪便样本阳性率",
+      "value": "3222/4368 = 73.76%",
+      "source_type": "text",
+      "citation": "P12, P20"
+    },
+    {
+      "category": "年度阳性率",
+      "metric": "2022 / 2023 / 2024 粪便样本阳性率",
+      "value": "2022年: 23/36 = 63.90%；2023年: 2329/2912 = 80.00%；2024年: 870/1420 = 61.30%",
+      "source_type": "text",
+      "citation": "P13"
+    },
+    {
+      "category": "季节阳性率",
+      "metric": "春 / 夏 / 秋 / 冬 粪便样本阳性率",
+      "value": "春季: 1264/1653 = 76.50%；夏季: 1241/1641 = 75.60%；秋季: 541/800 = 67.60%；冬季: 62/124 = 50.00%（四季合计 4218 份，较总数少 150 份）",
+      "source_type": "text",
+      "citation": "P13"
+    },
+    {
+      "category": "区域阳性率",
+      "metric": "七大区粪便样本阳性率",
+      "value": "华东: 898/1233 = 72.83%；华南: 759/987 = 76.90%；华中: 574/816 = 70.34%；西南: 474/582 = 81.44%（最高）；西北: 153/215 = 71.16%；东北: 245/353 = 69.41%；华北: 119/182 = 65.38%（最低）",
+      "source_type": "text",
+      "citation": "P14"
+    },
+    {
+      "category": "区域省份注释",
+      "metric": "三大重点区域所含省份（原文脚注）",
+      "value": "华东：山东、江西、福建、安徽、浙江、江苏、上海；西南：云南、贵州、四川、西藏、重庆；华南：广东、广西、海南",
+      "source_type": "text",
+      "citation": "P14"
+    },
+    {
+      "category": "不同粪便性状阳性率",
+      "metric": "水泥样 / 正常 / 血便 / 水样 阳性率",
+      "value": "水泥样: 89.88%；正常: 43.32%；血便: 94.05%；水样: 78.83%",
+      "source_type": "chart_image",
+      "citation": "P15"
+    },
+    {
+      "category": "不同粪便性状CT分布",
+      "metric": "水泥样粪便 CT 值分布区间",
+      "value": "<30: 9.34%；30–35: 55.06%；35–40: 25.09%；≥40: 10.51%",
+      "source_type": "chart_image",
+      "citation": "P15"
+    },
+    {
+      "category": "不同粪便性状CT分布",
+      "metric": "正常粪便 CT 值分布区间",
+      "value": "<30: 4.34%；30–35: 13.44%；35–40: 21.97%；≥40: 60.25%",
+      "source_type": "chart_image",
+      "citation": "P15"
+    },
+    {
+      "category": "不同粪便性状CT分布",
+      "metric": "血便 CT 值分布区间",
+      "value": "<30: 86.31%；30–35: 8.33%；35–40: 0.60%；≥40: 4.76%",
+      "source_type": "chart_image",
+      "citation": "P15"
+    },
+    {
+      "category": "不同粪便性状CT分布",
+      "metric": "水样粪便 CT 值分布区间",
+      "value": "<30: 35.04%；30–35: 29.93%；35–40: 10.95%；≥40: 24.09%",
+      "source_type": "chart_image",
+      "citation": "P15"
+    },
+    {
+      "category": "血便混合感染",
+      "metric": "168 份血便中 L. i 与猪密螺旋体检出",
+      "value": "单独 L. i: 158/168 (94.05%)；单独猪密螺旋体: 6/168 (原表3.60%，实算3.57%)；混合感染: 2/168 (1.19%)",
+      "source_type": "text",
+      "citation": "P16"
+    },
+    {
+      "category": "母猪阶段阳性率",
+      "metric": "不同阶段母猪粪便样本阳性率",
+      "value": "后备母猪: 78.63%；妊娠母猪: 72.04%；哺乳母猪: 65.57%",
+      "source_type": "chart_image",
+      "citation": "P17"
+    },
+    {
+      "category": "血便猪场分布",
+      "metric": "血便猪场数量构成（Total=44）",
+      "value": "后备母猪场: 23 个；经产母猪场: 9 个；其他猪场: 12 个",
+      "source_type": "chart_image",
+      "citation": "P17"
+    },
+    {
+      "category": "保育育肥阶段阳性率",
+      "metric": "不同日龄阶段粪便样本阳性率",
+      "value": "断奶–48日龄: 35.39%；49–70日龄: 71.54%；71–91日龄: 74.04%；92–120日龄: 77.32%；121日龄之后: 74.76%",
+      "source_type": "chart_image",
+      "citation": "P19"
+    },
+    {
+      "category": "敏感药物干预监测",
+      "metric": "急性回肠炎用药后 CT 变化显著性",
+      "value": "血便: 用药前 vs 用药14天后 (****), 用药前 vs 停药14天后 (****)；环境样: 用药前 vs 用药14天后 (*), 用药前 vs 停药14天后 (****)；图表未标具体均值",
+      "source_type": "chart_image",
+      "citation": "P18"
+    },
+    {
+      "category": "敏感药物干预监测",
+      "metric": "慢性回肠炎不同疗程 CT 变化显著性",
+      "value": "基于约 200 份样本（12 个育肥场/10 万头肥猪）：用药前 vs 用药14天后 (ns)；用药前 vs 间隔14天再用药14天后 (****)；图表未标具体均值",
+      "source_type": "chart_image",
+      "citation": "P19"
+    }
+  ],
+  "missing_in_source": [
+    "病原外界抵抗力、完整传染源及传播途径描述",
+    "具体药物名称、剂量（mg/kg）、给药方式、停药期及疫苗免疫程序",
+    "猪场生物安全隔离与消毒操作方案",
+    "除猪密螺旋体（P16）外的其他鉴别疾病（如沙门氏菌、胃溃疡、非洲猪瘟等）",
+    "P18 与 P19 散点图各组 CT 均值/中位数/标准差精确数值"
+  ]
+}

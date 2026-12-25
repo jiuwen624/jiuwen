@@ -1,0 +1,274 @@
+{
+  "source_file": "13届10.26-分会3 - 非洲猪瘟时代如何控制PED，苏普特·瓦塔纳潘萨克，朱拉隆功大学.pdf",
+  "title": "非洲猪瘟时代如何控制PED（基于PPT文件名与正文归纳）",
+  "author": "Suphot Wattanaphansak, DVM, MS, PhD (Department of Veterinary Medicine, Faculty of Veterinary Science, Chulalongkorn University)",
+  "contact": [
+    "wsupot@chula.ac.th",
+    "watta004@umn.edu"
+  ],
+  "domain": "disease_clinical",
+  "card_template": "clinical_disease",
+  "priority": "P0",
+  "total_pdf_pages": 29,
+  "non_blank_text_pages": 28,
+  "text_rich_pages": 22,
+  "image_only_or_minimal_text_pages": [2, 4, 10, 13, 19, 23, 25],
+  "image_only_or_minimal_text_notes": {
+    "P2": "仅含页码数字“2”，核心内容可能为图片，pdftotext 未提取到正文",
+    "P4": "完全空白（0字符），可能为纯图片页或过渡页",
+    "P10": "仅含标题“2.确诊和鉴定PED：仔猪PED的临床症状”及页码“10”，临床照片无提取文字",
+    "P13": "仅含标题“2.确认和鉴定PED：仔猪PED的剖检病变”及页码“13”，剖检照片无提取文字",
+    "P19": "仅含标题“4.刺激肠黏膜或人体免疫反应”、讲者水印“Wattanaphansak S”及页码“19”，配图无提取文字",
+    "P23": "仅含标题“疫情期间控制PED的7个步骤”，主体图表/图片无提取文字",
+    "P25": "仅含标题“口服PEDV低传代后初乳中IgA和IgG的水平”，坐标图数据嵌入图片中，pdftotext 未提取到数值"
+  },
+  "partial_visual_pages_note": [
+    {"page": "P1", "note": "仅提取到讲者与机构信息，演讲标题可能位于图片中"},
+    {"page": "P5", "note": "蛋白功能标注与病毒结构示意图分离，pdftotext 未提取到各个具体结构蛋白字母名称"},
+    {"page": "P8", "note": "含琼脂糖凝胶电泳图示碎片文字“651 bp”“Partial S gene fragments ; 651 bp”“PEDV RotaV TGEV”，具体条带与试验参数在图中未完整提取"},
+    {"page": "P14", "note": "含组织病理学(H&E)、IHC与扫描电镜(SEM)图注，显微镜图片细节未提取"},
+    {"page": "P18", "note": "含未感染细胞与36小时感染CPE对比图注，未提取图片细节（严禁补写细胞培养或传代配方）"},
+    {"page": "P20", "note": "含“Serum血清 IgG”与“Colostrum 初乳 IgA”IPMA配图标签，无具体样品阳性孔读数"},
+    {"page": "P21", "note": "繁殖周期示意图旁标有高/中高/低中位IgA与IgG文字，箭头指向与色块细节嵌于图片中"},
+    {"page": "P22", "note": "仅提取到3个时间轴标签（PED outbreak、PEDv oral (Low passage)、1st PED Killed vaccine），曲线与纵轴数据在图片中"},
+    {"page": "P24", "note": "含初乳采集文字说明，相关配图内容未提取"},
+    {"page": "P29", "note": "仅含讲者联系邮箱"}
+  ],
+  "translation_artifacts_note": [
+    "P3/P12/P17/P24/P27 多次出现“母猪/母猪”，疑为英文“sows/gilts”机翻重复，本 JSON 保留原文表述并作说明。",
+    "P6 出现“机种12-24小时后粪便中发现病毒抗原”，疑为“接种”错别字。",
+    "P18/P19 出现“刺激肠黏膜或人体免疫反应”，疑为“群体/猪体（herd/systemic）”机翻误差。"
+  ],
+  "disease_names": [
+    "猪流行性腹泻（Porcine Epidemic Diarrhea, PED / PEDV）",
+    "非洲猪瘟（African Swine Fever, ASF，防控背景与返饲风险警示）",
+    "猪传染性胃肠炎（Transmissible Gastroenteritis, TGE / TGEV，同科病毒及鉴别对象）",
+    "猪德尔塔冠状病毒（Porcine Deltacoronavirus, PDCoV，鉴别对象）",
+    "猪轮状病毒 A 与 C 型（Rotavirus A & C, RotaV，鉴别对象）",
+    "猪呼吸道冠状病毒（PRCV，P5 同科背景提及）",
+    "血凝性脑脊髓炎病毒（HEV，P5 同科背景提及）",
+    "无乳乳腺炎（MMA，P26 控制重点）"
+  ],
+  "pathogen": [
+    {
+      "item": "病原分类：PED 由冠状病毒科（Coronaviridae）的猪流行性腹泻病毒（PEDV）引起；同家族病毒在原文列举包括传染性胃肠炎病毒（TGEV）、猪呼吸道冠状病毒（PRCV）、血凝性脑脊髓炎病毒（HEV）。",
+      "citation": "P5"
+    },
+    {
+      "item": "编码蛋白功能标注（具体蛋白缩写未在纯文本中提取）：受体结合活性与中和抗体诱导；包膜组织；病毒组装过程（原文注“S和N蛋白融合”）与 α-IFN 诱导；病毒 RNA 包装与转录过程；致病因素、抗原决定簇与诱导细胞免疫（CMI）。",
+      "citation": "P5"
+    },
+    {
+      "item": "传播途径与体内复制时间线：经粪口途径传播；接种后 6 小时在回肠中发现病毒，呼吸道中未发现病毒；12–24 小时病毒在小肠细胞质中繁殖增加；接种（原文误印“机种”）12–24 小时后粪便中发现病毒抗原。",
+      "citation": "P6"
+    },
+    {
+      "item": "排毒持续时间：母猪感染 7–10 天后恢复，但恢复后仍会在 14–21 天内排出病毒；育肥猪在 14–21 天时病毒通过粪便排毒。",
+      "citation": "P12, P28"
+    },
+    {
+      "item": "环境抵抗力（横向对比）：TGEV 在环境中存活能力弱（Weak）；PEDV 与 PDCoV 具有相对抗性；RotaV（A&C）在环境中具有很强的抵抗力。",
+      "citation": "P15"
+    },
+    {
+      "item": "发病季节性特征（横向对比）：TGEV 与 PDCoV 为季节性发病；PEDV 与 RotaV（A&C）为全年发生。",
+      "citation": "P15"
+    },
+    {
+      "item": "传播媒介（生物与机械媒介）：原文提示需消除人类、车辆、鸟类、苍蝇、老鼠等生物和机械媒介。",
+      "citation": "P17"
+    }
+  ],
+  "susceptible_groups": [
+    {
+      "group": "哺乳仔猪（<7 日龄）",
+      "details": "首次暴发或 <7 日龄仔猪发病率 100%，死亡率 90%–100%；P3 生产周期图标注哺乳仔猪亦常见艰难梭菌、回肠炎、产气荚膜杆菌、球虫病、大肠杆菌、TGEv、ROTAv。",
+      "citation": "P3, P7, P9"
+    },
+    {
+      "group": "14 日龄以上仔猪",
+      "details": "发病率 100%，死亡率 20%–30%；断奶体重低（3.5–5.5 公斤），低断奶重影响持续 2–3 个月。",
+      "citation": "P11"
+    },
+    {
+      "group": "母猪群（原文印作“母猪/母猪”）",
+      "details": "可感染出现腹泻与停食，感染后 7–10 天恢复但可继续排毒 14–21 天；P3 周期图同时列出母猪常见胃溃疡、回肠炎、猪痢疾、扭转。",
+      "citation": "P3, P12"
+    },
+    {
+      "group": "保育猪与生长/育肥猪",
+      "details": "P3 标注保育猪（5w–11w 旁）与生长/育成猪（12w–25w 旁）均可检出 PEDV（保育猪还伴随大肠杆菌、回肠炎、猪痢疾杆菌、TGEv、鞭毛虫 Trichuris；生长/育成猪还伴随回肠炎、猪痢疾、沙门氏菌病、PMWS、胃溃疡）；成年/育肥猪死亡率很低，主要影响 ADG 与 FCR。",
+      "citation": "P3, P28"
+    }
+  ],
+  "clinical_signs": [
+    {
+      "stage": "潜伏期与发病机制病程（接种后）",
+      "details": "潜伏期 1–3 天（P9）；机制图中腹泻在接种后 12–36 小时内出现，感染后 24–36 小时达疾病高峰，表现为严重水样腹泻、脱水并在 2–3 天内死亡，日龄较大动物（原文译作“老年动物”）可在 7–10 天内恢复。",
+      "citation": "P6, P9"
+    },
+    {
+      "stage": "急性期：哺乳仔猪（<7 日龄）",
+      "details": "首先在 24 小时内呕吐出未消化的乳汁，随后发生水样腹泻、脱水、代谢性酸中毒；发病率 100%，死亡率 90%–100%。",
+      "citation": "P7, P9"
+    },
+    {
+      "stage": "急性至亚急性期：14 日龄以上仔猪",
+      "details": "发病率 100%，水样腹泻但程度较轻，死亡率 20%–30%；继而出现断奶体重低下（3.5–5.5 kg），影响持续 2–3 个月。",
+      "citation": "P11"
+    },
+    {
+      "stage": "急性期及恢复期：母猪",
+      "details": "水样腹泻，带鱼腥味，腹泻动态在 1–2 天内进展，并停止采食（原文“停止喂养”）；感染 7–10 天后恢复，但恢复后 14–21 天仍排出病毒。",
+      "citation": "P12"
+    },
+    {
+      "stage": "成年/育肥猪群体表现",
+      "details": "死亡率很低，主要影响平均日增重（ADG）和料肉比（FCR）；14–21 天时通过粪便排毒。",
+      "citation": "P28"
+    },
+    {
+      "stage": "群体临床损失周期",
+      "details": "首次暴发接受未来 2–3 个月持续受影响（P7、P11）；P15 对比表另列“临床损失持续时间”为 3–4 周（PEDV 与 TGEV）。",
+      "citation": "P7, P11, P15"
+    }
+  ],
+  "necropsy_lesions": [
+    {
+      "lesion": "肉眼剖检病变（P13）未提取到纯文本描述",
+      "is_suggestive": null,
+      "note": "P13 仅提取到标题“2.确认和鉴定PED：仔猪PED的剖检病变”及页码“13”，病变照片内容无法由 pdftotext 获取，严禁臆测补写。",
+      "citation": "P13"
+    },
+    {
+      "lesion": "组织病理学（H&E）：感染 PEDV 的猪小肠绒毛缩短",
+      "is_suggestive": true,
+      "note": "高度提示肠上皮损伤，需结合病原学或免疫组化确诊（图引自 Pospischil A et al, 2002, JSHAP）。",
+      "citation": "P14"
+    },
+    {
+      "lesion": "免疫组织化学（IHC）：猪小肠上皮细胞可见 PEDV 抗原 IHC 标记",
+      "is_suggestive": false,
+      "note": "属抗原定位证据（图引自 Pospischil A et al, 2002, JSHAP），具体染色操作未在文中列出。",
+      "citation": "P14"
+    }
+  ],
+  "differential_points": [
+    {
+      "comparison": "首次暴发的临床不可区分性",
+      "details": "首次 PED 暴发在临床上无法与 TGE 和德尔塔冠状病毒（PDCoV）区分开来，必须结合临床症状、剖检与实验室诊断确认是否为 PED、TGE、PDCoV、Rota 或混合感染。",
+      "citation": "P7"
+    },
+    {
+      "comparison": "TGEV vs PEDV vs PDCoV vs RotaV (A&C) 四病对比表",
+      "details": "TGEV：冠状病毒、季节性、环境存活弱(Weak)、仔猪死亡率评分+++++、临床损失3-4周、鱼腥味、呕吐和严重水样腹泻(死亡率50-100%合并列)。PEDV：冠状病毒、全年发生、相对抗性、评分+++、临床损失3-4周、鱼腥味、呕吐和严重水样腹泻(死亡率50-100%合并列)。PDCoV：冠状病毒、季节性、相对抗性、评分+++、临床损失4-6周、正常粪便气味、呕吐和严重水样腹泻(死亡率50-100%合并列)。RotaV (A&C)：呼肠孤病毒科、全年发生、环境抵抗力很强、评分++、临床损失3周、正常粪便气味、轻度水样腹泻但 Rota C 为严重水样腹泻。",
+      "citation": "P15"
+    },
+    {
+      "comparison": "不同生产阶段伴随腹泻/消化道疾病排查背景",
+      "details": "母猪：胃溃疡、回肠炎、猪痢疾、扭转；哺乳仔猪：艰难梭菌、回肠炎、产气荚膜杆菌、球虫病、大肠杆菌、TGEv、ROTAv；保育猪：大肠杆菌、回肠炎、猪痢疾杆菌、TGEv、鞭毛虫；生长/育成猪：回肠炎、猪痢疾、沙门氏菌病、PMWS、胃溃疡。",
+      "citation": "P3"
+    }
+  ],
+  "lab_diagnosis": [
+    {
+      "method": "PCR / 多重 RT-PCR / 单独 RT-PCR / qRT-PCR",
+      "details": "实验室诊断是必要的；多重 RT-PCR 可检测 PED、TGE、轮状病毒；单独 RT-PCR 检测 PEDV 比多重 RT-PCR 更敏感；qRT-PCR 用于 PED 定量。配图文字提及“Partial S gene fragments ; 651 bp”（未提供引物或湿实验操作规程）。",
+      "samples": null,
+      "citation": "P8"
+    },
+    {
+      "method": "四病综合检测方法与采样范围（P16 汇总表）",
+      "details": "针对 TGE、PED、PDCoV、Rota (A, C)，列出 4 类检测技术：1) 病毒分离（Virus isolation，仅作目录名称引用，不含任何分离培养步骤）；2) PCR、qPCR；3) 组织病理学（Histopathology，原文拼作 Histropathology）、扫描电镜（SEM）；4) 免疫组织化学（IHC，原文拼作 Immunohistrochemistry）、IPMA。",
+      "samples": ["粪便", "小肠", "初乳", "血清"],
+      "citation": "P16"
+    },
+    {
+      "method": "组织病理学与 IHC 染色定位",
+      "details": "H&E 观察小肠绒毛缩短，IHC 标记小肠上皮细胞 PEDV 抗原。",
+      "samples": ["小肠"],
+      "citation": "P14"
+    },
+    {
+      "method": "免疫过氧化物酶单层法（IPMA）监测体液/初乳抗体",
+      "details": "原文提及以 1:30、1:60、1:120、1:240、1:480、1:960 稀释梯度检测初乳中的 IgA、IgG 水平（配图标注血清 IgG 与初乳 IgA；不含任何板操作或培养配方）。",
+      "samples": ["初乳", "血清"],
+      "citation": "P20"
+    }
+  ],
+  "biosecurity_and_control": [
+    {
+      "step": "步骤 1：疫情心理与生产预期管理",
+      "details": "首次暴发接受未来 2–3 个月持续发生影响（100% 发病率，90%–100% 死亡率）。",
+      "citation": "P7"
+    },
+    {
+      "step": "步骤 2：快速确认并鉴别暴发病原",
+      "details": "通过临床症状、剖检及实验室检测尽快鉴别 PED、TGE、PDCoV、Rota 或混合感染。",
+      "citation": "P7, P8, P16"
+    },
+    {
+      "step": "步骤 3：严格实施生物安全与消毒",
+      "details": "消除生物和机械媒介（人类、车辆、鸟类、苍蝇、老鼠）；限制人、母猪、后备母猪（原文“母猪、母猪”）与仔猪流动，防止病毒进入分娩单元；强化清洁并使用原文所列消毒剂：氢氧化钠 2%、过硫酸钾 1:100、氧化钙粉（实操须遵循化学品安全防护与官方消毒规范，严禁编造额外浓度或配伍）。",
+      "citation": "P17"
+    },
+    {
+      "step": "步骤 4：刺激肠黏膜免疫与摒弃肠道“返饲”风险（已作生物安全去操作化处理）",
+      "details": "原文核心警示：ASF 时代不再采用肠道返饲（“没有更多的肠道反馈，ASF暴发的风险很高”）；对于无疫情农场，PED 活疫苗或灭活疫苗是最佳选择；原文另在暴发情境下从概念上提及纯化培养低传代路线以替代传统肠道返饲（并附 CPE 配图说明），但本知识库严禁收录或推导任何活病毒获取、培养、传代、组织匀浆、稀释或 DIY 返饲给药方法，相关方案须严格受官方规范与执业兽医监管。",
+      "biosafety_note": "严禁自行实施任何肠道反馈（返饲）或未经批准的活病毒制备与口服暴露操作，防止 ASF 及其他共感染病原扩散。",
+      "citation": "P18, P19, P21, P22"
+    },
+    {
+      "step": "群体刺激后初乳抗体水平周期分布（概念图）",
+      "details": "繁殖周期示意图文字标注显示不同繁殖阶段（配种/妊娠早期 P2–P3 附近标“高中位IgA、IgG”，妊娠后期 P10–P12 附近标“非常高IgA和IgG”，哺乳/断奶 S1–S2 附近标“低中位IgA、IgG”）；图形箭头细节嵌于图片未提取。",
+      "citation": "P21"
+    },
+    {
+      "step": "步骤 5：充分采集与分配初乳（“神奇牛奶”）",
+      "details": "尽可能多地从免疫/暴露后母猪采集初乳，出生第一天给仔猪喂服 10–15 cc/头，重复 2–3 次，越多越好（仅限初乳被动免疫管理，实际操作须按执业兽医与猪场 SOP 执行）。",
+      "citation": "P24"
+    },
+    {
+      "step": "步骤 6：控制无乳乳腺炎（MMA）",
+      "details": "控制母猪 MMA，防止因仔猪缺乏或失去被动 PED 保护性免疫力而引发第二次暴发。",
+      "citation": "P26"
+    },
+    {
+      "step": "步骤 7：产前母猪疫苗加强免疫（概念概述）",
+      "details": "原文提及分娩前对母猪接种 2 次 PED 疫苗（如有）；单独使用改良活疫苗（MLV）或灭活疫苗均存在好坏不一的结果；原文列举常见给药途径 IM、PO、IR，并在概念上提及妊娠 12 周与 14 周的早期口服诱导概念后再以灭活疫苗或 MLV 维持，核心目标是增加并维持母猪乳汁中的 IgA 水平（初乳 IgG 免疫保护较差）。本库不提供具体疫苗品牌、剂量或自行活毒口服方案，免疫程序以最新官方规范与执业兽医意见为准。",
+      "citation": "P27"
+    },
+    {
+      "step": "育肥猪 PED 暴发管理原则（已作生物安全去操作化处理）",
+      "details": "成年/育肥猪死亡率低，主要影响 ADG 与 FCR；原文提及缩短全群波动的概念性思路（“让所有猪同时感染”，严禁转化为自行散毒操作，须先排除 ASF 并由执业兽医与官方规范评估）、添加高浓度电解质和矿物质（原文未给出具体剂量/浓度）、关注 14–21 天粪便排毒窗口、使用粉末消毒剂消除猪体外部病毒、在饲料中添加益生菌或益生元以改善肠道健康（原文未给出具体剂量）。",
+      "citation": "P28"
+    }
+  ],
+  "drug_dosages_and_withdrawal_periods": null,
+  "drug_dosages_note": "原文未提及任何处方药物名称、给药剂量（mg/kg）或停药期。",
+  "notifiable_disease": true,
+  "notifiable_disease_note": "本报告防控核心背景为非洲猪瘟（ASF，属法定重大动物疫病），且 PED 需与 TGE、PDCoV 等高致死性腹泻及法定疫病排查区分；具体法定分类、报告与处置均以最新官方规范与执业兽医意见为准。",
+  "biosafety_redactions": [
+    "已严格剔除且不推导任何肠道返饲（feedback）组织采集、匀浆、稀释、配制与投喂操作细节。",
+    "已严格剔除任何病毒分离、细胞系传代培养、培养基配方、基因改造及湿实验引物序列/PCR 反应体系步骤。"
+  ],
+  "key_data_points": [
+    {"metric": "报告总页数 / 空白或极少文字页数", "value": "29 页 / 7 页（P2, P4, P10, P13, P19, P23, P25）", "citation": "全文 pdftotext"},
+    {"metric": "回肠检出病毒时间 / 呼吸道是否检出", "value": "接种后 6 小时回肠检出；呼吸道未发现病毒", "citation": "P6"},
+    {"metric": "小肠细胞质繁殖与粪便排抗原时间", "value": "12–24 小时", "citation": "P6"},
+    {"metric": "腹泻出现时间 / 疾病高峰 / 死亡时间", "value": "12–36 小时出现腹泻；24–36 小时高峰；2–3 天内死亡", "citation": "P6"},
+    {"metric": "较大日龄恢复时间", "value": "7–10 天（母猪感染后 7–10 天恢复）", "citation": "P6, P12"},
+    {"metric": "母猪与育肥猪恢复后/粪便排毒期", "value": "14–21 天", "citation": "P12, P28"},
+    {"metric": "PED 潜伏期", "value": "1–3 天（24 小时内先呕吐未消化乳汁后腹泻）", "citation": "P9"},
+    {"metric": "<7 日龄仔猪发病率 / 死亡率", "value": "发病率 100%，死亡率 90%–100%（首次暴发同）", "citation": "P7, P9"},
+    {"metric": "14 日龄以上仔猪发病率 / 死亡率", "value": "发病率 100%，死亡率 20%–30%", "citation": "P11"},
+    {"metric": "受影响期间断奶重及持续时间", "value": "断奶体重低 3.5–5.5 kg，持续 2–3 个月（接受未来 2–3 个月影响）", "citation": "P7, P11"},
+    {"metric": "四病临床损失持续时间", "value": "TGEV 3–4 周，PEDV 3–4 周，PDCoV 4–6 周，RotaV(A&C) 3 周", "citation": "P15"},
+    {"metric": "冠状病毒对比表死亡率区间（合并列）", "value": "TGEV/PEDV/PDCoV 合并标注 50%–100%；严重度 TGEV(+++++)、PEDV(+++)、PDCoV(+++)、RotaV(++)", "citation": "P15"},
+    {"metric": "部分 S 基因电泳片段长度标注", "value": "651 bp", "citation": "P8"},
+    {"metric": "消毒剂原文参数", "value": "氢氧化钠 2%、过硫酸钾 1:100、氧化钙粉", "citation": "P17"},
+    {"metric": "IPMA 检测稀释梯度", "value": "1:30、1:60、1:120、1:240、1:480、1:960", "citation": "P20"},
+    {"metric": "初乳喂服原文参考", "value": "出生第一天 10–15 cc/头仔猪，重复 2–3 次", "citation": "P24"},
+    {"metric": "产前疫苗加强次数", "value": "分娩前接种 2 次 PED 疫苗（如有）", "citation": "P27"}
+  ]
+}

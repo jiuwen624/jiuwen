@@ -1,0 +1,229 @@
+{
+  "source_file": "默沙东20231021 豬傳染性胸膜肺炎-從分子到臨床.pdf",
+  "title": "豬傳染性胸膜肺炎：從分子到臨床（猪传染性胸膜肺炎：从分子到临床）",
+  "author": "林昭男博士（国立屏东科技大学兽医学院兽医学系教授，NPUST；致谢默沙东动物保健品有限公司、ADDC NPUST Swine Team）",
+  "domain": "disease_clinical",
+  "card_template": "clinical_disease",
+  "priority": "P0",
+  "total_pdf_pages": 29,
+  "extracted_text_pages": 29,
+  "image_only_or_minimal_text_pages": [3, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 27],
+  "extraction_note": "pdftotext 仅提取到 P1、P2、P4(部分正文)、P5、P6、P13、P20、P26、P28、P29 的完整文字；其余 19 页（含文献截图、病例报告、表格、柱状/折线图及无注照片）以纯图或极少标题文本形式存在。P4 的 Apx/OMP 血清型分布图亦为图形叠加。本文件严格基于 pdftotext 文本及对渲染幻灯片图像的直接目视核读整理，未对无注释照片或无标签柱状图做臆造；P25 堆叠柱状图仅标注约数。",
+  "disease_names": [
+    "猪传染性胸膜肺炎（Porcine Pleuropneumonia, APP；繁：豬傳染性胸膜肺炎）",
+    "放线杆菌胸膜肺炎（Actinobacillus pleuropneumoniae infection；旧称 Haemophilus pleuropneumoniae）",
+    "猪呼吸道疾病综合征相关共感染病原：猪圆环病毒2型（PCV2）、猪多杀性巴氏杆菌（Pasteurella multocida）、猪鼻支原体（Mycoplasma hyorhinis, Mhr）"
+  ],
+  "pathogen": [
+    {
+      "item": "病原为胸膜肺炎放线杆菌（Actinobacillus pleuropneumoniae, APP），旧称 Haemophilus pleuropneumoniae，属急性且致死性病原菌，典型引起出血性、坏死性及纤维素性胸膜肺炎。",
+      "citation": "P2"
+    },
+    {
+      "item": "已知 19 种血清型（基于 19 种荚膜型）和 2 种生物型（Biovar 1 与 Biovar 2）；P3 参考株表列出 Biovar 2 包括血清型 13 与 14，其余所列血清型（1–12 含 5a/5b、15–19）为 Biovar 1（引用 Scherrer et al., 2022）。",
+      "citation": "P2, P3, P27"
+    },
+    {
+      "item": "基因组约 2.27 Mb 染色体；主要毒力与定植因子示意包括：黏附相关（T4P、TAA、FBP、LPS）、必需营养获取（Fe、Zn、支链氨基酸 BCAA、芳香族氨基酸 AAA）、免疫逃避（荚膜 Capsule、LPS）以及外毒素 Apx I–III（引用 Stringer et al., 2022）。",
+      "citation": "P27"
+    },
+    {
+      "item": "Apx 毒素功能分型：Apx I 强溶血性及强细胞毒性；Apx II 弱溶血性及中等细胞毒性；Apx III 无溶血性及强细胞毒性；Apx IV 仅体内感染后产生，为 APP 特异性抗原，可用于区分是否发生自然感染。",
+      "citation": "P4, P27"
+    },
+    {
+      "item": "P4 叠加图显示的血清型 1–18（含 5a/5b，未绘出血清型 19）毒力因子分布：Apx I 见于 1, 5a, 5b, 9, 10, 11, 14, 16；Apx II 见于 1–9（含 5a/5b）, 11–13, 15–18（缺 10、14）；Apx III 见于 2, 3, 4, 6, 8, 15；OMP 外膜蛋白见于图示全部 1–18 型。",
+      "citation": "P4"
+    },
+    {
+      "item": "致病级联：紧迫（密饲、运输、受寒）→ 附着于呼吸道上皮增殖并产生毒素 → ① 荚膜帮助逃避机体防卫体系（调理与吞噬作用）；② 内毒素（LPS）促使炎症性介质释放 → 内毒素性休克；③ Apx 毒素（Hemolysin, Cytotoxin）溶解吞噬细胞 → 组织伤害及坏死。",
+      "citation": "P5"
+    },
+    {
+      "item": "非典型天然变异：日本同一猪场自然死亡猪分离出 6 株非典型 APP 血清型 15 菌株，缺失 apxIICA 基因（保留 apxIBD、apxIIICA、apxIIIBD、apxIVA），仅表达 Apx III 不表达 Apx II，小鼠试验提示毒力似乎低于典型株（引用 Teshima et al., 2019）。",
+      "citation": "P8"
+    },
+    {
+      "item": "传染源与带菌排菌：恢复猪常成为带菌者，排菌污染环境。",
+      "citation": "P6"
+    },
+    {
+      "item": "与 PCV2 共感染机制：PCV2 通过抑制活性氧（ROS）产生促进 APP 在共感染猪肺泡巨噬细胞中的存活，并增强 APP 对细胞的附着与入侵（引自 Qi et al., Veterinary Microbiology, 2019）。",
+      "citation": "P15"
+    },
+    {
+      "item": "病原对外界环境抵抗力、具体消毒剂敏感谱：原文未提及。",
+      "citation": "未覆盖"
+    }
+  ],
+  "susceptible_groups": [
+    {
+      "item": "好发于肥育猪，亦可发生于保育猪，少见于产房内仔猪。",
+      "citation": "P6"
+    },
+    {
+      "item": "好发诱因：天气剧变或紧迫时（密饲、运输、受寒）。",
+      "citation": "P5, P6"
+    },
+    {
+      "item": "临床病例示例：台湾 800 头母猪一贯场于 16 周龄（70–80 kg）肥育猪爆发大量死亡（发病率约 7–8%，致死率约 12%，病程约 1 周）。",
+      "citation": "P11"
+    }
+  ],
+  "clinical_signs": [
+    {
+      "course": "急性 / 致死性",
+      "signs": "课件定义为急性且致死性病原菌；P9 临床照片（无文字注释）显示育肥栏多头猪倒卧死亡及耳颈部发绀/淤紫；P11 血清型 15 病例表现虚弱不愿站立、耳尖轻微发绀、16 周龄肥育猪大量死亡（发病率约 7–8%、致死率约 12%、病程约 1 周）。",
+      "citation": "P2, P9, P11"
+    },
+    {
+      "course": "慢性型",
+      "signs": "P26 明确指出菌苗无法有效遏止慢性型的发生；P6 指出恢复猪常成为带菌者并排菌污染环境。（原文未细述慢性型具体临床症状。）",
+      "citation": "P6, P26"
+    },
+    {
+      "course": "亚急性 / 最急性细节（体温数值、咳嗽/口鼻血色泡沫等）",
+      "signs": "原文未提供具体体温数值或分期细化症状。",
+      "citation": "未覆盖"
+    }
+  ],
+  "necropsy_lesions": [
+    {
+      "lesion": "出血性、坏死性及纤维素性胸膜肺炎（核心提示性病变，亦见于 P12 最终诊断表述）。",
+      "suggestive": true,
+      "citation": "P2, P12"
+    },
+    {
+      "lesion": "P10 肺脏剖检无注照片可见：肺叶局部暗红/黑红色出血实变区（蓝箭）、脏层胸膜表面灰白纤维素性附着或坏死斑块（绿箭）。",
+      "suggestive": true,
+      "citation": "P10"
+    },
+    {
+      "lesion": "P11 血清型 15 病例肉眼病变：双侧尖叶、心叶严重梅干色斑驳样；右侧膈叶脏层胸膜微有纤维素附着，伴局部广泛性暗红色出血病灶；左侧膈叶多发局部相同病灶；脾脏破裂并形成凝血块（P12 诊断怀疑死后外力撞击）；双侧肾脏表面及横切面多发局部至广泛性白色斑块。",
+      "suggestive": true,
+      "citation": "P11, P12"
+    },
+    {
+      "lesion": "P11 组织病理学病变：肺胸膜纤维素附着、小叶间隔严重水肿扩张、血管壁坏死出血、肺泡间质细胞增生及大量单核炎性细胞浸润后坏死并伴少量嗜中性球、支气管/细支气管/肺泡腔内大量嗜中性球与坏死细胞碎片蓄积；肝多发局灶坏死与微胆管增生；脾弥漫性严重出血；肾小管上皮脱落与间质弥漫性单核炎性细胞浸润。",
+      "suggestive": false,
+      "citation": "P11"
+    },
+    {
+      "lesion": "P14 病例（111-5262，APP 与多杀性巴氏杆菌共感染）剖检照片显示肺叶实变及出血性病变（无文字描述）；P16 屠宰场肺脏病变评估照片可见不同程度胸膜炎/局灶实变粘连（无文字评分标准）。",
+      "suggestive": true,
+      "citation": "P14, P16"
+    }
+  ],
+  "differential_points": [
+    {
+      "item": "原发性/共感染 PRDC 病原鉴别：课件重点指出需同步排查 PCV2（猪圆环病毒2型）、副猪嗜血杆菌（原文旧称 Haemophilus parasuis）、猪鼻支原体（Mhr）、猪肺炎支原体（Mhp）及多杀性巴氏杆菌（Pasteurella multocida）；P11–P12 病例中 PCV2 血清 qPCR 为 2.06×10⁴ copies/μL、Mhr 为 +，而 H. parasuis 与 Mhp 为 −；P14 病例同时分离出 APP 与多杀性巴氏杆菌。",
+      "citation": "P12, P14, P28"
+    },
+    {
+      "item": "原文未提供猪瘟、猪丹毒、非洲猪瘟、蓝耳病等独立疾病的鉴别诊断对照表。",
+      "citation": "未覆盖"
+    }
+  ],
+  "lab_diagnosis": [
+    {
+      "item": "分子分型（概述）：高分辨率熔解曲线（HRM）检测法可用于鉴定和区分全部已知 19 种 APP 血清型（引用 Scherrer et al., 2022；不含实验操作步骤或引物序列）。",
+      "citation": "P3"
+    },
+    {
+      "item": "PCR / qPCR 检测（病例报告示例）：肺脏膈叶 APP PCR 检出阳性；同时配合 PCV2（血清 qPCR，报告注：10³–10⁴ copies/μL 可能出现 PCVAD 症状，>10⁴ copies/μL 与 PCVAD 相关性高；注意 P14 提示血块等非血清样本定量数值不可直接套用血清病毒血症判读标准）、H. parasuis、Mhr、Mhp 等排查共感染。",
+      "citation": "P12, P14"
+    },
+    {
+      "item": "微生物分离与鉴定结果（概述）：病例 111-5262 经胸腔拭子与肺脏膈叶检出 APP 及 Pasteurella multocida（不含培养基配方或分菌操作步骤）。",
+      "citation": "P14"
+    },
+    {
+      "item": "Apx IV 血清学 ELISA 监测：Apx IV 为体内感染后产生的 APP 特异性抗体，可用于区分自然感染状态与监测母源抗体衰退/感染窗口期；P18 示例显示 6 周龄阳性率 100% → 10 周龄 37.5% → 13–25 周龄 0%（即使疫苗接种后仍保持阴性）；P19 多场 S/P% 曲线显示 3 周龄母源抗体高（约 180–210%），在 7–15 周龄回落，部分猪场于 11–23 周龄反弹至 120–170% 以上，至肥育（F）阶段均达约 125–200%。",
+      "citation": "P4, P18, P19, P27"
+    },
+    {
+      "item": "屠宰场肺脏病变评估：用于评估场内 APP 与胸膜炎状况及疫苗防控效果（P17 Farm C/D 不同 PCV2 疫苗组 APP 检出率差异极显著，P<0.01）。",
+      "citation": "P16, P17, P28"
+    },
+    {
+      "item": "药物敏感性试验（监测用途概述）：课件建议平时开展药敏试验筛选药物，并展示了历史及地区耐药监测结果（Vanni et al., 2012；Yang et al., 2011；ADDC NPUST 2022），不含实验 bench 操作规程。",
+      "citation": "P21, P22, P23, P24, P25, P26"
+    }
+  ],
+  "biosecurity_and_control": [
+    {
+      "item": "APP 三支柱综合防控框架（Stringer et al., 2022）：① 饲养管理（Husbandry，P13 特别强调）：避免密饲、生物安全、温度管理、通风、检测/监测；② 疫苗（Vaccines）：全菌苗、亚单位或类毒素苗（Apx I/II/III）、联合疫苗；③ 抗生素（Antibiotics，P20 特别强调）：针剂、饮水投药、饲料投药（仅途径原则，原文未提供临床药物剂量或停药期）。",
+      "citation": "P13, P20, P27"
+    },
+    {
+      "item": "疫苗要点与局限：菌苗可降低胸膜肺炎所致死亡，但无法有效遏止慢性型发生；因 APP 血清型众多（且台湾流行型已由血清型 1/2 转向 15/5/7），应慎选能保护多血清型之疫苗；爆发时可对较小年龄层猪只实施免疫。",
+      "citation": "P7, P26"
+    },
+    {
+      "item": "抗菌药物与耐药监测原则（不含剂量/停药期）：平时做药敏试验筛选敏感药物；紧迫前可按兽医方案评估预防；爆发时病猪可采用肌肉注射并用饮水或饲料加药（具体品种、剂量、疗程及停药期必须遵循执业兽医处方与最新官方规范，严禁编造）。",
+      "citation": "P26"
+    },
+    {
+      "item": "PRDC 原发性病原管控与定期监测：注重 PCV2 等原发性病原控制（P17 显示不同 PCV2 疫苗组屠宰场 APP 病变差异极显著），并定期开展 Apx IV 血清学监测及上市肉猪肺脏病变评分。",
+      "citation": "P17, P18, P19, P28"
+    },
+    {
+      "item": "具体消毒剂浓度、隔离天数、无害化处理细则、药物剂量与停药期：原文未提供。",
+      "citation": "未覆盖"
+    }
+  ],
+  "notifiable_disease": false,
+  "notifiable_disease_note": "猪传染性胸膜肺炎（APP）本身不属于非洲猪瘟、口蹄疫、猪瘟等法定重大动物疫病；但 P11 病例场免疫计划表顺带提及猪瘟（CSF，13 周龄）与伪狂犬病（PR，8、10 周龄）。一线遇到突然死亡、耳部发绀病例时，须警惕与重大动物疫病鉴别，并以最新官方规范与执业兽医意见为准。",
+  "key_data_points": [
+    {
+      "topic": "台湾 APP 血清型演变（2002–2007 vs 2015–2021）",
+      "value": "血清型 1：65.4%→15.4%；血清型 2：34.1%→6.0%；血清型 5：0.5%→24.8%；血清型 7：0%→14.8%；血清型 15：0%→38.9%（均 ***）。",
+      "citation": "P7 (引 Hsu et al., APVS2023; Yang et al., 2011)"
+    },
+    {
+      "topic": "台湾 2017 年 11 月血清型 15 临床爆发数据",
+      "value": "800 头母猪一贯场；16 周龄（70–80 kg）肥育猪；病程约 1 周；发生率约 7–8%，致死率约 12%；免疫记录表中 AP 为 9、12 周龄，病历叙述为该批曾于 7–10 周龄注射。",
+      "citation": "P11"
+    },
+    {
+      "topic": "P11–P12 病例 PCV2 qPCR 定量",
+      "value": "血清 PCV2 qPCR 2.06×10⁴ copies/μL（报告注 >10⁴ copies/μL 与 PCVAD 临床症状具相关性）；肺膈叶 APP PCR 阳性、Mhr qPCR 阳性、H. parasuis 与 Mhp 阴性。",
+      "citation": "P12"
+    },
+    {
+      "topic": "P14 病例（111-5258~5262）检出结果",
+      "value": "111-5262 胸腔拭子与肺膈叶均检出 APP 与 Pasteurella multocida；血块 PCV2 qPCR 2.5×10⁵ copies/μL（报告注非血清不可套用血清病毒血症判读标准）；111-5258~5260 粪便 PEDV RT-qPCR 为 1.2×10⁴、2.2×10⁵、7.2×10⁵ copies/μL，TGEV 阴性。",
+      "citation": "P14"
+    },
+    {
+      "topic": "屠宰场肺脏病变评估（不同 PCV2 疫苗组 1 vs 2）",
+      "value": "Farm B (n=30/30)：胸膜炎 3.3% vs 10.0%，APP 0% vs 0%；Farm C (n=26/65)：胸膜炎 34.6% vs 6.2%（**，P<0.01），APP 53.8% vs 0%（**，P<0.01）；Farm D (n=11/11)：胸膜炎 36.4% vs 0%，APP 81.8% vs 18.2%（**，P<0.01）。",
+      "citation": "P17"
+    },
+    {
+      "topic": "Apx IV 抗体阳性率纵向变化（含接种箭头）",
+      "value": "6 周龄 100% → 10 周龄 37.5% → 13/16/19/25 周龄均为 0%（第一、二针疫苗箭头位于 10 周龄及 13 周龄附近，未致 Apx IV 阳转）。",
+      "citation": "P18"
+    },
+    {
+      "topic": "Apx IV S/P% 纵贯曲线（6 个批次/场曲线）",
+      "value": "参考阈值虚线 50%、点线 40%；3 周龄约 180–210%，7–15 周龄母源抗体回落，部分曲线在 11–23 周龄反弹至 120–170% 以上，至肥育（F）期均约 125–200%。",
+      "citation": "P19"
+    },
+    {
+      "topic": "欧洲 992 株临床 APP 耐药率（1994–2009，中介归为耐药）",
+      "value": "显著上升趋势：Amoxicillin 11.1%→82.6% (P<0.0001)、Ampicillin 14.8%→69.2% (P<0.0001)、Penicillin G 18.5%→72.7% (P<0.0001)、Amoxicillin/clav. 0% (1998)→8.9% (P=0.027)、Cefquinome 16.4% (2002)→23.8% (P=0.007，2008 年 42.3%)、Tilmicosin 28.6% (1995)→51.3% (P=0.002，2002 年 91%)、Cotrimoxazole 11.5%→32.7% (P<0.0001)；低耐药：Florfenicol 0% (1996)→7.7% (2009)、Ceftiofur 5.9% (1999)→7.7% (2009)、Marbofloxacin 16.7% (2000)→2% (2009, P=0.03)；持续高耐药：Lincomycin 88.1–96.8%、Streptomycin 91.2–100%、Tetracycline 58.8% (2009)、Gentamycin 63.6% (2009)。",
+      "citation": "P21 (引 Vanni et al., 2012)"
+    },
+    {
+      "topic": "台湾屠宰场 211 株 APP 血清型与药敏（2002–2007，S+I 计为敏感率）",
+      "value": "血清型：I 型 138 株、II 型 72 株、V 型 1 株。敏感率：Ceftiofur 100%（体外 MIC50=2.2 μg/mL）、Cephalothin 95.7%（MIC50=2.7 μg/mL）、Chloramphenicol 93.4%（MIC50=7.9 μg/mL，注：食品动物禁用监管须注意）、Nitrofurantoin 89.6%、Amoxicillin 56.9%、Ampicillin 55.9%、Oxytetracycline 47.4%、Doxycycline 11.8%、Gentamicin 5.7%、Lincospectin 2.4%（MIC50=73.9 μg/mL, MIC90=114.5 μg/mL）。",
+      "citation": "P22, P23, P24 (引 Yang et al., 2011)"
+    },
+    {
+      "topic": "ADDC NPUST 2022 台湾药敏堆叠柱状图（无数字标签，视觉估算）",
+      "value": "高敏感：EFT30（Ceftiofur 约 100%）、CEQ30（Cefquinome 约 100%）、CL30（Cephalexin 约 94%）、CT10（Colistin Sulphate 约 91%，注：须遵最新禁限用规范）、KF30（Cephalothin 约 88%）；高耐药：OT30（Oxytetracycline 约 100%）、S10（Streptomycin 约 91%）、DO30（Doxycycline 约 85%）、APR15（Apramycin 约 76%）、K30（Kanamycin 约 64%）、AMP10（约 52%）、FFC30（Florfenicol 约 52%）、AML25（约 48%）。",
+      "citation": "P25"
+    }
+  ]
+}

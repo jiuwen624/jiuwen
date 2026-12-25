@@ -1,0 +1,366 @@
+{
+  "source_file": "会前会6_New and Emerging Diseases of Swine-朱稳森.pdf",
+  "title": "New and Emerging Diseases of Swine - 2023（猪新发与再发疫病）",
+  "author": "E. Wayne Johnson（文件名注“朱稳森”，Enable AgTech，Beijing / 恩睿康）",
+  "domain": "disease_clinical",
+  "card_template": "clinical_disease",
+  "priority": "P0",
+  "total_pdf_pages": 57,
+  "non_blank_text_pages": 31,
+  "text_rich_pages": 25,
+  "image_only_or_minimal_text_pages": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    18,
+    23,
+    24,
+    28,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36,
+    37,
+    38,
+    39,
+    42,
+    46,
+    47,
+    48,
+    49,
+    52,
+    53,
+    54,
+    55
+  ],
+  "image_only_or_minimal_text_notes": {
+    "P2": "极少文字过渡标题页（17字符）：仅提取到“Getahvirus (GETV)”",
+    "P4": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P5": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P6": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P7": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P9": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P10": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P11": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P12": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P13": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P18": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P23": "极少文字图注页（16字符）：仅提取到“Brucellosis”“JEV”，配图内容未提取",
+    "P24": "极少文字图注页（20字符）：仅提取到“Normal testicle”“JEV”，对比照片内容未提取",
+    "P28": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P30": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P31": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P32": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P33": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P34": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P36": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P37": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P38": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P39": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P42": "极少文字过渡标题页（3字符）：仅提取到“PCV”",
+    "P46": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P47": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P48": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P49": "极少文字过渡标题页（11字符）：仅提取到“Calicivirus”",
+    "P52": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P53": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P54": "纯图片/空白页（0字符），pdftotext 未提取到文字",
+    "P55": "极少文字过渡标题页（27字符）：仅提取到“Torque Teno Sus Virus TTSuV”"
+  },
+  "partial_visual_pages_note": [
+    {
+      "page": "P16",
+      "note": "含“4 Major Groups of GETV”与 3 个地区颜色图例（China–Red, Japan–Green, Korea–Blue）；系统发育树图形与第 4 组标签未在纯文本中提取，不作臆测"
+    },
+    {
+      "page": "P29",
+      "note": "含 PDNS 文字与“Note skin lesions”提示，皮肤病变照片未提取"
+    },
+    {
+      "page": "P35",
+      "note": "含“PCV2 lymphnode granuloma, intracytoplasmic inclusions”文字图注，组织学显微镜图像未提取"
+    },
+    {
+      "page": "P40",
+      "note": "含分布示意图文字标签“Variability? / Waiting time to Success / Freq / Average days to market / Tail-enders / Time”，曲线与数值未提取"
+    },
+    {
+      "page": "P41",
+      "note": "含体液免疫应答曲线标签“Initial Response / Anamnestic ‘Booster’ Response / Antibody Level [Ab] / 0 7 14 21 ... / Second Exposure”，纵轴刻度与曲线走势未提取"
+    }
+  ],
+  "source_text_notes": [
+    "P20 与 P21 中“s u m m e r”与“h u m a n h e a l t h”存在字符间距拉开现象，系原排版所致。",
+    "P27 原文将 PMWS 写作“Porcine Mortality and Wasting Syndrome (PMWS)”，且存在“andPorcine”粘连；本 JSON 忠实保留原文表述，不擅自篡改原文。",
+    "P50 提及“‘Mop-water’ Feedback to gilts”，P57 提及“Controlled Exposure”；均仅作原文概念记录，不收录任何操作配方或 DIY 暴露步骤，并须结合 ASF 生物安全红线与官方规范警示。",
+    "全篇未提供任何药物剂量、停药期、消毒剂浓度或疫苗具体免疫剂次/日龄表。"
+  ],
+  "disease_names": [
+    "盖塔病毒病（Getah Virus, GETV）",
+    "猪圆环病毒相关疾病（Porcine Circovirus / PCVAD，含 PCV1、PCV2、PCV3、PCV4；涉及 PMWS、PDNS）",
+    "猪杯状病毒/札如病毒感染（Porcine Calicivirus / Sapovirus；类比人诺如病毒/Norovirus）",
+    "非典型猪瘟病毒感染（Atypical Porcine Pestivirus, APPV / Pestivirus K）",
+    "猪细环病毒感染（Torque Teno Sus Virus, TTSuV；含 TTSuV1、TTSuVk2）",
+    "鉴别或引种筛查相关疫病：PRRS、伪狂犬病（PRV / Pseudorabies）、细小病毒（Parvovirus）、日本脑炎/乙脑病毒（JEV）、星状病毒及其他震颤仔猪病毒（Astrovirus and other shaker pig viruses）、链球菌病（Streptococcosis）、肠病毒（Enterovirus）、捷申/塔尔凡病（Teschen/Talfan disease）、脑心肌炎病毒（EMC virus）、猪瘟（CSF）、非洲猪瘟（ASF）、流感病毒（Influenza virus）、布鲁氏菌病（Brucellosis）、大肠杆菌（E. coli）、牛病毒性腹泻病毒（BVD virus，对比提及）"
+  ],
+  "pathogen": [
+    {
+      "item": "GETV 分类与基因组：甲病毒属（Alphavirus），RNA 病毒，基因组约 10–11 kb；与日本脑炎病毒 JEV（黄病毒属 flavivirus）无亲缘关系。",
+      "citation": "P3"
+    },
+    {
+      "item": "GETV 传播途径与媒介：蚊虫及吸血蝇/库蠓（biting fly / culicoides、midges）传播；原文指出似乎仅蚊虫和蠓类具有重要传播意义，实验条件下可经口鼻途径（oronasal route）传播；暴发特点显示似乎不发生水平扩散（Does not seem to spread）。",
+      "citation": "P3, P17, P25"
+    },
+    {
+      "item": "GETV 系统发育分组：原文标注存在 4 个主要群（4 Major Groups of GETV），纯文本仅提取到 3 项地区颜色标注：China – Red、Japan – Green、Korea – Blue（第 4 群图内未提取）。",
+      "citation": "P16"
+    },
+    {
+      "item": "GETV 宿主、带毒率与季节流行：广泛分布于亚洲和中国；调查显示高达 3% 的蚊虫携带该病毒；猪和马是扩增宿主（amplifying hosts），约 1% 的马和猪检出带毒；2022 年与 2023 年夏末发病率上升。",
+      "citation": "P20"
+    },
+    {
+      "item": "GETV 跨物种致病性与公共卫生：马表现为发热、皮疹和腿部水肿，1–2 周恢复；牛表现为发热；狐狸表现为高死亡率；人可能出现一过性发热？（原文带问号），并注明对人类健康无明显危害（No apparent danger to human health）。",
+      "citation": "P19, P21"
+    },
+    {
+      "item": "PCV 分型与协同感染：至少存在 4 种型别（PCV1、PCV2、PCV3、PCV4）；PCV2 在全球养猪业几乎普遍存在（nearly ubiquitous）；PCV3 为新兴问题，可引起类似 PCV2 的疾病及母猪病毒性繁殖障碍；与 PRRS 并发时圆环病毒病更严重。",
+      "citation": "P27, P43"
+    },
+    {
+      "item": "猪杯状病毒（Sapovirus）背景：与人类诺瓦克病毒（Norwalk virus，“冬季呕吐病”）相关；原文注明诺如病毒（Norovirus）约占人类腹泻病例的 20%，札如病毒（Sapovirus）得名于日本札幌（Sapporo, Japan）。",
+      "citation": "P45"
+    },
+    {
+      "item": "APPV 分类：非典型猪瘟病毒（Pestivirus K），与猪瘟病毒（CSF virus）及牛病毒性腹泻病毒（BVD virus）亲缘关系不近。",
+      "citation": "P51"
+    },
+    {
+      "item": "TTSuV 分类与免疫互作：单链 DNA 病毒，基因组约 ~3000 bp，原文列举 TTSuV1 与 TTSuVk2；可致免疫缺陷并与 PCV2/PCV3 发生相互作用（Interaction with PCV2/PCV3）。",
+      "citation": "P56"
+    }
+  ],
+  "susceptible_groups": [
+    {
+      "group": "妊娠母猪与围产期/新生仔猪（GETV）",
+      "details": "母猪发生流产、早产、木乃伊胎；围产期仔猪出现肺炎与神经系统症状；暴发时可波及高达 50% 的猪并伴高病死率（high case fatality），同一窝中可同时出现正常仔猪和发病仔猪。",
+      "citation": "P3, P25"
+    },
+    {
+      "group": "马、牛、狐狸（GETV 猪外宿主）",
+      "details": "猪和马为扩增宿主（约 1% 带毒）；马见发热、皮疹与腿部水肿，牛见发热，狐狸见高死亡率；人见“一过性发热？”且总体认为无明显健康危害。",
+      "citation": "P19, P20, P21"
+    },
+    {
+      "group": "仔猪、生长猪及母猪（PCV1/2/3）",
+      "details": "PCV1 与震颤仔猪病相关；PCV2 与 PMWS、PDNS 相关；PCV3 越来越与 PCV2 样疾病及母猪病毒性繁殖综合征相关；PCV 总结提及对母猪和仔猪实施免疫。",
+      "citation": "P27, P43, P44"
+    },
+    {
+      "group": "后备母猪与哺乳/断奶仔猪（猪杯状病毒/Sapovirus）",
+      "details": "原文控制策略提及后备母猪（gilts）及控制泌乳问题（lactation problems）与并发大肠杆菌（E. coli）等，未给出具体发病日龄与死亡率数值。",
+      "citation": "P50"
+    },
+    {
+      "group": "新生/哺乳仔猪（APPV）",
+      "details": "震颤仔猪综合征（Shaker pig syndrome）、腹泻、断奶重偏低（poor weaning weights）、发热 >40℃。",
+      "citation": "P51"
+    },
+    {
+      "group": "未细分具体日龄（TTSuV）",
+      "details": "原文列出间质性肺炎、淋巴组织耗竭、免疫缺陷（与 PCV2/PCV3 互作）及流产，提示涉及育肥/保育及繁殖猪群但未标注具体日龄。",
+      "citation": "P56"
+    },
+    {
+      "group": "后备/引入种猪（Replacement animals）",
+      "details": "需在引入与合群前针对 PRRS、PRV、CSF 进行筛查与至少 60 天隔离。",
+      "citation": "P57"
+    }
+  ],
+  "clinical_signs": [
+    {
+      "stage": "GETV 临床与暴发特征（未按最急性/慢性分级）",
+      "details": "流产风暴（abortion storms）、PRRS 样流产综合征、早产（early farrowing）、木乃伊胎（mummification）；围产期仔猪出现肺炎、腹泻及中枢神经系统（CNS）症状（颤抖 trembling、震颤 shaking、共济失调 incoordination）；可高达 50% 猪只受累、高病死率；同窝可见正常与发病仔猪并存，且似乎不呈接触扩散。",
+      "citation": "P3, P25"
+    },
+    {
+      "stage": "GETV 其他动物症状",
+      "details": "马：发热、皮疹、腿部水肿，1–2 周恢复；牛：发热；狐狸：高死亡率；人：一过性发热？（原文带问号）。",
+      "citation": "P19"
+    },
+    {
+      "stage": "PCV 相关综合征",
+      "details": "PCV1 关联震颤仔猪病（shaker pig disease）；PCV2 关联 PMWS（原文印作“Porcine Mortality and Wasting Syndrome”）及 PDNS（伴皮肤病变，见 P29 图注提示）；PCV3 关联 PCV2 样疾病与母猪病毒性繁殖综合征（reproductive sequelae）；并发 PRRS 时病情更严重。P40 标签提示生产端存在出栏日龄变异与僵猪/尾猪（Tail-enders）。",
+      "citation": "P27, P29, P40, P43"
+    },
+    {
+      "stage": "猪杯状病毒 / Sapovirus",
+      "details": "原文未详述猪的具体腹泻病程或体温数值，仅类比人类诺瓦克病毒“冬季呕吐病”与诺如病毒相关腹泻（占人腹泻约 20%）。",
+      "citation": "P45"
+    },
+    {
+      "stage": "APPV（非典型猪瘟病毒）",
+      "details": "震颤仔猪综合征（shaker pig syndrome）、腹泻、断奶体重差（poor weaning weights）、发热 >40℃；临床表现可类似低毒力猪瘟（low virulence CSF）。",
+      "citation": "P51"
+    },
+    {
+      "stage": "TTSuV（猪细环病毒）",
+      "details": "免疫缺陷（与 PCV2/PCV3 相互作用）、流产；其余临床表现未展开。",
+      "citation": "P56"
+    }
+  ],
+  "necropsy_lesions": [
+    {
+      "item": "GETV（肉眼/组织病理提示性病变）：严重急性病毒性间质性肺炎（Severe acute interstitial pneumonia, viral）；出血性脑膜脑炎（Hemorrhagic meningoencephalitis）。（P4–P7、P9–P13 纯图片页无文字，未臆测。）",
+      "citation": "P8"
+    },
+    {
+      "item": "GETV 伴发繁殖病变提示：木乃伊胎（mummification）；另 P23/P24 图注出现“Brucellosis / JEV”与“Normal testicle / JEV”，图像细节未提取，未臆测具体睾丸病变描述。",
+      "citation": "P3, P22, P23, P24"
+    },
+    {
+      "item": "PCV2 / PDNS 病变提示：PDNS 皮肤病变（原文仅文字提示“Note skin lesions”，P29 照片未提取）；PCV2 淋巴结肉芽肿及胞质内包涵体（lymphnode granuloma, intracytoplasmic inclusions，提示性组织病理特征，P35 图像未提取）。",
+      "citation": "P29, P35"
+    },
+    {
+      "item": "TTSuV 病理提示：间质性肺炎（Interstitial Pneumonia）、淋巴组织耗竭（Lymphoid depletion）。",
+      "citation": "P56"
+    }
+  ],
+  "differential_points": [
+    {
+      "item": "GETV 鉴别清单：PRRS（原文 P25 亦称 GETV 呈现 PRRS 样流产综合征）、伪狂犬病（PRV / Pseudorabies）、PCV2/3、细小病毒（Parvovirus）与 JEV（注意 GETV 与 JEV 可共感染且分属甲病毒属与黄病毒属，P3/P15）、星状病毒及其他震颤仔猪病毒（原文注：Shaker pigs can live，震颤仔猪可以存活）、链球菌病（Streptococcosis）、肠病毒（Enterovirus）、捷申/塔尔凡病（Teschen/Talfan disease）、脑心肌炎病毒（EMC virus）、猪瘟/非洲猪瘟（CSF/ASF）。",
+      "citation": "P3, P14, P15, P25"
+    },
+    {
+      "item": "木乃伊胎鉴别清单：细小病毒（Parvovirus）、肠病毒（Enterovirus）、猪瘟（CSF）、乙脑（JEV）、伪狂犬病（Pseudorabies）、PRRS、脑心肌炎病毒（Encephalomyocarditis virus）、流感病毒（Influenza virus）均可导致木乃伊胎；P23 图注另并列 Brucellosis 与 JEV。",
+      "citation": "P22, P23"
+    },
+    {
+      "item": "APPV 鉴别要点：虽属 Pestivirus K，但与 CSF 病毒及 BVD 病毒亲缘关系不近；然而临床上可类似低毒力猪瘟（low virulence CSF），须警惕误判或漏排 CSF。",
+      "citation": "P51"
+    },
+    {
+      "item": "PCV3 与 PCV2 鉴别：PCV3 可表现类似 PCV2 的疾病及母猪病毒性繁殖障碍，且血清学对 PCV 诊断价值有限，强调病原确诊不可或缺。",
+      "citation": "P27, P43"
+    }
+  ],
+  "lab_diagnosis": [
+    {
+      "item": "GETV 确诊依据：PCR / qPCR / LAMP 检测；组织病理学（Histopathology）；结合临床症状与流行病学情境并排除其他诊断；注意 GETV 可能与 JEV 共感染（co-existent with JEV）。（原文不含引物序列或实验操作步骤。）",
+      "citation": "P15"
+    },
+    {
+      "item": "PCV 诊断原则：血清学对 PCV 价值很小（Serology is of little value for PCV），明确诊断至关重要（Diagnosis essential）。",
+      "citation": "P43"
+    },
+    {
+      "item": "猪杯状病毒 / Sapovirus：原文 P50 仅列出“Diagnosis”条目，具体检测方法名称在纯文本中未展开（可能嵌于未提取页或现场口头讲解）。",
+      "citation": "P50"
+    },
+    {
+      "item": "引入后备种猪（Replacement animals）筛查标准：PRRS 阴性（血清学或 PCR）；伪狂犬病（PRV）阴性（血清学）；无猪瘟（CSF）持续感染（PCR 或荧光抗体抗原检测 FA Antigen Test）。",
+      "citation": "P57"
+    }
+  ],
+  "biosecurity_and_control": [
+    {
+      "item": "GETV 防控：防蚊灭蠓（Mosquito and biting fly control）；疫苗免疫——联苗方向包括细小病毒（Parvovirus）、多株 JEV（multistrain）、GETV 灭活疫苗（KV）或亚单位平台疫苗（subunit platform vaccine）。（原文未给出具体免疫日龄、剂量或接种程序。）",
+      "citation": "P26"
+    },
+    {
+      "item": "PCV 防控：疫苗免疫可以有效，且毒株特异性（strain specific）疫苗效果更佳；灭活疫苗和亚单位疫苗需要加强免疫（booster immunization，呼应 P41 再次暴露引发回忆/加强应答曲线概念）；对母猪和仔猪进行免疫。（原文未列具体剂量与时间表。）",
+      "citation": "P41, P44"
+    },
+    {
+      "item": "猪杯状病毒 / Sapovirus 控制方向：明确诊断；控制并发疾病如大肠杆菌（E. coli）；控制泌乳期问题（lactation problems）；原文还提及 RNA 及蛋白亚单位疫苗方向，以及概念性提及“‘Mop-water’ Feedback to gilts”（安全警示：严禁在未排除 ASF/重大疫病及无执业兽医与官方批准条件下开展任何返饲或活毒暴露操作）。",
+      "citation": "P50"
+    },
+    {
+      "item": "后备种猪引入与隔离生物安全：确认 PRRS 阴性、PRV 阴性及无 CSF 持续感染；至少隔离 60 天（Isolation at least 60 days）；原文箭头强调“Controlled Exposure（可控驯化/暴露）”（仅作生物安全驯化概念提及，须在执业兽医评估与官方规范下合规执行，严禁自行实施活病毒扩散操作）。",
+      "citation": "P57"
+    },
+    {
+      "item": "用药与法定疫病红线：原文未提及任何处方药剂量或停药期；涉及 CSF、ASF、Brucellosis 等法定重大动物疫病及疫苗免疫方案，必须以最新官方规范与执业兽医意见为准。",
+      "citation": "P14, P22, P23, P51, P57"
+    }
+  ],
+  "notifiable_disease": true,
+  "key_data_points": [
+    {
+      "metric": "报告年份与总页数",
+      "value": "2023 年报告；共 57 页（含 26 页 0 字符纯图/空白页与 6 页 1–27 字符极少文字页）",
+      "citation": "P1"
+    },
+    {
+      "metric": "GETV 基因组大小",
+      "value": "RNA 病毒（甲病毒属），约 10–11 kb",
+      "citation": "P3"
+    },
+    {
+      "metric": "GETV 系统发育群数",
+      "value": "4 个主要群（纯文本提取到 3 个色标：China–Red, Japan–Green, Korea–Blue）",
+      "citation": "P16"
+    },
+    {
+      "metric": "GETV 在马中的恢复周期",
+      "value": "1–2 周",
+      "citation": "P19"
+    },
+    {
+      "metric": "GETV 蚊虫带毒率调查",
+      "value": "高达 3%（up to 3%）",
+      "citation": "P20"
+    },
+    {
+      "metric": "GETV 猪与马带毒率",
+      "value": "约 1%（about 1%）；猪和马为扩增宿主",
+      "citation": "P20"
+    },
+    {
+      "metric": "GETV 发病升高时间",
+      "value": "2022 年和 2023 年夏末（end of summer 2022; 2023）",
+      "citation": "P20"
+    },
+    {
+      "metric": "GETV 暴发波及比例",
+      "value": "高达 50% 的猪受累，伴高病死率（high case fatality）",
+      "citation": "P25"
+    },
+    {
+      "metric": "PCV 已知型别数量",
+      "value": "至少 4 种（PCV1、PCV2、PCV3、PCV4）",
+      "citation": "P27"
+    },
+    {
+      "metric": "诺如病毒在人腹泻中占比（类比背景）",
+      "value": "约 20%",
+      "citation": "P45"
+    },
+    {
+      "metric": "APPV 感染发热阈值",
+      "value": ">40℃",
+      "citation": "P51"
+    },
+    {
+      "metric": "TTSuV 基因组大小",
+      "value": "单链 DNA 病毒，约 ~3000 bp",
+      "citation": "P56"
+    },
+    {
+      "metric": "后备种猪隔离时长",
+      "value": "至少 60 天（at least 60 days）",
+      "citation": "P57"
+    }
+  ]
+}

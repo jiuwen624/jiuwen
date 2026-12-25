@@ -1,14 +1,14 @@
 {
   "model": "gemini-decision-1",
   "policy": "full_inclusion_dedup_only",
-  "total_files": 278,
+  "total_files": 268,
   "counts": {
-    "INCLUDE": 278
+    "INCLUDE": 268
   },
   "by_domain": {
     "biosecurity_air_filtration": 36,
     "diagnostics_surveillance": 20,
-    "disease_clinical": 86,
+    "disease_clinical": 76,
     "economics_industry_ai": 34,
     "nutrition_metabolism": 40,
     "production_environment": 13,
@@ -18,18 +18,18 @@
   "by_template": {
     "field_sop_case": 196,
     "mechanism_science": 54,
-    "clinical_disease": 28
+    "clinical_disease": 18
   },
   "by_priority": {
-    "P0": 100,
+    "P0": 90,
     "P1": 20,
     "P2": 158
   },
   "by_input_mode": {
-    "text": 257,
+    "text": 247,
     "pdf_5page": 21
   },
-  "total_input_tokens": 769185,
+  "total_input_tokens": 741901,
   "total_output_tokens": 0,
   "items": [
     {
@@ -945,38 +945,6 @@
       "output_tokens": 0
     },
     {
-      "file": "inbox/13届10.26-分会3 – 生猪产业不可忽视的腹泻病原-轮状病毒的现在与未来， 冯力， 哈尔滨兽医研究所.pdf",
-      "size_mb": 4.92,
-      "pages": 70,
-      "raw_text_chars": 26989,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.9813,
-      "card_template": "clinical_disease",
-      "template_confidence": 0.7273,
-      "is_core_swine_disease": 0.9883,
-      "priority": "P0",
-      "input_tokens": 2582,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/猪伪狂犬病的综合防治与净化， 吴斌，华中农业大学.pdf",
-      "size_mb": 11.92,
-      "pages": 49,
-      "raw_text_chars": 6682,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.974,
-      "card_template": "clinical_disease",
-      "template_confidence": 0.6532,
-      "is_core_swine_disease": 0.9882,
-      "priority": "P0",
-      "input_tokens": 3814,
-      "output_tokens": 0
-    },
-    {
       "file": "inbox/会前会2_新建场猪繁殖与呼吸综合征病毒净化案例分享-李超斯.pdf",
       "size_mb": 6.24,
       "pages": 78,
@@ -990,22 +958,6 @@
       "is_core_swine_disease": 0.986,
       "priority": "P0",
       "input_tokens": 2131,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/默沙东20231021 豬傳染性胸膜肺炎-從分子到臨床.pdf",
-      "size_mb": 5.68,
-      "pages": 29,
-      "raw_text_chars": 1532,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.9809,
-      "card_template": "clinical_disease",
-      "template_confidence": 0.8217,
-      "is_core_swine_disease": 0.986,
-      "priority": "P0",
-      "input_tokens": 1780,
       "output_tokens": 0
     },
     {
@@ -1057,38 +1009,6 @@
       "output_tokens": 0
     },
     {
-      "file": "inbox/13届10.26-分会3 - 非洲猪瘟时代如何控制PED，苏普特·瓦塔纳潘萨克，朱拉隆功大学.pdf",
-      "size_mb": 3.33,
-      "pages": 29,
-      "raw_text_chars": 3719,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.9741,
-      "card_template": "clinical_disease",
-      "template_confidence": 0.6072,
-      "is_core_swine_disease": 0.9779,
-      "priority": "P0",
-      "input_tokens": 3210,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/13届会前会1-中国主要养猪地区回肠炎感染情况调查，梅小伟，礼蓝（上海）动物保健有限公司.pdf",
-      "size_mb": 1.3,
-      "pages": 21,
-      "raw_text_chars": 9343,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.7337,
-      "card_template": "clinical_disease",
-      "template_confidence": 0.8288,
-      "is_core_swine_disease": 0.9776,
-      "priority": "P0",
-      "input_tokens": 2717,
-      "output_tokens": 0
-    },
-    {
       "file": "inbox/非洲猪瘟疫苗的研制;现状和未来反方向，道格拉斯·格莱德, 美国农业部.pdf",
       "size_mb": 2.58,
       "pages": 35,
@@ -1102,38 +1022,6 @@
       "is_core_swine_disease": 0.9769,
       "priority": "P0",
       "input_tokens": 3841,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/会前会6_New and Emerging Diseases of Swine-朱稳森.pdf",
-      "size_mb": 3.91,
-      "pages": 57,
-      "raw_text_chars": 4438,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.9897,
-      "card_template": "clinical_disease",
-      "template_confidence": 0.8605,
-      "is_core_swine_disease": 0.9768,
-      "priority": "P0",
-      "input_tokens": 1986,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/伪狂犬案例分析及检测评估， 耿健， 东北农业大学.pdf",
-      "size_mb": 2.43,
-      "pages": 29,
-      "raw_text_chars": 9957,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.8545,
-      "card_template": "clinical_disease",
-      "template_confidence": 0.5154,
-      "is_core_swine_disease": 0.9758,
-      "priority": "P0",
-      "input_tokens": 2622,
       "output_tokens": 0
     },
     {
@@ -1182,22 +1070,6 @@
       "is_core_swine_disease": 0.9749,
       "priority": "P0",
       "input_tokens": 3401,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/14届10.19-分会3-非洲猪瘟弱毒株的防控挑战-识别、检测、清除,张伟超，扬翔集团.pdf",
-      "size_mb": 9.0,
-      "pages": 39,
-      "raw_text_chars": 19792,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.7749,
-      "card_template": "clinical_disease",
-      "template_confidence": 0.7012,
-      "is_core_swine_disease": 0.9738,
-      "priority": "P0",
-      "input_tokens": 2412,
       "output_tokens": 0
     },
     {
@@ -1294,22 +1166,6 @@
       "is_core_swine_disease": 0.9725,
       "priority": "P0",
       "input_tokens": 2320,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/分会6_Overview of ASF Vaccine Development in Vietnam.pdf",
-      "size_mb": 8.78,
-      "pages": 56,
-      "raw_text_chars": 15280,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.9024,
-      "card_template": "clinical_disease",
-      "template_confidence": 0.6019,
-      "is_core_swine_disease": 0.9719,
-      "priority": "P0",
-      "input_tokens": 2165,
       "output_tokens": 0
     },
     {
@@ -1454,22 +1310,6 @@
       "is_core_swine_disease": 0.9691,
       "priority": "P0",
       "input_tokens": 2066,
-      "output_tokens": 0
-    },
-    {
-      "file": "inbox/猪传染性胸膜肺炎的防控， 李玉峰，南京农业大学.pdf",
-      "size_mb": 3.59,
-      "pages": 27,
-      "raw_text_chars": 4270,
-      "input_mode": "text",
-      "verdict": "INCLUDE",
-      "domain": "disease_clinical",
-      "domain_confidence": 0.9687,
-      "card_template": "clinical_disease",
-      "template_confidence": 0.6276,
-      "is_core_swine_disease": 0.9686,
-      "priority": "P0",
-      "input_tokens": 3996,
       "output_tokens": 0
     },
     {

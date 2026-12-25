@@ -1,0 +1,267 @@
+{
+  "source_file": "分会6_Overview of ASF Vaccine Development in Vietnam.pdf",
+  "title": "Overview of ASF Vaccine Development in Vietnam（越南非洲猪瘟疫情概况与疫苗研发进展）",
+  "author_affiliation": null,
+  "report_date": null,
+  "pdf_metadata_note": "PDF 元数据 Creator 为 WPS 演示，CreationDate 为 2023-12-12 UTC；首页 P1 为纯图片封面，无文本作者与报告日期信息。P29–P52 幻灯片标注来源 'Source: Avac company'。",
+  "domain": "disease_clinical",
+  "card_template": "clinical_disease",
+  "priority": "P0",
+  "total_pdf_pages": 56,
+  "image_only_or_minimal_text_pages": [
+    "P1",
+    "P4",
+    "P6",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P16",
+    "P17",
+    "P18",
+    "P19",
+    "P20",
+    "P22",
+    "P24",
+    "P29",
+    "P30",
+    "P32",
+    "P33",
+    "P34",
+    "P36",
+    "P38",
+    "P39",
+    "P41",
+    "P42",
+    "P43",
+    "P44",
+    "P45",
+    "P46",
+    "P49",
+    "P50",
+    "P51",
+    "P52",
+    "P54",
+    "P55",
+    "P56"
+  ],
+  "extraction_notes": "基于 pdftotext 按分页符（\\f）提取 56 页纯文本（辅以 -layout 校验 P7/P8/P23/P31/P35/P37/P40/P47/P48 表格列对齐）。P1 与 P56 为纯图片零文本页；其余所列页面为标题页、流程图/地图/系统进化树/病理照片/临床评分与体温/存活率/病毒血症曲线等嵌入式图片页（如 P32/P39/P49 仅含评分图例文本，P42 仅含 4 张剖检图标题，P41/P52 存活率曲线及 P33/P38/P50 体温曲线均为图片）。P28 亦含嵌入图片且无图像文本提取。未对任何纯图片或图表曲线做数值猜测。P7 原文文本提取显示 'Blood stored at 40C'（疑为 4°C 上标识别偏差，引用须核实原 FAO 文件）；P21 原文基因名写作 'full-length p54 (E1803L)'（疑为 E183L 笔误）。按范围与生物安全原则，仅记录高层次流行病学、环境稳定性认知、监管里程碑与疫苗评价框架，省略生产细胞系名称、基因工程缺失/传代构建细节、攻毒/疫苗滴度（HAD50）与湿实验接种体积参数。",
+  "disease_names": [
+    {
+      "zh": "非洲猪瘟",
+      "en": "African Swine Fever (ASF)",
+      "pathogen_abbr": "ASFV",
+      "citation": "P2, P5, P7, P8"
+    }
+  ],
+  "pathogen": [
+    {
+      "item": "病原分类与形态：非洲猪瘟病毒（ASFV）属非洲猪瘟病毒科（Asfarviridae）、非洲猪瘟病毒属（Asfivirus），为大型有囊膜 DNA 病毒（Large, enveloped DNA virus）。",
+      "citation": "P5"
+    },
+    {
+      "item": "靶细胞：感染单核细胞和巨噬细胞（monocytes and macrophages）。",
+      "citation": "P5"
+    },
+    {
+      "item": "基因型与毒力差异：共 24 个基因型，毒力差异显著——高毒力株在家猪中致死率可达 100%，低毒力株可引起血清学阳转（seroconversion）。",
+      "citation": "P5"
+    },
+    {
+      "item": "越南流行毒株特征：2019–2022 年越南流行毒株属基因 II 型，且存在多种变异株，包括基因缺失变异株（gene-deleting strains）。",
+      "citation": "P21, P23, P53"
+    },
+    {
+      "item": "环境稳定性（FAO 参考，用于消毒与生物安全认知）：冷冻肉 1000 天、干肉 300 天、皮肤/脂肪（即使干燥）300 天、腌肉 182 天、冷藏肉 110 天、内脏 105 天、烟熏去骨肉 30 天、腐败血液 15 周、受污染猪舍 1 个月、室温粪便 11 天；另原文文本显示 'Blood stored at 40C' 为 18 个月（疑为 4°C 上标抽取偏差，引用原 FAO 文档 https://www.fao.org/3/i7228e/i7228e.pdf 时应核实）。",
+      "citation": "P7"
+    },
+    {
+      "item": "理化抵抗力（OIE 2009 技术疾病卡参考，供历史认知）：极耐低温；热灭活参考为 56°C/70 min、60°C/20 min。无血清培养基中 pH < 3.9 或 > 11.5 可灭活，但血清可增强其耐受性（如 pH 13.4 下无血清可存活至 21 h，含血清可达 7 天）。在血液、粪便和组织中（尤其感染的未煮熟或未熟透猪肉制品）可长期存活。",
+      "citation": "P8"
+    },
+    {
+      "item": "传播途径提及：原文 P9 提及直接接触传播（direct contact）与软蜱叮咬传播（tick bite）；P11–P12（越南 ASF 传播专题页）与 P14（母猪场与育肥场 R0）主体为图片，无具体文本数据可摘录。",
+      "citation": "P9, P11, P12, P14"
+    }
+  ],
+  "susceptible_groups": [
+    {
+      "item": "所有猪种均可发病（all pig species），家猪致死率最高可达 100%。",
+      "citation": "P5"
+    },
+    {
+      "item": "日龄敏感性现场观察（Age sensitive）：暴发时临床症状往往先见于母猪，随后出现在育肥猪和仔猪。",
+      "citation": "P53"
+    },
+    {
+      "item": "Avac 评价试验涉及日龄/体重群：安全性与攻毒效力试验采用 4 周龄猪（P31, P35, P47），ELISA 剂量梯度表标注约为 15 kg 猪（P48）；总结页指出候选疫苗在免疫后对育肥猪具有保护作用（fattening pigs）。",
+      "citation": "P31, P35, P47, P48, P53"
+    }
+  ],
+  "clinical_signs": [
+    {
+      "course": "潜伏期",
+      "signs": "直接接触后 5–21 天；蜱叮咬后 < 5 天。",
+      "citation": "P9"
+    },
+    {
+      "course": "疾病临床分型",
+      "signs": "分为最急性型（Peracute，猝死）、急性型（Acute）、亚急性型（Subacute）、慢性型（Chronic）。",
+      "citation": "P9"
+    },
+    {
+      "course": "总体临床多样性与病毒血症关联",
+      "signs": "临床症状高度多样化，取决于致病毒株，故仅凭临床症状难以确诊；现场规律总结为“出现临床发病（发热）= 存在病毒血症；无临床发病（无发热）= 无病毒血症”。",
+      "citation": "P15, P53"
+    },
+    {
+      "course": "疫苗评价试验临床评分指标（仅图例，具体评分曲线为图片未提取）",
+      "signs": "评分定义：0 正常、1 食欲减退、2 发热（P39 注明 >40°C）、3 关节肿胀（P32/P49）或倦怠（P39 写 Tired）、4 咳嗽、5 皮肤出血、6 腹泻、7 活动减少、8 死亡。（P13 临床症状调查与 P18–P19 病理调查页主体为图片，无文本症状细节。）",
+      "citation": "P13, P18, P19, P32, P39, P49"
+    }
+  ],
+  "necropsy_lesions": [
+    {
+      "lesion": "脾脏充血肿大（Congested and enlarged spleen）",
+      "suggestive": true,
+      "context": "Avac 试验猪剖检照片图注（原图未读取文本外图像特征），不能替代实验室确诊",
+      "citation": "P42"
+    },
+    {
+      "lesion": "扁桃体出血（Hemorrhagic tonsils）",
+      "suggestive": true,
+      "context": "Avac 试验猪剖检照片图注",
+      "citation": "P42"
+    },
+    {
+      "lesion": "肠系膜淋巴结出血（Hemorrhagic mesenteric lymph nodes）",
+      "suggestive": true,
+      "context": "Avac 试验猪剖检照片图注",
+      "citation": "P42"
+    },
+    {
+      "lesion": "脑膜出血（Hemorrhagic meninges）",
+      "suggestive": true,
+      "context": "Avac 试验猪剖检照片图注（另 P20 为纯图片病变页，无病变文字说明）",
+      "citation": "P20, P42"
+    }
+  ],
+  "differential_points": [],
+  "lab_diagnosis": [
+    {
+      "method": "临床诊断局限性",
+      "detail": "因毒株差异导致症状高度多样，原文以 'Clinical diagnosis ???' 提示仅靠临床表现无法可靠诊断。",
+      "citation": "P15, P53"
+    },
+    {
+      "method": "实时荧光定量 PCR（Real-time PCR）",
+      "detail": "常见样本类型包括全血或血清、淋巴结、脾脏等（P16 各脏器 Ct 分布与 P17 采样建议均为图片未提取）。强致病力毒株 Ct = 16–25，低致病力毒株 Ct = 29–35；感染猪所有血清与组织样本在实时荧光 PCR 检测中呈强阳性。",
+      "citation": "P15, P16, P17, P53"
+    },
+    {
+      "method": "血清学 ELISA 检测",
+      "detail": "用于抗体检测以辅助疾病监测（disease detection / antibody detection）；在梯度效力评价表格中记录使用 'Median ver.2.0'（0/7/14 dpv）与 'Median ver.2.1'（21/28 dpv）试剂盒检测 S/P 值及阴阳结果。",
+      "citation": "P15, P36, P48"
+    },
+    {
+      "method": "基因分型与分子特征标记（仅列分析靶标名称）",
+      "detail": "2019–2022 年 319 份阳性样本分子特征分析采用 p72（B646L）、全长 p54（原文写作 E1803L，疑为 E183L 笔误）、CD2v（EP402R）、pB602L 中央可变区（CVR）以及 I73R 与 I329L 之间的基因间隔区（IGR）。",
+      "citation": "P21, P23"
+    },
+    {
+      "method": "病毒中和抗体检测（Avac 评价报告）",
+      "detail": "15 份血清样本于免疫后 D0、D7、D14、D21、D28 均未检出中和抗体（结果全部为 '-'）。",
+      "citation": "P37"
+    }
+  ],
+  "biosecurity_and_control": [
+    {
+      "item": "环境耐受性与消毒认知（OIE 2009 历史参考）",
+      "detail": "OIE 2009 技术疾病卡指出病毒对乙醚和氯仿敏感；所列化学灭活参考包括氢氧化钠（NaOH, 8/1,000, 30 min）、次氯酸盐（含 2.3% 氯, 3 min）、福尔马林（3/1,000, 30 min）、3% 邻苯基苯酚（30 min）及碘化物。提示：上述为 2009 年历史资料，现场实际消毒剂选择、浓度、作用时间与安全防护必须以最新官方规范、合格产品说明书及执业兽医意见为准。",
+      "citation": "P8"
+    },
+    {
+      "item": "疫情扑杀处置（越南历史概况）",
+      "detail": "越南 2019 年暴发后至少扑杀 600 万头猪（at least 6 million pigs were culled）。",
+      "citation": "P10"
+    },
+    {
+      "item": "政府监管与国际合作框架",
+      "detail": "越南农业与农村发展部（MARD）与美国农业部（USDA）合作开展 ASF 疫苗研发；越南兽医局（DAH, MARD）负责法律程序支持、国际合作协调以及局部试验中的免疫监测（monitoring vaccination in local trials）。",
+      "citation": "P27"
+    },
+    {
+      "item": "疫苗路线安全性红线（高层次总结）",
+      "detail": "灭活疫苗效果不佳或无效（Not - less effective）；重组疫苗和 DNA 疫苗尚不具备有效保护力（Not yet effective）；组织培养传代减毒活疫苗存在导致慢性疾病及高毒力返强风险，且适应细胞系可能伴随基因组改变并丧失在猪体内复制能力；低毒力田间分离株均保留残余毒力，会导致慢性疾病与流产，亟需进一步致弱或安全保障措施。",
+      "citation": "P25"
+    },
+    {
+      "item": "合规与用药边界",
+      "detail": "原文未涉及任何处方治疗药物、剂量或停药期。越南疫苗试验与进展仅供学术参考，不构成免疫推荐或使用许可；任何法定重大动物疫病报告、处置与免疫政策必须严格遵循最新官方规范与执业兽医意见。",
+      "citation": "P10, P25, P27"
+    }
+  ],
+  "notifiable_disease": true,
+  "key_data_points": [
+    {
+      "topic": "越南 2019 年生猪产业基线",
+      "data": "生猪存栏近 3000 万头；猪肉产量 382 万吨，出现在越南人 70% 的餐食中；养殖散户约 250 万户（占存栏 49%、产量 40%）；大型规模猪场 10,000 家（占存栏 51%、产量 60%）；种猪存栏母猪约 400 万头、公猪 76,000 头。",
+      "citation": "P3"
+    },
+    {
+      "topic": "越南 2019–2022 疫情暴发里程碑",
+      "data": "2019 年 2 月 1 日首次报告于越南北部兴安省（Hung Yen Province）；7 个月后（9 月 3 日）扩散至全部 63/63 个省份；至少 600 万头猪被扑杀。",
+      "citation": "P10"
+    },
+    {
+      "topic": "ASFV 环境持久性关键时间（FAO 参考）",
+      "data": "冷冻肉 1000 天；干肉及干燥皮脂 300 天；腌肉 182 天；冷藏肉 110 天；内脏 105 天；烟熏去骨肉 30 天；血液（原文抽取 '40C'，疑为 4°C 偏差）18 个月；腐败血 15 周；污染猪舍 1 个月；室温粪便 11 天。",
+      "citation": "P7"
+    },
+    {
+      "topic": "2019–2022 分子流行病学样本覆盖",
+      "data": "2019 年 2 月至 2022 年 12 月，覆盖越南 32 个省份共采集分析 319 份 ASFV 阳性样本，全部属于基因 II 型并检出多类变异株（含基因缺失株）。",
+      "citation": "P21, P53"
+    },
+    {
+      "topic": "IGR（I73R–I329L）亚型年度分布（N=319）",
+      "data": "IGR I：2019 年 1 份、2020 年 0（空）、2021 年 3 份、2022 年 50 份，合计 54 份（16.9%）；IGR II：2019 年 75、2020 年 87、2021 年 28、2022 年 67，合计 257 份（80.5%）；IGR III：2020 年 3、2021 年 1、2022 年 2，合计 6 份（1.9%）；IGR IV：2021 年 2 份，合计 2 份（0.7%）。提示 2022 年 IGR I 比例显著攀升。",
+      "citation": "P23"
+    },
+    {
+      "topic": "实时荧光 PCR Ct 值参考区间",
+      "data": "高致病力毒株 Ct = 16–25；低致病力毒株 Ct = 29–35。",
+      "citation": "P15"
+    },
+    {
+      "topic": "全球/越南基因缺失减毒活疫苗候选株名录（仅列高层次名称）",
+      "data": "提及 ASFV-G-ΔMGF、ASFV-G-Δ9GL/ΔUK、ASFV-G-ΔI177L、ASFV-G-ΔI177L-LVR、HLJ/18-7GD–。（省略基因缺失组合构建与传代操作细节）",
+      "citation": "P26"
+    },
+    {
+      "topic": "越南三大疫苗研发合作项目与监管架构",
+      "data": "MARD/DAH 与 USDA 合作框架下，形成 3 个企业合作项目：① AVAC Co., LTD + Aptimmune Biologics Inc（美国）；② DABACO Group + ARS/USDA（美国）；③ NAVETCO + ARS/USDA（美国）。三家均采用各自细胞培养平台（细胞系名称省略）。",
+      "citation": "P27, P28"
+    },
+    {
+      "topic": "Avac 安全性与效力评价试验框架（高层次记录）",
+      "data": "安全性评价（P31）：4 周龄猪，试验组 10 头、对照组 5 头（P33–P34 结果曲线为图片未提取）。效力评价（P35）：4 周龄猪，试验组 8 头、对照组 8 头，免疫 28 天后实施攻毒（具体实验滴度/接种体积略去；P38–P39、P41、P43–P46 结果曲线/照片为图片未提取）。",
+      "citation": "P31, P35"
+    },
+    {
+      "topic": "Avac 中和抗体检测结果",
+      "data": "15 份血清于 D0、D7、D14、D21、D28 均未检出中和抗体（15/15 阴性）。",
+      "citation": "P37"
+    },
+    {
+      "topic": "Avac 攻毒后病毒血症 Ct 数据（8 对照 vs 8 免疫）",
+      "data": "攻毒后第 1 天全员阴性；第 3 天对照组 8/8 检出阳性（Ct 22.33–32.47），第 5–9 天呈低 Ct 高载量记录（如第 6 天 7 头记录值 Ct 16.81–20.12，第 9 天 3 头记录值 Ct 16.5–18.58）；免疫组第 1、3、14、21 天均 0/8 检出，仅第 6 天 2/8 一过性弱阳性（#11 Ct 33.26、#15 Ct 34.8）、第 9 天 1/8 弱阳性（#11 Ct 33.9）。（注：对照组第 14、21 天无记录，具体存活时间见 P41 图片，不做猜测）",
+      "citation": "P40"
+    },
+    {
+      "topic": "Avac 梯度剂量效力试验设计与 ELISA 阳转率（~15 kg / 4 周龄猪）",
+      "data": "试验设计（P47）：4 周龄猪，设 3 个递增梯度组（N2 低、N3 中、N4 高）及对照组，每组 40 头；免疫 28 天后每组随机抽取 5 头在企业动物房攻毒（具体滴度略去；P49–P52 临床/体温/病毒血症/存活率曲线为图片未提取）。ELISA 阳转（P48，0/7/14 dpv 用 Median ver.2.0，21/28 dpv 用 Median ver.2.1）：0 dpv 0/25；7 dpv 0/40；14 dpv 对照 0/10、N2 4/10、N3 6/10、N4 9/10；21 dpv 对照 0/10、N2 5/10、N3 10/10、N4 10/10；28 dpv 对照 3/10（ĐC-5 S/P 0.30、ĐC-72 S/P 1.28、ĐC-79 S/P 0.37）、N2 9/10、N3 8/10、N4 10/10。注：对照组 28 dpv 出现 3 例阳性且跨时间点部分猪号及试剂盒版本不同，原文未解释原因，属试验评价质控与解读重要警示点。",
+      "citation": "P47, P48"
+    }
+  ]
+}

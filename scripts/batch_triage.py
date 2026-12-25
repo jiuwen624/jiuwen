@@ -304,6 +304,11 @@ def write_catalog_md(summary: dict) -> None:
         archive_count = sum(
             1 for dp, _, fns in os.walk(ARCHIVE_DIR) for fn in fns if fn != ".gitkeep"
         )
+    card_count = 0
+    if os.path.isdir("knowledge/cards"):
+        card_count = sum(
+            1 for dp, _, fns in os.walk("knowledge/cards") for fn in fns if fn.endswith(".md")
+        )
 
     lines = [
         "# 猪病与养猪兽医权威资料总索引 (`knowledge/CATALOG.md`)",
@@ -312,7 +317,7 @@ def write_catalog_md(summary: dict) -> None:
         "",
         "## 一、总体概览",
         f"- **待精加工唯一资料（`inbox/`）**：`{len(items)}` 份（`ERROR`: `{summary['counts'].get('ERROR', 0)}`）",
-        f"- **已归档并建卡（`archive/`）**：`{archive_count}` 份（`nutrition_metabolism/inflammatory-responses-mtorc1-metabolism.md`）",
+        f"- **已归档并建卡（`archive/`）**：`{archive_count}` 份（已生成 `{card_count}` 张知识卡，详见 `knowledge/cards/` 与 `knowledge/quizzes/`）",
         f"- **已移除重复文件**：`{dedup_removed}` 份（释放 `{dedup_mb:.2f} MB`，详见 [`dedup_report_2025_leman.json`](raw/dedup_report_2025_leman.json)）",
         f"- **分类模型与消耗**：`{summary['model']}` ｜ Input `{summary['total_input_tokens']:,}` tokens ｜ **Output `{summary['total_output_tokens']}` tokens**",
         "",
