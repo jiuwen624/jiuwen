@@ -1,0 +1,191 @@
+{
+  "source_file": "关于PCV-3相关疾病的诊断标准的共识。我们是否已经达到了？,法比奥·万努奇，明尼苏达大学- Chinese.pdf",
+  "domain": "disease_clinical",
+  "card_template": "clinical_disease",
+  "priority": "P0",
+  "speaker": "Fabio Vannucci（明尼苏达大学，Leman China 2022）；合作提及 Chun-Ming Lin 博士、Pablo Pineyro-Pineiro 博士、Zhen Yang",
+  "disease_names": [
+    "PCV3相关疾病 (PCV3-associated diseases)",
+    "猪圆环病毒3型感染 (Porcine circovirus type 3 infection)"
+  ],
+  "pathogen": {
+    "name": "猪圆环病毒3型 (PCV3)",
+    "key_features": [
+      {
+        "fact": "回顾性样本证实 PCV3 早已在多国长期存在：巴西 1967 年（Rodrigues 等，2020）、瑞典 1993 年（Ye 等，2018）、中国 1996 年（Sun 等，2018）、西班牙 1996 年（Klaumann 等，2018）、英国 2002 年（Collins 等，2017）、泰国 2006 年（Sukmak 等，2019）、美国猪肉 2010 年（Li 等，2011）",
+        "citation": "P4"
+      },
+      {
+        "fact": "主要衣壳蛋白 Cap 蛋白（ORF2）同源性：PCV1 与 PCV2 约 ~68%，PCV2 与 PCV3 仅约 ~35%",
+        "citation": "P15"
+      },
+      {
+        "fact": "流行特征总结为：检出频率呈地方性（endemic），但与临床疾病呈主要相关的频率为零星性（sporadic）",
+        "citation": "P16"
+      }
+    ]
+  },
+  "susceptible_groups": [
+    {
+      "group": "妊娠母猪与胎儿（繁殖失败相关）",
+      "citation": "P8, P9, P14"
+    },
+    {
+      "group": "断奶前仔猪（断奶前死亡率相关）",
+      "citation": "P8, P11, P16"
+    },
+    {
+      "group": "断奶后猪群（断奶后消瘦症/死亡率相关）",
+      "citation": "P8, P11, P16"
+    }
+  ],
+  "clinical_signs": [
+    {
+      "category": "亚临床/无临床症状",
+      "description": "可检出 PCV3 但无临床疾病表现",
+      "citation": "P8, P16"
+    },
+    {
+      "category": "繁殖失败",
+      "description": "返情、流产、木乃伊胎及死胎增加，受胎率降低",
+      "citation": "P8, P9"
+    },
+    {
+      "category": "断奶前和断奶后非特异性临床综合征",
+      "description": "断奶前死亡率升高、断奶后消瘦症/死亡率升高；可见猝死、消瘦、呼吸困难、中枢神经系统症状",
+      "citation": "P8, P11, P16"
+    }
+  ],
+  "necropsy_lesions": [
+    {
+      "type": "组织病理学病变",
+      "description": "多系统炎症、血管炎、心肌炎、间质性肺炎；淋巴细胞耗竭并非一个显著特征",
+      "citation": "P11, P12"
+    },
+    {
+      "type": "繁殖失败胎儿样本病理局限",
+      "description": "临床送检的新鲜胎儿常存在保存问题，组织病理学多表现为自溶现象",
+      "citation": "P14"
+    }
+  ],
+  "differential_points": [
+    {
+      "target": "繁殖失败病原鉴别（PPV、PRRSv、PCV2）",
+      "detail": "明尼苏达大学回顾性研究（n=67）中 11 例仅 PCR 检出 PCV3 阳性，西班牙 CReSA 回顾性研究（n=53）中 16 例仅 PCR 检出 PCV3 阳性，均需排除 PPV、PRRSv、PCV2",
+      "citation": "P9"
+    },
+    {
+      "target": "与 PCV2 病理及基因差异鉴别",
+      "detail": "PCV3 感染以多系统炎症（血管炎、心肌炎、间质性肺炎）为主，淋巴细胞耗竭并非显著特征（P11）；PCV2 与 PCV3 的 Cap 蛋白（ORF2）同源性仅约 ~35%（P15）",
+      "citation": "P11, P15"
+    }
+  ],
+  "lab_diagnosis": {
+    "case_definition_criteria": [
+      {
+        "criterion": "三要素病例定义诊断标准：临床综合征 + 组织学病变 + 检测（PCR, ISH）",
+        "citation": "P13"
+      },
+      {
+        "criterion": "繁殖失败实际检测现实路径：新鲜胎儿（存在保存问题）+ 组织病理学（常呈自溶现象）+ 阳性 PCR",
+        "citation": "P14"
+      }
+    ],
+    "methods": [
+      {
+        "method": "PCR（双重检测 PCV2/PCV3）",
+        "citation": "P12"
+      },
+      {
+        "method": "原位杂交检测（ISH），用于在血管炎、心肌炎、间质性肺炎等组织学病变处定位 PCV3",
+        "citation": "P12, P13"
+      }
+    ],
+    "mn_vdl_surveillance_data": {
+      "period": "2016年2月—2018年1月（MN-VDL数据库，Zhen Yang）",
+      "overall_positive_rates": {
+        "samples": "27%",
+        "cases": "35%",
+        "farms": "38%",
+        "states": "86%"
+      },
+      "by_sample_type": [
+        {
+          "sample_type": "组织匀浆",
+          "positive": 226,
+          "negative": 1069,
+          "total": 1295,
+          "positive_rate": "18%",
+          "citation": "P5"
+        },
+        {
+          "sample_type": "血清",
+          "positive": 112,
+          "negative": 371,
+          "total": 483,
+          "positive_rate": "23%",
+          "citation": "P5"
+        },
+        {
+          "sample_type": "口腔液",
+          "positive": 90,
+          "negative": 11,
+          "total": 101,
+          "positive_rate": "89%",
+          "citation": "P5"
+        },
+        {
+          "sample_type": "仔猪处理液",
+          "positive": 79,
+          "negative": 19,
+          "total": 98,
+          "positive_rate": "81%",
+          "citation": "P5"
+        }
+      ],
+      "citation": "P5"
+    }
+  },
+  "biosecurity_and_control": [
+    {
+      "measure": "不建议通过接种 PCV2 疫苗来防控 PCV3（因 PCV2 与 PCV3 的 Cap 蛋白 ORF2 同源性仅 ~35%）",
+      "citation": "P15, P16"
+    }
+  ],
+  "notifiable_disease": false,
+  "extraction_notes": "全文共 16 页，均提取到文本，但多页为幻灯片图表或组织病理/ISH 显微照片页，纯文本抽取存在图表轴标签拆散或图像内容缺失。",
+  "image_only_or_minimal_text_pages": [
+    {
+      "page": "P2",
+      "note": "极少文字页，仅含标题“概要/概述”与 Chun-Ming Lin 博士、Pablo Pineyro-Pineiro 博士姓名，推测含人物照片或文献封面"
+    },
+    {
+      "page": "P6",
+      "note": "不同日龄段猪只 PCV3 阳性率柱状图页，X 轴英文日龄标签在纯文本抽取中被纵向拆散（仅可见部分碎片与数值 35%/18%/15%/15%/20%/35% 及样本量 N=139/94/488/383/167/924），无法唯一确认各柱值与具体日龄段的对应关系"
+    },
+    {
+      "page": "P7",
+      "note": "PCV3 阳性和阴性病例临床症状分布比较堆叠柱状图页（N=409, N=149），虽提取到 10 类临床症状名称与成对数字，但纯文本无法直接核对各条形图颜色图例的上下归属，未臆测比例"
+    },
+    {
+      "page": "P10",
+      "note": "极少文字页，仅含标题与“繁殖失败”要点，实际内容应为临床胎儿或病变照片"
+    },
+    {
+      "page": "P12",
+      "note": "含组织病理与原位杂交（ISH）显微照片，仅提取到检测方法与“血管炎”“心肌炎”“间质性肺炎”图注"
+    },
+    {
+      "page": "P13",
+      "note": "含病例定义三要素图示（临床综合征、组织学病变、检测 PCR/ISH），未提取交集标注细节"
+    },
+    {
+      "page": "P14",
+      "note": "含繁殖失败实际检测示意图，仅提取到“新鲜胎儿(保存存在问题)+组织病理学=自溶现象+阳性PCR”等框内文字"
+    },
+    {
+      "page": "P15",
+      "note": "含基因组/Cap 蛋白同源性比对图，底部文献标注截断为“(Palins”"
+    }
+  ]
+}

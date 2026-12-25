@@ -1,0 +1,128 @@
+{
+  "source_file": "分会5_Vaccination Strategies to Control PCV2 and PCV3.pdf",
+  "domain": "disease_clinical",
+  "card_template": "field_sop_case",
+  "priority": "P0",
+  "speaker": "Thomas M. Petznick, DVM (Leman China, October 2023)",
+  "disease_names": [
+    "猪圆环病毒2型相关疾病 (PCV2-associated disease)",
+    "猪圆环病毒3型相关疾病 (PCV3-associated disease)"
+  ],
+  "pathogen": {
+    "name": "猪圆环病毒2型 (PCV2) 与 猪圆环病毒3型 (PCV3)",
+    "key_features": [
+      {
+        "fact": "猪圆环病毒在复制上“懒惰（lazy）”且“简单（simple）”，依赖细胞母细胞化（blastogenesis）和/或免疫激活才能实现高水平复制",
+        "citation": "P5, P12"
+      },
+      {
+        "fact": "共感染（co-infections）和免疫刺激（immune stimulations）有利于猪圆环病毒复制",
+        "citation": "P5"
+      },
+      {
+        "fact": "圆环病毒进化是真实发生的（Circovirus evolution is real）",
+        "citation": "P12"
+      }
+    ]
+  },
+  "susceptible_groups": [
+    {
+      "group": "后备母猪（断奶阶段及配种前）",
+      "citation": "P7"
+    },
+    {
+      "group": "经产繁殖母猪（产后至配种前）",
+      "citation": "P7, P8"
+    },
+    {
+      "group": "商品猪流（出生仔猪至育肥猪）",
+      "citation": "P6, P7, P12"
+    }
+  ],
+  "clinical_signs": [
+    {
+      "category": "PCV2 临床表现",
+      "description": "多系统疾病，表现为消瘦（Wasting）、繁殖障碍（Reproductive）、猪皮炎肾病综合征（PDNS）；影响定义相对明确",
+      "citation": "P2"
+    },
+    {
+      "category": "PCV3 临床表现",
+      "description": "多系统疾病，表现为繁殖障碍（Reproductive）、神经症状（Neurologic）、生产性能下降（Performance）；影响仍存在大量争论",
+      "citation": "P2"
+    }
+  ],
+  "necropsy_lesions": [],
+  "differential_points": [
+    {
+      "target": "PCV2 与 PCV3 疫苗及临床认知现状对比",
+      "detail": "PCV2 影响定义相对明确且有多种商业化疫苗；PCV3 影响仍有较大争议，目前有 2 种处方平台疫苗（尚无商业化猪流 PCV3 疫苗）",
+      "citation": "P2, P7"
+    },
+    {
+      "target": "PCR 筛查阳性解读",
+      "detail": "须区分环境污染与单纯 PCR 阳性的临床意义；稳定免疫后 PCV2 在处理液/口腔液中阴性结果非常可靠，而 PCV3 偶见高 Ct 值 PCR 阳性",
+      "citation": "P11"
+    }
+  ],
+  "lab_diagnosis": {
+    "screening_and_surveillance": [
+      {
+        "sample_type": "仔猪处理液（processing fluids）与口腔液（oral fluids）",
+        "expected_result": "严格执行母猪群稳定免疫方案后，反复可获得阴性结果；PCV2 阴性结果非常可靠，PCV3 偶见高 Ct 值阳性 PCR；若偏离预期须调查并调整方案",
+        "citation": "P11"
+      },
+      {
+        "sample_type": "监测与测序（Surveillance and sequencing）",
+        "expected_result": "需要持续开展监测与测序，以便按需调整免疫策略",
+        "citation": "P12"
+      }
+    ]
+  },
+  "biosecurity_and_control": [
+    {
+      "category": "顶层防控原则",
+      "measure": "不仅要接种圆环病毒疫苗，还要兼顾防控猪群主要和次要病毒以减少共感染；因无法控制所有共感染，应以“仔猪出生时病毒存在极少至无”为母猪群免疫核心目标",
+      "citation": "P6"
+    },
+    {
+      "category": "繁殖母猪群免疫程序（时机与频次）",
+      "measure": "后备母猪断奶时接种 2 剂（间隔 3 周）；后备母猪配种前需提前 9 周规划；经产母猪每胎次在产后至配种前加强免疫 1 次",
+      "citation": "P7"
+    },
+    {
+      "category": "商品猪流免疫程序（时机与频次）",
+      "measure": "商业化 PCV2 疫苗 2 剂程序（目前无猪流 PCV3 疫苗）；仅在近期无 PRRS 或其他疾病暴发且 PCV2 排毒极少时，可考虑单剂方案；严禁减量/半量接种（DO NOT PARTIAL DOSE!!）",
+      "citation": "P7"
+    },
+    {
+      "category": "同源性与处方平台疫苗策略",
+      "measure": "交叉保护在终端场目前或许足够，但在繁殖场讲者倾向于认为不够；处方平台疫苗可增强同源性并纳入多毒株；但须警惕“不要让完美阻碍前进”，避免追逐难以企及的目标",
+      "citation": "P8"
+    },
+    {
+      "category": "预期收益与动态调整",
+      "measure": "控制共感染并维持稳健稳定的母猪群免疫，可使商品猪流免疫获得最佳收益，优化生产性能并减少 PCV 复制与进化；结合监测与测序按需迭代",
+      "citation": "P12"
+    }
+  ],
+  "notifiable_disease": false,
+  "extraction_notes": "全文共 12 页，英文幻灯片；共 4 页为纯图片或极少文字页（P3、P4、P9、P10），其余 8 页完整提取核心要点。",
+  "image_only_or_minimal_text_pages": [
+    {
+      "page": "P3",
+      "note": "极少文字页，仅含标题“PCV2 and PCV3”，推测为图表或病理/流调图示"
+    },
+    {
+      "page": "P4",
+      "note": "极少文字页，仅含标题“PCV2 and PCV3”，推测为图表或流调图示"
+    },
+    {
+      "page": "P9",
+      "note": "极少文字页，仅含标题“Homology”及文献引注“Nauwynck, ESPHM 2023”，同源性/表位对比图未提取"
+    },
+    {
+      "page": "P10",
+      "note": "极少文字页，仅含标题“Homology”，同源性对比图未提取"
+    }
+  ]
+}

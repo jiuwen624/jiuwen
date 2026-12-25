@@ -1,0 +1,169 @@
+{
+  "slug": "mcrebel-prrs-elimination-zhangyouquan",
+  "source_file": "McREBEL在蓝耳净化中的作用， 张有权， 长荣农业科技.pdf",
+  "domain": "disease_clinical",
+  "card_template": "field_sop_case",
+  "priority": "P0",
+  "presenter": "张有权（生产总监，长荣农业科技）",
+  "disease_names": [
+    "猪繁殖与呼吸综合征（PRRS）",
+    "猪蓝耳病"
+  ],
+  "pathogen": [
+    {
+      "fact": "由猪繁殖与呼吸综合征病毒（PRRSV）引起，是一种严重危害养猪业的烈性传染病病毒，具有不断重组和变异的特性，给控制和净化带来严重挑战。",
+      "citation": "P3"
+    },
+    {
+      "fact": "存在水平传播和垂直传播途径（原文结论指出严格执行McREBEL操作8周能阻断水平传播和垂直传播）。",
+      "citation": "P17"
+    }
+  ],
+  "susceptible_groups": [
+    {
+      "group": "不同年龄段的猪（涵盖妊娠母猪、产房仔猪、生长育肥猪）",
+      "detail": "不同年龄段的猪都可以感染PRRSV。",
+      "citation": "P3"
+    }
+  ],
+  "clinical_signs": [
+    {
+      "stage_or_group": "妊娠母猪",
+      "signs": "早产、流产、产死胎、木乃伊胎及弱仔。",
+      "citation": "P3"
+    },
+    {
+      "stage_or_group": "仔猪",
+      "signs": "呼吸困难、后肢麻痹、嗜睡，有的仔猪耳部发紫和躯体末端皮肤发绀。",
+      "citation": "P3"
+    },
+    {
+      "stage_or_group": "生长育肥猪",
+      "signs": "呼吸道症状明显，对生长速度影响严重。",
+      "citation": "P3"
+    }
+  ],
+  "necropsy_lesions": [],
+  "differential_points": [],
+  "lab_diagnosis": [
+    {
+      "method": "仔猪睾丸液蓝耳抗原监测",
+      "detail": "蓝耳爆发后持续监测仔猪睾丸液抗原（每阶段16份样品）；生产一线（未严格执行McREBEL）8个监测阶段阴性/阳性数为0/16、4/12、12/4、12/4、15/1、14/2、13/3、16/0，转阴周期16周；生产二线（严格执行McREBEL）为3/13、0/16、5/11、8/8、15/1、16/0、16/0、16/0，转阴周期8周。",
+      "citation": "P5, P8, P9, P10, P14"
+    },
+    {
+      "method": "断奶仔猪血（断奶弱猪）蓝耳抗原监测",
+      "detail": "持续进行断奶仔猪血蓝耳抗原监测（每阶段30份样品）；生产一线（未严格执行McREBEL）8个监测阶段阴性/阳性数为17/13、14/16、10/20、12/18、25/5、28/2、30/0、30/0，12周转阴；生产二线（严格执行McREBEL）为12/18、8/22、16/14、30/0、30/0、30/0、30/0、30/0。",
+      "citation": "P5, P8, P9, P10"
+    }
+  ],
+  "biosecurity_and_control": [
+    {
+      "category": "全群免疫",
+      "detail": "蓝耳爆发后两条生产线均实施全群免疫蓝耳疫苗（原文未提及具体疫苗毒株、剂量、免疫次数或用药方案）。",
+      "citation": "P5, P8"
+    },
+    {
+      "category": "产房McREBEL操作执行要求（6条核心红线）",
+      "detail": "01 母猪一猪一针头；02 仔猪一窝一针头；03 各舍使用物资提前准备充足；04 上产床穿鞋套，一窝一换；05 抓猪戴手套，一窝一换；06 所有工具不得交叉使用。",
+      "citation": "P6"
+    },
+    {
+      "category": "产房McREBEL操作执行流程（分日龄节点）",
+      "detail": "01日龄：完成所有寄养、阉割、补铁、断尾、免疫等工作；12日龄：体重达标的仔猪做整窝提前断奶后，掉队猪再做一次寄养；21日龄：进行免疫、称重、断奶工作；断奶后：完全的全进全出，彻底的洗消干燥。",
+      "citation": "P7"
+    },
+    {
+      "category": "核心防控结论",
+      "detail": "蓝耳爆发后严格执行McREBEL操作，8周可阻断水平传播和垂直传播，8周能恢复爆发前正常生产水平，有效降低经济损失。",
+      "citation": "P17"
+    }
+  ],
+  "notifiable_disease": true,
+  "field_case_design": {
+    "farm_scale": "1个养殖聚落，基础母猪存栏2400头，分两条生产线，每条生产线基础母猪存栏1200头，批次化生产工艺。",
+    "groups": [
+      {
+        "line": "生产一线（对照组/未严格执行）",
+        "protocol": "蓝耳爆发后全群免疫蓝耳疫苗 + 产房未严格执行McREBEL操作 + 持续进行仔猪睾丸液和断奶弱猪监测。",
+        "citation": "P8"
+      },
+      {
+        "line": "生产二线（试验组/严格执行）",
+        "protocol": "蓝耳爆发后全群免疫蓝耳疫苗 + 产房严格执行McREBEL操作 + 持续进行仔猪睾丸液和断奶弱猪监测。",
+        "citation": "P8"
+      }
+    ],
+    "citation": "P5, P8"
+  },
+  "production_and_economic_outcomes": {
+    "line1_non_strict": {
+      "time_to_negative_weeks": 16,
+      "abortion_rate_change": "周平均流产率从0.35%降至0.18%（下降0.17%）",
+      "abortion_count": "发病-执行42头，执行-转阴29头，减少13头（合计71头）",
+      "weaned_per_litter": "发病-执行10.65头，执行-转阴11.08头，增加0.43头",
+      "stillborn_per_litter": "发病-执行1.83头，执行-转阴1.26头，减少0.57头",
+      "economic_loss_per_1000_sows": {
+        "duration_weeks": 28,
+        "litters_affected": 1260,
+        "weaned_loss_per_litter": 0.58,
+        "lost_weaned_pigs": 731,
+        "mortality_weaned_loss_rmb": 438600,
+        "abortion_heads": 71,
+        "npd_per_aborted_sow": 50,
+        "npd_cost_per_day_rmb": 15,
+        "pregnancy_abortion_loss_rmb": 53250,
+        "total_loss_rmb": 491850
+      },
+      "citation": "P10, P11, P12, P13, P14, P15, P17"
+    },
+    "line2_strict": {
+      "time_to_negative_weeks": 8,
+      "abortion_rate_change": "周平均流产率从0.39%降至0.11%（下降0.28%）",
+      "abortion_count": "发病-执行45头，执行-转阴9头，原文表格记为减少35头（45与9算术差为36，合计54头）",
+      "weaned_per_litter": "发病-执行10.71头，执行-转阴11.43头，增加0.72头",
+      "stillborn_per_litter": "发病-执行1.50头，执行-转阴0.87头，减少0.63头",
+      "economic_loss_per_1000_sows": {
+        "duration_weeks": 20,
+        "litters_affected": 900,
+        "weaned_loss_per_litter": 0.43,
+        "lost_weaned_pigs": 387,
+        "mortality_weaned_loss_rmb": 232200,
+        "abortion_heads": 54,
+        "npd_per_aborted_sow": 50,
+        "npd_cost_per_day_rmb": 15,
+        "pregnancy_abortion_loss_rmb": 40500,
+        "total_loss_rmb": 272700
+      },
+      "citation": "P10, P11, P12, P13, P14, P16, P17"
+    },
+    "economic_model_assumptions": {
+      "weaned_pig_value_rmb": 600,
+      "normal_weaned_per_litter": 11.5,
+      "farrowing_per_week_per_1000_sows": 45,
+      "npd_per_pregnancy_loss_sow": 50,
+      "npd_cost_per_day_rmb": 15,
+      "savings_strict_vs_non_strict_rmb": 219150,
+      "citation": "P15, P16, P17"
+    }
+  },
+  "image_only_or_minimal_text_pages": [
+    {
+      "pages": "P9-P10",
+      "note": "含1w-32w色块监测表与13w-29w转阴周期色块图，纯文本抽取保留了各阶段阴性/阳性计数及转阴周数标注（16周、8周、12周），未保留逐周色块位置与底色映射。"
+    },
+    {
+      "pages": "P11-P13",
+      "note": "含流产率、窝均断奶数、窝均死胎数折线/柱状图，纯文本抽取保留了阶段均值、变化幅度和汇总文字，未保留逐周图形数据点。"
+    },
+    {
+      "pages": "P18",
+      "note": "仅含页码“18”，无正文文本（疑似封底或致谢图片页）。"
+    }
+  ],
+  "extraction_notes": [
+    "原文未涉及剖检病变、鉴别诊断、具体蓝耳疫苗毒株/剂量/免疫程序或药物治疗方案，对应字段如实留空（[]）且未编造。",
+    "P14对比表中，生产二线流产头数“发病-执行”为45、“执行-转阴”为9，算术差为-36，而原文“结果”列标注为-35（P11文字亦写“减少流产35头”），本抽取严格保留原文数字并如实备注。",
+    "P15-P16经济学分析均按“每1000头母猪”口径核算，而P5所示试验场每条生产线基础母猪存栏为1200头。"
+  ]
+}
